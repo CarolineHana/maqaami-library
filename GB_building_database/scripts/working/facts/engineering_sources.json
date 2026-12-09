@@ -1,0 +1,122 @@
+[
+  {
+    "source_id": "rafi2017",
+    "file": "JMUEN.16.00047.pdf",
+    "title": "Seismic risk reduction in northern Pakistan",
+    "authors": [
+      "Muhammad Masood Rafi",
+      "Sarosh Hashmat Lodi",
+      "Amit Kumar",
+      "Firoz Verjee"
+    ],
+    "year": "2017 (accepted 08/06/2017; document is an author proof)",
+    "venue": "Proceedings of the Institution of Civil Engineers – Municipal Engineer (ICE Publishing), Paper 1600047",
+    "doi": "10.1680/jmuen.16.00047",
+    "geographic_scope": "Covers GB directly: building typology survey of all six GB districts plus Chitral (KP); shake-table test of the Hunza Ha vernacular house from Hunza, GB."
+  },
+  {
+    "source_id": "inventory_np",
+    "file": "33DevelopmentofbuildinginventoryfornorthernPakistanforseismicriskreduction.pdf",
+    "title": "Development of building inventory for northern Pakistan for seismic risk reduction",
+    "authors": [
+      "Muhammad Masood Rafi",
+      "Sarosh Hashmat Lodi",
+      "Muhammad Ahmed",
+      "Amit Kumar",
+      "Firoz Verjee"
+    ],
+    "year": "2016",
+    "venue": "International Journal of Disaster Resilience in the Built Environment, Vol. 7 No. 5, pp. 501-520 (Emerald)",
+    "doi": "10.1108/IJDRBE-05-2015-0028",
+    "geographic_scope": "Covers GB directly: 41 surveyed towns/cities in all GB districts (Gilgit, Hunza, Nagar, Ghizer, Skardu, Ghanche, Astore, Diamir) plus Booni/Mastuj in Chitral (KP); per-town building counts by type."
+  },
+  {
+    "source_id": "himalayan_stone",
+    "file": "SeismicPerformanceofStoneMasonryBuildingsUsedintheHimalayanBelt.pdf",
+    "title": "Seismic Performance of Stone Masonry Buildings Used in the Himalayan Belt",
+    "authors": [
+      "Qaisar Ali",
+      "Akhtar Naeem Khan",
+      "Mohammad Ashraf",
+      "Awais Ahmed",
+      "Bashir Alam",
+      "Naveed Ahmad",
+      "Mohammad Javed",
+      "Shahzad Rahman",
+      "Mohammad Fahim",
+      "Mohammad Umar"
+    ],
+    "year": "2013",
+    "venue": "Earthquake Spectra, Vol. 29, No. 4, pp. 1159-1181 (EERI)",
+    "doi": "10.1193/091711EQS228M",
+    "geographic_scope": "Himalayan belt / northern Pakistan in general; laboratory shake-table tests at UET Peshawar. GB appears only as one photo example (timber bands in a Gilgit stone building); not a GB field study."
+  },
+  {
+    "source_id": "timberlaced",
+    "file": "Seismic_behaviour_of_timber-laced_stone_masonry_bu.pdf",
+    "title": "Seismic behaviour of timber-laced stone masonry buildings before and after interventions: shaking table tests on a two-storey masonry model",
+    "authors": [
+      "Charalambos Mouzakis",
+      "Chrissy-Elpida Adami",
+      "Lucia Karapitta",
+      "Elizabeth Vintzileou"
+    ],
+    "year": "2018 (published online 21 September 2017)",
+    "venue": "Bulletin of Earthquake Engineering 16:803-829 (Springer)",
+    "doi": "10.1007/s10518-017-0220-9",
+    "geographic_scope": "Greece / Eastern Mediterranean historic timber-laced masonry; laboratory tests at NTUA Athens. Does NOT cover GB or Pakistan; relevant only by analogy to timber-laced (cribbage) systems."
+  },
+  {
+    "source_id": "psha_pk",
+    "file": "ProbabilisticSeismicHazardAnalysisBasedZoningMapofPakistan.pdf",
+    "title": "Probabilistic Seismic Hazard Analysis Based Zoning Map of Pakistan",
+    "authors": [
+      "Muhammad Ahmed",
+      "Sarosh Hashmat Lodi",
+      "Muhammad Masood Rafi"
+    ],
+    "year": "2019",
+    "venue": "Journal of Earthquake Engineering (Taylor & Francis), published online 11 Nov 2019",
+    "doi": "10.1080/13632469.2019.1684401",
+    "geographic_scope": "Pakistan national hazard study; includes Gilgit as one of nine cities with PGA by return period, seismic zone and UHS, and northern faults (Raikot, Karakoram Thrust, MBT). Covers GB only via Gilgit city values and regional faults."
+  },
+  {
+    "source_id": "haqqi_stone",
+    "file": "Stone Masonry By Inam ul Haq Haqqi.pdf",
+    "title": "Tarbiyati kitabcha bara-e patthar ki chinai (Training booklet for stone masonry) [Urdu]",
+    "authors": [
+      "Inam ul Haq (architect)"
+    ],
+    "year": "2014 (preface dated August 2014, Gilgit)",
+    "venue": "Rupani Foundation Pakistan, with GIZ / TVET Reform Support Programme",
+    "doi": null,
+    "geographic_scope": "Covers GB directly: written in Gilgit for mason training in Gilgit, Ghizer and Hunza-Nagar districts; GB-specific statements on stone availability, seismic zone, orientation, mud roofs, wooden bands and poplar. Text is Urdu in a non-extractable font; facts were read from page images."
+  },
+  {
+    "source_id": "confined_masonry_gb",
+    "file": "conf. masonry guidebook engl. jan.07b.pdf",
+    "title": "Confined masonry – An illustrated guide for masons",
+    "authors": [
+      "Swiss Agency for Development and Cooperation SDC (translation by the French Red Cross)"
+    ],
+    "year": "2007 (Mansehra, 5 January 2007)",
+    "venue": "SDC guidebook (grey literature)",
+    "doi": null,
+    "geographic_scope": "Generic mason guide prepared in Mansehra (KP) after the 2005 earthquake. Does NOT mention GB anywhere despite the assigned slug; no region is stated in the rules."
+  },
+  {
+    "source_id": "recon_pk",
+    "file": "Pagesfromfile_SaiwH4rRdnAkHh1Oz2mR.pdf",
+    "title": "Pakistan's Experience with Post-Earthquake Reconstruction and Rehabilitation",
+    "authors": [
+      "Muhammad Masood Rafi",
+      "Sarosh Hashmat Lodi",
+      "Sohail Bashir",
+      "Aziz Jamali"
+    ],
+    "year": "2016",
+    "venue": "Nepal Engineer's Association Technical Journal, Gorkha Earthquake 2015 Special, pp. 116-120",
+    "doi": null,
+    "geographic_scope": "2005 Kashmir earthquake districts in KP and AJK (incl. Kohistan, Mansehra, Muzaffarabad) and 2013 Awaran earthquake in Balochistan. Does NOT cover GB."
+  }
+]

@@ -1,0 +1,3292 @@
+[
+ {
+  "candidate_id": "dpc1579_p176_03",
+  "class": "architecture",
+  "title": "Stepped village lane with stone houses",
+  "description": "A narrow lane between dry-stone walls and partly ruined stone houses on a terrace, with a stepped stone path.",
+  "caption_verbatim": "",
+  "place": "",
+  "region": "GB – Hunza",
+  "building_type": "settlement",
+  "structural_system": "rubble masonry",
+  "materials": [
+   "stone"
+  ],
+  "period": "traditional",
+  "image_type": "photo_bw",
+  "confidence": "medium",
+  "notes": "Page text describes stepped terraced villages of Hunza/Nager; exact village not captioned."
+ },
+ {
+  "candidate_id": "dpc1579_p176_04",
+  "class": "architecture",
+  "title": "Ruined terraced houses in a Hunza village",
+  "description": "Roofless stone house remains on terraces in the foreground, with a domed building and a tower behind and mountains beyond.",
+  "caption_verbatim": "",
+  "place": "",
+  "region": "GB – Hunza",
+  "building_type": "settlement",
+  "structural_system": "rubble masonry",
+  "materials": [
+   "stone"
+  ],
+  "period": "traditional",
+  "image_type": "photo_bw",
+  "confidence": "medium",
+  "notes": "Village not named; possibly Ganish/Altit."
+ },
+ {
+  "candidate_id": "dpc1579_p177_01",
+  "class": "architecture",
+  "title": "Plan of houses and small mosque, Baltit village",
+  "description": "Measured plan of two houses and a small mosque in Baltit village.",
+  "caption_verbatim": "Fig. . Left, plan of two houses and a small mosque above them in Baltit village; right, two sections across the little settlement cluster.",
+  "place": "Baltit village, Hunza",
+  "region": "GB – Hunza",
+  "building_type": "house; mosque",
+  "structural_system": "",
+  "materials": [],
+  "period": "traditional",
+  "image_type": "plan",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dpc1579_p177_02",
+  "class": "architecture",
+  "title": "Sections across Baltit settlement cluster",
+  "description": "Two sectional drawings through a small cluster of houses on the slope, with trees drawn in.",
+  "caption_verbatim": "Fig. . Left, plan of two houses and a small mosque above them in Baltit village; right, two sections across the little settlement cluster.",
+  "place": "Baltit village, Hunza",
+  "region": "GB – Hunza",
+  "building_type": "settlement",
+  "structural_system": "",
+  "materials": [],
+  "period": "traditional",
+  "image_type": "section",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dpc1579_p178_01",
+  "class": "architecture",
+  "title": "Plan of historic nucleus of Ganish village",
+  "description": "Coloured village plan with building footprints, a central pond (blue) and colour-coded building uses.",
+  "caption_verbatim": "Plan of the historic nucleus of the fortified village of Ganish around the communal pond",
+  "place": "Ganish, Hunza",
+  "region": "GB – Hunza",
+  "building_type": "settlement",
+  "structural_system": "",
+  "materials": [],
+  "period": "traditional",
+  "image_type": "plan",
+  "confidence": "medium",
+  "notes": "Caption inferred from page text; two plans on the page (Altit and Ganish)."
+ },
+ {
+  "candidate_id": "dpc1579_p178_02",
+  "class": "architecture",
+  "title": "Plan of rehabilitated Altit village",
+  "description": "Coloured plan of Altit village with building footprints, orchards (green) and the fort on the cliff edge.",
+  "caption_verbatim": ". Plan showing the rehabilitated Altit village, with the himalter (entry space) close to the water pond (see also pls. , ). On the right, on the edge of the cliff, Altit fort.",
+  "place": "Altit, Hunza",
+  "region": "GB – Hunza",
+  "building_type": "settlement",
+  "structural_system": "",
+  "materials": [],
+  "period": "conservation_works",
+  "image_type": "plan",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dpc1579_p179_01",
+  "class": "architecture",
+  "title": "Plans of Shigar and Khaplu settlements",
+  "description": "Two coloured settlement plans showing building footprints, fields and water channels.",
+  "caption_verbatim": ". Plan of the dispersed Shigar settlement with the fort complex in the north. . Plan of Khaplu settlement indicating the location of the khanqah and the astana.",
+  "place": "Shigar; Khaplu",
+  "region": "GB – Baltistan",
+  "building_type": "settlement",
+  "structural_system": "",
+  "materials": [],
+  "period": "traditional",
+  "image_type": "plan",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dpc1579_p180_01",
+  "class": "architecture",
+  "title": "Carved timber panelling in a traditional house",
+  "description": "A seated man in front of large panelled wooden cupboard/partition doors inside a traditional house.",
+  "caption_verbatim": "",
+  "place": "",
+  "region": "GB – Hunza",
+  "building_type": "house",
+  "structural_system": "timber post-and-beam",
+  "materials": [
+   "timber"
+  ],
+  "period": "historic",
+  "image_type": "photo_bw",
+  "confidence": "medium",
+  "notes": "Historic photo; man in foreground but woodwork dominates. Place not captioned."
+ },
+ {
+  "candidate_id": "dpc1579_p180_02",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "dpc1579_p180_03",
+  "class": "architecture",
+  "title": "Perspective sketch of a traditional house interior",
+  "description": "Line drawing of a traditional living room interior with timber columns, beamed ceiling with central skylight and raised platforms.",
+  "caption_verbatim": "",
+  "place": "",
+  "region": "GB – Hunza",
+  "building_type": "house",
+  "structural_system": "timber post-and-beam",
+  "materials": [
+   "timber"
+  ],
+  "period": "traditional",
+  "image_type": "drawing",
+  "confidence": "medium",
+  "notes": "From Hunza/Nager house inventory chapter."
+ },
+ {
+  "candidate_id": "dpc1579_p181_01",
+  "class": "architecture",
+  "title": "Long section through a terraced village",
+  "description": "Elevation/section drawing of houses along a slope rising to a fort or tower on a rock at right.",
+  "caption_verbatim": "",
+  "place": "",
+  "region": "GB – Hunza",
+  "building_type": "settlement",
+  "structural_system": "",
+  "materials": [],
+  "period": "traditional",
+  "image_type": "section",
+  "confidence": "medium",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dpc1579_p181_02",
+  "class": "architecture",
+  "title": "Plan variations of the traditional Hunza house",
+  "description": "Series of small plans showing typical variations of the basic traditional house with central hearth and attached rooms.",
+  "caption_verbatim": "Fig. 179. Typical variations of the basic traditional Hunza house",
+  "place": "",
+  "region": "GB – Hunza",
+  "building_type": "house",
+  "structural_system": "",
+  "materials": [],
+  "period": "traditional",
+  "image_type": "plan",
+  "confidence": "high",
+  "notes": "Caption read from the crop; a typology of plans."
+ },
+ {
+  "candidate_id": "dpc1579_p182_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "dpc1579_p184_01",
+  "class": "construction",
+  "title": "Baltit fort enveloped in scaffolding",
+  "description": "Baltit fort under restoration, fully wrapped in timber scaffolding, seen past carved timber columns of a mosque veranda.",
+  "caption_verbatim": "Fig. . Enveloped in scaffolding: Baltit fort under restoration, seen from Ghulwating mosque (fig. ).",
+  "place": "Baltit fort, Karimabad",
+  "region": "GB – Hunza",
+  "building_type": "fort/palace",
+  "structural_system": "",
+  "materials": [
+   "timber",
+   "stone"
+  ],
+  "period": "conservation_works",
+  "image_type": "photo_bw",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dpc1579_p186_01",
+  "class": "construction",
+  "title": "Repaired terrace walls below Baltit fort",
+  "description": "High dry-stone terrace retaining walls below a building at the top.",
+  "caption_verbatim": "Figs. , . Repairing the terraces below the fort by placing 'cators' and anchors to consolidate the steep slope.",
+  "place": "Baltit fort, Karimabad",
+  "region": "GB – Hunza",
+  "building_type": "fort/palace",
+  "structural_system": "rubble masonry",
+  "materials": [
+   "stone"
+  ],
+  "period": "conservation_works",
+  "image_type": "photo_bw",
+  "confidence": "medium",
+  "notes": "Caption covers two figures."
+ },
+ {
+  "candidate_id": "dpc1579_p186_02",
+  "class": "construction",
+  "title": "Workers consolidating the slope below Baltit fort",
+  "description": "Workers on a steep slope placing stones and timber elements.",
+  "caption_verbatim": "Figs. , . Repairing the terraces below the fort by placing 'cators' and anchors to consolidate the steep slope.",
+  "place": "Baltit fort, Karimabad",
+  "region": "GB – Hunza",
+  "building_type": "fort/palace",
+  "structural_system": "",
+  "materials": [
+   "stone",
+   "timber"
+  ],
+  "period": "conservation_works",
+  "image_type": "photo_bw",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dpc1579_p187_01",
+  "class": "architecture",
+  "title": "Old central staircase, Baltit fort",
+  "description": "Interior with a steep timber ladder-stair, timber posts and beams, before restoration.",
+  "caption_verbatim": "Fig. .The old central staircase leading up from the lower floor entrance gate to the intermediate level and from there up to the main upper floor.",
+  "place": "Baltit fort",
+  "region": "GB – Hunza",
+  "building_type": "fort/palace",
+  "structural_system": "timber post-and-beam",
+  "materials": [
+   "timber",
+   "stone"
+  ],
+  "period": "historic",
+  "image_type": "photo_bw",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dpc1579_p188_01",
+  "class": "architecture",
+  "title": "Restored projecting bay window, Baltit fort",
+  "description": "Projecting timber bay windows and veranda on the upper floor of Baltit fort.",
+  "caption_verbatim": "Fig. . The restored projecting bay window and veranda. The bay window is a 'colonial' addition from the s.",
+  "place": "Baltit fort",
+  "region": "GB – Hunza",
+  "building_type": "fort/palace",
+  "structural_system": "",
+  "materials": [
+   "timber",
+   "glass"
+  ],
+  "period": "conservation_works",
+  "image_type": "photo_bw",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dpc1579_p188_02",
+  "class": "architecture",
+  "title": "Restored roof with Tibetan-type lantern, Baltit fort",
+  "description": "Roof terrace with a timber lantern pavilion with a pointed spire, mountains beyond.",
+  "caption_verbatim": "Fig. . View of the restored roof, with a Tibetan-type lantern above the old reception room (see fig. ).",
+  "place": "Baltit fort",
+  "region": "GB – Hunza",
+  "building_type": "fort/palace",
+  "structural_system": "",
+  "materials": [
+   "timber"
+  ],
+  "period": "conservation_works",
+  "image_type": "photo_bw",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dpc1579_p190_01",
+  "class": "architecture",
+  "title": "Section of Baltit fort on its rock",
+  "description": "Line drawing section/elevation of Baltit fort sitting on its rock base with terraces.",
+  "caption_verbatim": "",
+  "place": "Baltit fort",
+  "region": "GB – Hunza",
+  "building_type": "fort/palace",
+  "structural_system": "",
+  "materials": [],
+  "period": "historic",
+  "image_type": "section",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dpc1579_p190_02",
+  "class": "architecture",
+  "title": "Elevation of Baltit fort",
+  "description": "Line drawing elevation of Baltit fort above terraced retaining walls.",
+  "caption_verbatim": "",
+  "place": "Baltit fort",
+  "region": "GB – Hunza",
+  "building_type": "fort/palace",
+  "structural_system": "",
+  "materials": [],
+  "period": "historic",
+  "image_type": "elevation",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dpc1579_p192_01",
+  "class": "construction",
+  "title": "Exposed timber cribbage inside Baltit fort",
+  "description": "Interior with exposed timber cribbage frames and stone infill during structural works.",
+  "caption_verbatim": "",
+  "place": "Baltit fort",
+  "region": "GB – Hunza",
+  "building_type": "fort/palace",
+  "structural_system": "timber-laced stone masonry",
+  "materials": [
+   "timber",
+   "stone"
+  ],
+  "period": "conservation_works",
+  "image_type": "photo_bw",
+  "confidence": "medium",
+  "notes": "Caption truncated in source (Figs. , .)."
+ },
+ {
+  "candidate_id": "dpc1579_p192_02",
+  "class": "construction",
+  "title": "Worker repairing masonry, Baltit fort",
+  "description": "A worker in a hard hat among stacked stone masonry walls during repair works.",
+  "caption_verbatim": "",
+  "place": "Baltit fort",
+  "region": "GB – Hunza",
+  "building_type": "fort/palace",
+  "structural_system": "rubble masonry",
+  "materials": [
+   "stone"
+  ],
+  "period": "conservation_works",
+  "image_type": "photo_bw",
+  "confidence": "medium",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dpc1579_p192_03",
+  "class": "construction",
+  "title": "Repairing foundations of Baltit fort",
+  "description": "Workers in an emptied basement repairing the stone foundations with timber elements.",
+  "caption_verbatim": "Fig. . Repairing the foundations after emptying the basement of rubble from collapsed older structures.",
+  "place": "Baltit fort",
+  "region": "GB – Hunza",
+  "building_type": "fort/palace",
+  "structural_system": "rubble masonry",
+  "materials": [
+   "stone",
+   "timber"
+  ],
+  "period": "conservation_works",
+  "image_type": "photo_bw",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dpc1579_p193_01",
+  "class": "architecture",
+  "title": "Longitudinal section of Baltit fort",
+  "description": "Black-poché north-south section through Baltit fort with numbered rooms.",
+  "caption_verbatim": "Figs. -. Plans of the second upper floor (above) and the first floor (below), as well as the longitudinal north-south section.",
+  "place": "Baltit fort",
+  "region": "GB – Hunza",
+  "building_type": "fort/palace",
+  "structural_system": "",
+  "materials": [],
+  "period": "conservation_works",
+  "image_type": "section",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dpc1579_p193_02",
+  "class": "architecture",
+  "title": "Plan of Baltit fort, upper floor",
+  "description": "Measured floor plan of Baltit fort with numbered rooms.",
+  "caption_verbatim": "Figs. -. Plans of the second upper floor (above) and the first floor (below), as well as the longitudinal north-south section.",
+  "place": "Baltit fort",
+  "region": "GB – Hunza",
+  "building_type": "fort/palace",
+  "structural_system": "",
+  "materials": [],
+  "period": "conservation_works",
+  "image_type": "plan",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dpc1579_p193_03",
+  "class": "architecture",
+  "title": "Plan of Baltit fort, first floor",
+  "description": "Measured floor plan of Baltit fort with numbered rooms.",
+  "caption_verbatim": "Figs. -. Plans of the second upper floor (above) and the first floor (below), as well as the longitudinal north-south section.",
+  "place": "Baltit fort",
+  "region": "GB – Hunza",
+  "building_type": "fort/palace",
+  "structural_system": "",
+  "materials": [],
+  "period": "conservation_works",
+  "image_type": "plan",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dpc1579_p194_01",
+  "class": "architecture",
+  "title": "Restored interior, Baltit fort",
+  "description": "Museum room with timber columns and displays in vitrines.",
+  "caption_verbatim": "Figs. -. Views of various interiors in the restored Baltit Fort.",
+  "place": "Baltit fort",
+  "region": "GB – Hunza",
+  "building_type": "fort/palace",
+  "structural_system": "timber post-and-beam",
+  "materials": [
+   "timber"
+  ],
+  "period": "conservation_works",
+  "image_type": "photo_bw",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dpc1579_p194_02",
+  "class": "architecture",
+  "title": "Restored library room, Baltit fort",
+  "description": "Room with timber shelving, table and beamed ceiling; likely the former guest room now library.",
+  "caption_verbatim": "Figs. -. Views of various interiors in the restored Baltit Fort.",
+  "place": "Baltit fort",
+  "region": "GB – Hunza",
+  "building_type": "fort/palace",
+  "structural_system": "timber post-and-beam",
+  "materials": [
+   "timber"
+  ],
+  "period": "conservation_works",
+  "image_type": "photo_bw",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dpc1579_p194_03",
+  "class": "architecture",
+  "title": "Rani's summer room, Baltit fort",
+  "description": "Room with timber columns, raised platforms and coloured-glass lattice windows.",
+  "caption_verbatim": "Figs. -. Views of various interiors in the restored Baltit Fort.",
+  "place": "Baltit fort",
+  "region": "GB – Hunza",
+  "building_type": "fort/palace",
+  "structural_system": "timber post-and-beam",
+  "materials": [
+   "timber"
+  ],
+  "period": "conservation_works",
+  "image_type": "photo_bw",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dpc1579_p194_04",
+  "class": "architecture",
+  "title": "Mir's drawing room, Baltit fort",
+  "description": "Whitewashed room with carved ceiling and an embroidered carpet hung on the wall.",
+  "caption_verbatim": "Figs. -. Views of various interiors in the restored Baltit Fort.",
+  "place": "Baltit fort",
+  "region": "GB – Hunza",
+  "building_type": "fort/palace",
+  "structural_system": "timber post-and-beam",
+  "materials": [
+   "timber"
+  ],
+  "period": "conservation_works",
+  "image_type": "photo_bw",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dpc1579_p194_05",
+  "class": "architecture",
+  "title": "Traditional room, Baltit fort",
+  "description": "Traditional room with hearth area, raised platforms and storage vessels.",
+  "caption_verbatim": "Figs. -. Views of various interiors in the restored Baltit Fort.",
+  "place": "Baltit fort",
+  "region": "GB – Hunza",
+  "building_type": "fort/palace",
+  "structural_system": "timber post-and-beam",
+  "materials": [
+   "timber"
+  ],
+  "period": "conservation_works",
+  "image_type": "photo_bw",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dpc1579_p194_06",
+  "class": "architecture",
+  "title": "Mir's 'colonial' living room, Baltit fort",
+  "description": "Glazed veranda room with timber window frames and lantern.",
+  "caption_verbatim": "Figs. -. Views of various interiors in the restored Baltit Fort.",
+  "place": "Baltit fort",
+  "region": "GB – Hunza",
+  "building_type": "fort/palace",
+  "structural_system": "timber post-and-beam",
+  "materials": [
+   "timber"
+  ],
+  "period": "conservation_works",
+  "image_type": "photo_bw",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dpc1579_p194_07",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "dpc1579_p195_01",
+  "class": "construction",
+  "title": "Master carpenter repairing timber decoration, Baltit fort",
+  "description": "An elderly carpenter working on carved timber decoration of the dais.",
+  "caption_verbatim": "Old master carpenter repairing timber decoration of the dais of Baltit fort.",
+  "place": "Baltit fort",
+  "region": "GB – Hunza",
+  "building_type": "fort/palace",
+  "structural_system": "",
+  "materials": [
+   "timber"
+  ],
+  "period": "conservation_works",
+  "image_type": "photo_bw",
+  "confidence": "medium",
+  "notes": "B/W duplicate of p200_01; caption from plate page."
+ },
+ {
+  "candidate_id": "dpc1579_p195_02",
+  "class": "architecture",
+  "title": "Carved timber dais/veranda, Baltit fort",
+  "description": "Carved timber pavilion/dais with columns and curved parapet on the roof terrace.",
+  "caption_verbatim": "",
+  "place": "Baltit fort",
+  "region": "GB – Hunza",
+  "building_type": "fort/palace",
+  "structural_system": "timber post-and-beam",
+  "materials": [
+   "timber"
+  ],
+  "period": "conservation_works",
+  "image_type": "photo_bw",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dpc1579_p195_03",
+  "class": "architecture",
+  "title": "Room with skylight, Baltit fort",
+  "description": "Interior with roof lantern skylight and timber wall panelling.",
+  "caption_verbatim": "",
+  "place": "Baltit fort",
+  "region": "GB – Hunza",
+  "building_type": "fort/palace",
+  "structural_system": "",
+  "materials": [
+   "timber"
+  ],
+  "period": "conservation_works",
+  "image_type": "photo_bw",
+  "confidence": "medium",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dpc1579_p196_01",
+  "class": "construction",
+  "title": "Altit fort interior with temporary shoring",
+  "description": "Dim interior of Altit fort with timber posts and props shoring the structure before restoration.",
+  "caption_verbatim": "Interior of Altit fort before restoration, with temporary shoring.",
+  "place": "Altit fort",
+  "region": "GB – Hunza",
+  "building_type": "fort/palace",
+  "structural_system": "timber post-and-beam",
+  "materials": [
+   "timber",
+   "stone"
+  ],
+  "period": "historic",
+  "image_type": "photo_colour",
+  "confidence": "high",
+  "notes": "Caption from following plate page ('Previous page')."
+ },
+ {
+  "candidate_id": "dpc1579_p197_01",
+  "class": "architecture",
+  "title": "Restored first-floor entry hall, Baltit fort",
+  "description": "Entry hall with timber ladder-stair, columns and rug, after restoration.",
+  "caption_verbatim": "The first floor entry hall with the stair leading to the upper terrace before and after restoration.",
+  "place": "Baltit fort",
+  "region": "GB – Hunza",
+  "building_type": "fort/palace",
+  "structural_system": "timber post-and-beam",
+  "materials": [
+   "timber"
+  ],
+  "period": "conservation_works",
+  "image_type": "photo_colour",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dpc1579_p197_02",
+  "class": "architecture",
+  "title": "First-floor entry hall before restoration, Baltit fort",
+  "description": "Timber ladder-stair rising through a dark room with carved beams, before restoration.",
+  "caption_verbatim": "The first floor entry hall with the stair leading to the upper terrace before and after restoration.",
+  "place": "Baltit fort",
+  "region": "GB – Hunza",
+  "building_type": "fort/palace",
+  "structural_system": "timber post-and-beam",
+  "materials": [
+   "timber"
+  ],
+  "period": "historic",
+  "image_type": "photo_colour",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dpc1579_p197_03",
+  "class": "architecture",
+  "title": "Baltit fort before restoration",
+  "description": "Baltit fort on its rock above trees and stone walls.",
+  "caption_verbatim": "View of Baltit fort, before restoration.",
+  "place": "Baltit fort",
+  "region": "GB – Hunza",
+  "building_type": "fort/palace",
+  "structural_system": "",
+  "materials": [
+   "stone",
+   "timber"
+  ],
+  "period": "historic",
+  "image_type": "photo_colour",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dpc1579_p198_01",
+  "class": "architecture",
+  "title": "Museum room, Baltit fort",
+  "description": "Restored room with costume on display, timber panelling and skylight.",
+  "caption_verbatim": "",
+  "place": "Baltit fort",
+  "region": "GB – Hunza",
+  "building_type": "fort/palace",
+  "structural_system": "",
+  "materials": [
+   "timber"
+  ],
+  "period": "conservation_works",
+  "image_type": "photo_colour",
+  "confidence": "medium",
+  "notes": "Likely former guard rooms now museum."
+ },
+ {
+  "candidate_id": "dpc1579_p198_02",
+  "class": "architecture",
+  "title": "Mir's drawing room, Baltit fort (colour)",
+  "description": "Whitewashed room with carved ceiling and embroidered carpet hung on wall.",
+  "caption_verbatim": "",
+  "place": "Baltit fort",
+  "region": "GB – Hunza",
+  "building_type": "fort/palace",
+  "structural_system": "",
+  "materials": [
+   "timber"
+  ],
+  "period": "conservation_works",
+  "image_type": "photo_colour",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dpc1579_p198_03",
+  "class": "architecture",
+  "title": "Restored room with tools on wall, Baltit fort",
+  "description": "Plastered room with traditional tools hung on the wall and timber door frame.",
+  "caption_verbatim": "",
+  "place": "Baltit fort",
+  "region": "GB – Hunza",
+  "building_type": "fort/palace",
+  "structural_system": "",
+  "materials": [
+   "timber",
+   "mud plaster"
+  ],
+  "period": "conservation_works",
+  "image_type": "photo_colour",
+  "confidence": "medium",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dpc1579_p198_04",
+  "class": "construction",
+  "title": "Baltit fort under restoration",
+  "description": "Baltit fort in scaffolding above terraces, retaining walls and houses.",
+  "caption_verbatim": "Baltit fort under restoration, including the terraces, retaining walls and houses below.",
+  "place": "Baltit fort",
+  "region": "GB – Hunza",
+  "building_type": "fort/palace",
+  "structural_system": "",
+  "materials": [
+   "stone",
+   "timber"
+  ],
+  "period": "conservation_works",
+  "image_type": "photo_colour",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dpc1579_p199_01",
+  "class": "architecture",
+  "title": "Rani's summer room, Baltit fort",
+  "description": "Room with timber columns, raised platforms and coloured-glass windows.",
+  "caption_verbatim": "",
+  "place": "Baltit fort",
+  "region": "GB – Hunza",
+  "building_type": "fort/palace",
+  "structural_system": "timber post-and-beam",
+  "materials": [
+   "timber",
+   "glass"
+  ],
+  "period": "conservation_works",
+  "image_type": "photo_colour",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dpc1579_p199_02",
+  "class": "architecture",
+  "title": "Restored Baltit fort above stone walls",
+  "description": "Baltit fort seen above dry-stone walls with snow peaks behind.",
+  "caption_verbatim": "",
+  "place": "Baltit fort",
+  "region": "GB – Hunza",
+  "building_type": "fort/palace",
+  "structural_system": "",
+  "materials": [
+   "stone"
+  ],
+  "period": "conservation_works",
+  "image_type": "photo_colour",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dpc1579_p200_01",
+  "class": "construction",
+  "title": "Master carpenter repairing timber decoration, Baltit fort",
+  "description": "Elderly carpenter working on carved timber decoration of the dais.",
+  "caption_verbatim": "Old master carpenter repairing timber decoration of the dais of Baltit fort.",
+  "place": "Baltit fort",
+  "region": "GB – Hunza",
+  "building_type": "fort/palace",
+  "structural_system": "",
+  "materials": [
+   "timber"
+  ],
+  "period": "conservation_works",
+  "image_type": "photo_colour",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dpc1579_p200_02",
+  "class": "architecture",
+  "title": "Restored mir's bedroom, Baltit fort",
+  "description": "Traditional room with platforms, carved door and historic utensils.",
+  "caption_verbatim": "The former mir's bedroom, restored, with historic utensils.",
+  "place": "Baltit fort",
+  "region": "GB – Hunza",
+  "building_type": "fort/palace",
+  "structural_system": "",
+  "materials": [
+   "timber"
+  ],
+  "period": "conservation_works",
+  "image_type": "photo_colour",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dpc1579_p200_03",
+  "class": "architecture",
+  "title": "Restored and illuminated Baltit fort",
+  "description": "Dusk view of the valley with the illuminated fort and village.",
+  "caption_verbatim": "The restored and illuminated Baltit fort.",
+  "place": "Baltit fort",
+  "region": "GB – Hunza",
+  "building_type": "fort/palace",
+  "structural_system": "",
+  "materials": [],
+  "period": "conservation_works",
+  "image_type": "photo_colour",
+  "confidence": "low",
+  "notes": "Fort small in frame; mostly landscape."
+ },
+ {
+  "candidate_id": "dpc1579_p201_01",
+  "class": "architecture",
+  "title": "Traces of old audience hall, Shigar fort",
+  "description": "Carved timber pillar embedded in later rubble masonry.",
+  "caption_verbatim": "Traces of the old audience hall of the fort, buried in more recent construction.",
+  "place": "Shigar fort",
+  "region": "GB – Baltistan",
+  "building_type": "fort/palace",
+  "structural_system": "timber-laced stone masonry",
+  "materials": [
+   "timber",
+   "stone"
+  ],
+  "period": "historic",
+  "image_type": "photo_colour",
+  "confidence": "medium",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dpc1579_p201_02",
+  "class": "architecture",
+  "title": "Raja's room as found, Shigar fort",
+  "description": "Room with timber window frames open to orchards, before restoration.",
+  "caption_verbatim": "The raja's room on the second floor, as found.",
+  "place": "Shigar fort",
+  "region": "GB – Baltistan",
+  "building_type": "fort/palace",
+  "structural_system": "timber post-and-beam",
+  "materials": [
+   "timber"
+  ],
+  "period": "historic",
+  "image_type": "photo_colour",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dpc1579_p201_03",
+  "class": "architecture",
+  "title": "Shigar fort/palace as found",
+  "description": "Old House with timber gallery over a stone base and steps up to the Garden House.",
+  "caption_verbatim": "Shigar fort/palace as found in . Left, the Old House; right, the steps leading up to the Garden House.",
+  "place": "Shigar fort",
+  "region": "GB – Baltistan",
+  "building_type": "fort/palace",
+  "structural_system": "timber-laced stone masonry",
+  "materials": [
+   "timber",
+   "stone"
+  ],
+  "period": "historic",
+  "image_type": "photo_colour",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dpc1579_p202_01",
+  "class": "construction",
+  "title": "On-site carpentry workshop, Shigar fort",
+  "description": "Carpenters working at benches under a timber shed.",
+  "caption_verbatim": "The on-site carpentry and joinery workshop of the Shigar fort project.",
+  "place": "Shigar fort",
+  "region": "GB – Baltistan",
+  "building_type": "fort/palace",
+  "structural_system": "",
+  "materials": [
+   "timber"
+  ],
+  "period": "conservation_works",
+  "image_type": "photo_colour",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dpc1579_p202_02",
+  "class": "construction",
+  "title": "Rendering walls with stabilised soil plaster, Shigar fort",
+  "description": "Worker applying plaster to an interior wall.",
+  "caption_verbatim": "Rendering interior walls with stabilised soil plaster.",
+  "place": "Shigar fort",
+  "region": "GB – Baltistan",
+  "building_type": "fort/palace",
+  "structural_system": "mud plaster",
+  "materials": [
+   "stabilised soil plaster"
+  ],
+  "period": "conservation_works",
+  "image_type": "photo_colour",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dpc1579_p202_03",
+  "class": "construction",
+  "title": "Mounting new jali screens, Shigar fort",
+  "description": "Workers fitting timber lattice screens into the bay window.",
+  "caption_verbatim": "Mounting new jali screens on the restored bay window of the raja's room on the second floor.",
+  "place": "Shigar fort",
+  "region": "GB – Baltistan",
+  "building_type": "fort/palace",
+  "structural_system": "",
+  "materials": [
+   "timber"
+  ],
+  "period": "conservation_works",
+  "image_type": "photo_colour",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dpc1579_p202_04",
+  "class": "construction",
+  "title": "Courtyard of Shigar fort during works",
+  "description": "Stripped structures with exposed timber frames and stone walls in the fort courtyard.",
+  "caption_verbatim": "The courtyard of the fort on the raised platform during works, after stripping all dilapidated structures and before restoring missing elements.",
+  "place": "Shigar fort",
+  "region": "GB – Baltistan",
+  "building_type": "fort/palace",
+  "structural_system": "timber-laced stone masonry",
+  "materials": [
+   "timber",
+   "stone"
+  ],
+  "period": "conservation_works",
+  "image_type": "photo_colour",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dpc1579_p203_01",
+  "class": "architecture",
+  "title": "Ground-level entrance, Shigar fort",
+  "description": "Doorway in a timber-laced stone wall.",
+  "caption_verbatim": "The ground level entrance to the 'fort on the rock' giving access to a new staircase built into the old watchtower.",
+  "place": "Shigar fort",
+  "region": "GB – Baltistan",
+  "building_type": "fort/palace",
+  "structural_system": "timber-laced stone masonry",
+  "materials": [
+   "timber",
+   "stone"
+  ],
+  "period": "conservation_works",
+  "image_type": "photo_colour",
+  "confidence": "medium",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dpc1579_p203_02",
+  "class": "architecture",
+  "title": "Timber-laced tower with jali window, Shigar fort",
+  "description": "Tall timber-laced stone wall with timber lattice window.",
+  "caption_verbatim": "",
+  "place": "Shigar fort",
+  "region": "GB – Baltistan",
+  "building_type": "fort/palace",
+  "structural_system": "timber-laced stone masonry",
+  "materials": [
+   "timber",
+   "stone"
+  ],
+  "period": "conservation_works",
+  "image_type": "photo_colour",
+  "confidence": "medium",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dpc1579_p203_03",
+  "class": "architecture",
+  "title": "First-floor vestibule of Module II, Shigar fort",
+  "description": "Interior with timber stair and exposed timber-laced wall.",
+  "caption_verbatim": "The first floor vestibule of Module II giving access to the guest rooms of the new Shigar Fort Residence.",
+  "place": "Shigar fort",
+  "region": "GB – Baltistan",
+  "building_type": "fort/palace",
+  "structural_system": "timber-laced stone masonry",
+  "materials": [
+   "timber",
+   "stone"
+  ],
+  "period": "conservation_works",
+  "image_type": "photo_colour",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dpc1579_p204_01",
+  "class": "architecture",
+  "title": "Guest room, Shigar Fort Residence",
+  "description": "Restored guest room with carved timber ceiling and furniture.",
+  "caption_verbatim": "Two typical guest rooms in Module II maintaining the essential architectural features of the old fort/palace.",
+  "place": "Shigar fort",
+  "region": "GB – Baltistan",
+  "building_type": "fort/palace",
+  "structural_system": "",
+  "materials": [
+   "timber"
+  ],
+  "period": "conservation_works",
+  "image_type": "photo_colour",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dpc1579_p204_02",
+  "class": "architecture",
+  "title": "Guest bedroom, Shigar Fort Residence",
+  "description": "Restored bedroom with timber frame and warm lighting.",
+  "caption_verbatim": "Two typical guest rooms in Module II maintaining the essential architectural features of the old fort/palace.",
+  "place": "Shigar fort",
+  "region": "GB – Baltistan",
+  "building_type": "fort/palace",
+  "structural_system": "",
+  "materials": [
+   "timber"
+  ],
+  "period": "conservation_works",
+  "image_type": "photo_colour",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dpc1579_p204_03",
+  "class": "architecture",
+  "title": "Courtyard of Shigar fort at night",
+  "description": "Illuminated courtyard with timber stair and timber-laced walls.",
+  "caption_verbatim": "The courtyard of the restored Shigar fort/palace, now Shigar Fort Residence, at night.",
+  "place": "Shigar fort",
+  "region": "GB – Baltistan",
+  "building_type": "fort/palace",
+  "structural_system": "timber-laced stone masonry",
+  "materials": [
+   "timber",
+   "stone"
+  ],
+  "period": "conservation_works",
+  "image_type": "photo_colour",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dpc1579_p205_01",
+  "class": "architecture",
+  "title": "Audience hall and Old House restaurant, Shigar",
+  "description": "Two views: restored audience hall with carved door, and restaurant with cyclopean stone wall.",
+  "caption_verbatim": "The restored audience hall of Shigar fort, now a museum of Balti woodcarving, with the reinstated central column. Night view of the restaurant in the ground floor of the Old House with 'cyclopean' stone masonry.",
+  "place": "Shigar fort",
+  "region": "GB – Baltistan",
+  "building_type": "fort/palace",
+  "structural_system": "",
+  "materials": [
+   "timber",
+   "stone"
+  ],
+  "period": "conservation_works",
+  "image_type": "photo_colour",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dpc1579_p206_01",
+  "class": "architecture",
+  "title": "Veranda of the Old House, Shigar",
+  "description": "Dining veranda with timber frame overlooking the river.",
+  "caption_verbatim": "The lounge on the first floor of the Old House and the adjacent veranda overlooking the river.",
+  "place": "Shigar fort",
+  "region": "GB – Baltistan",
+  "building_type": "fort/palace",
+  "structural_system": "",
+  "materials": [
+   "timber"
+  ],
+  "period": "conservation_works",
+  "image_type": "photo_colour",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dpc1579_p206_02",
+  "class": "architecture",
+  "title": "Lounge of the Old House, Shigar",
+  "description": "Lounge with exposed timber ceiling joists and green-framed windows.",
+  "caption_verbatim": "The lounge on the first floor of the Old House and the adjacent veranda overlooking the river.",
+  "place": "Shigar fort",
+  "region": "GB – Baltistan",
+  "building_type": "fort/palace",
+  "structural_system": "",
+  "materials": [
+   "timber"
+  ],
+  "period": "conservation_works",
+  "image_type": "photo_colour",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dpc1579_p206_03",
+  "class": "architecture",
+  "title": "Restored Old House, Shigar",
+  "description": "Old House with timber galleries on a stone base, fort behind.",
+  "caption_verbatim": "View of the restored Old House and the entry courtyard to Shigar Fort Residence.",
+  "place": "Shigar fort",
+  "region": "GB – Baltistan",
+  "building_type": "fort/palace",
+  "structural_system": "timber-laced stone masonry",
+  "materials": [
+   "timber",
+   "stone"
+  ],
+  "period": "conservation_works",
+  "image_type": "photo_colour",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dpc1579_p207_01",
+  "class": "architecture",
+  "title": "Back side of Khaplu palace",
+  "description": "Khaplu palace with timber balcony above a rubble-strewn yard.",
+  "caption_verbatim": "View of the back side of Khaplu palace in its present condition.",
+  "place": "Khaplu palace",
+  "region": "GB – Baltistan",
+  "building_type": "fort/palace",
+  "structural_system": "",
+  "materials": [
+   "timber",
+   "stone"
+  ],
+  "period": "historic",
+  "image_type": "photo_colour",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dpc1579_p208_01",
+  "class": "architecture",
+  "title": "Room of Khaplu palace",
+  "description": "Room with timber columns and beams, unrestored.",
+  "caption_verbatim": "A room of Khaplu palace in its typical present condition.",
+  "place": "Khaplu palace",
+  "region": "GB – Baltistan",
+  "building_type": "fort/palace",
+  "structural_system": "timber post-and-beam",
+  "materials": [
+   "timber"
+  ],
+  "period": "historic",
+  "image_type": "photo_colour",
+  "confidence": "medium",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dpc1579_p208_02",
+  "class": "architecture",
+  "title": "Former reception area, Khaplu palace",
+  "description": "Raised timber-framed reception platform within the courtyard.",
+  "caption_verbatim": "The former reception area inside the courtyard of Khaplu palace.",
+  "place": "Khaplu palace",
+  "region": "GB – Baltistan",
+  "building_type": "fort/palace",
+  "structural_system": "timber post-and-beam",
+  "materials": [
+   "timber"
+  ],
+  "period": "historic",
+  "image_type": "photo_colour",
+  "confidence": "medium",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dpc1579_p208_03",
+  "class": "architecture",
+  "title": "Khaplu palace among trees",
+  "description": "Tall whitewashed building among poplars.",
+  "caption_verbatim": "",
+  "place": "Khaplu",
+  "region": "GB – Baltistan",
+  "building_type": "fort/palace",
+  "structural_system": "",
+  "materials": [],
+  "period": "historic",
+  "image_type": "photo_colour",
+  "confidence": "low",
+  "notes": "Identification not certain."
+ },
+ {
+  "candidate_id": "dpc1579_p209_01",
+  "class": "architecture",
+  "title": "Reconstructed roof spire, Sayyed Mohammad astana",
+  "description": "Timber spire on the roof of the shrine.",
+  "caption_verbatim": "The reconstructed roof spire.",
+  "place": "Khaplu",
+  "region": "GB – Baltistan",
+  "building_type": "mosque/khanqah",
+  "structural_system": "",
+  "materials": [
+   "timber"
+  ],
+  "period": "conservation_works",
+  "image_type": "photo_colour",
+  "confidence": "high",
+  "notes": "Shrine/tomb (astana)."
+ },
+ {
+  "candidate_id": "dpc1579_p209_02",
+  "class": "architecture",
+  "title": "Restored shrine enclosure, Sayyed Mohammad astana",
+  "description": "Carved timber lattice enclosure inside the veranda.",
+  "caption_verbatim": "The restored enclosure of the shrine, inside the veranda.",
+  "place": "Khaplu",
+  "region": "GB – Baltistan",
+  "building_type": "mosque/khanqah",
+  "structural_system": "",
+  "materials": [
+   "timber"
+  ],
+  "period": "conservation_works",
+  "image_type": "photo_colour",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dpc1579_p209_03",
+  "class": "architecture",
+  "title": "Sayyed Mohammad astana before restoration",
+  "description": "Small timber shrine with spire among trees, dilapidated.",
+  "caption_verbatim": "The Sayyed Mohammad shrine and tomb (astana) in Khaplu before restoration.",
+  "place": "Khaplu",
+  "region": "GB – Baltistan",
+  "building_type": "mosque/khanqah",
+  "structural_system": "",
+  "materials": [
+   "timber"
+  ],
+  "period": "historic",
+  "image_type": "photo_colour",
+  "confidence": "high",
+  "notes": "Later completely dismantled and rebuilt."
+ },
+ {
+  "candidate_id": "dpc1579_p210_01",
+  "class": "construction",
+  "title": "Stone dressing for Amburiq mosque restoration",
+  "description": "Mason shaping stone blocks on site.",
+  "caption_verbatim": "Works on site during the restoration of Amburiq mosque near Shigar.",
+  "place": "Amburiq mosque, Shigar",
+  "region": "GB – Baltistan",
+  "building_type": "mosque/khanqah",
+  "structural_system": "",
+  "materials": [
+   "stone"
+  ],
+  "period": "conservation_works",
+  "image_type": "photo_colour",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dpc1579_p210_02",
+  "class": "construction",
+  "title": "Reviewing drawings on site, Amburiq mosque",
+  "description": "Man holding a drawing sheet beside timber elements on site.",
+  "caption_verbatim": "Works on site during the restoration of Amburiq mosque near Shigar.",
+  "place": "Amburiq mosque, Shigar",
+  "region": "GB – Baltistan",
+  "building_type": "mosque/khanqah",
+  "structural_system": "",
+  "materials": [
+   "timber"
+  ],
+  "period": "conservation_works",
+  "image_type": "photo_colour",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dpc1579_p210_03",
+  "class": "architecture",
+  "title": "Restored Amburiq mosque",
+  "description": "Timber-laced mosque with lantern on a stone base.",
+  "caption_verbatim": "View of the restored Amburiq mosque.",
+  "place": "Amburiq mosque, Shigar",
+  "region": "GB – Baltistan",
+  "building_type": "mosque/khanqah",
+  "structural_system": "timber-laced stone masonry",
+  "materials": [
+   "timber",
+   "stone"
+  ],
+  "period": "conservation_works",
+  "image_type": "photo_colour",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dpc1579_p211_01",
+  "class": "architecture",
+  "title": "Prayer room in Shigar fort and Khilingrong mosque",
+  "description": "Two views: plastered prayer room interior, and a mosque with carved timber veranda.",
+  "caption_verbatim": "The simple prayer room in Shigar fort/palace, after restoration. The restored Khilingrong mosque near Shigar fort/palace.",
+  "place": "Shigar",
+  "region": "GB – Baltistan",
+  "building_type": "mosque/khanqah",
+  "structural_system": "",
+  "materials": [
+   "timber"
+  ],
+  "period": "conservation_works",
+  "image_type": "photo_colour",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dpc1579_p212_01",
+  "class": "construction",
+  "title": "Timber-laced walls and carved posts",
+  "description": "Interior/veranda with carved timber posts and walls of stone courses alternating with timber bands.",
+  "caption_verbatim": "",
+  "place": "",
+  "region": "GB – Hunza",
+  "building_type": "fort/palace",
+  "structural_system": "timber-laced stone masonry",
+  "materials": [
+   "timber",
+   "stone"
+  ],
+  "period": "historic",
+  "image_type": "photo_bw",
+  "confidence": "medium",
+  "notes": "Probably Altit fort (Altit text on next page); not captioned."
+ },
+ {
+  "candidate_id": "dpc1579_p213_01",
+  "class": "architecture",
+  "title": "Interior of Altit fort",
+  "description": "Dark interior with a carved timber column, door and fallen stones.",
+  "caption_verbatim": "",
+  "place": "Altit fort",
+  "region": "GB – Hunza",
+  "building_type": "fort/palace",
+  "structural_system": "",
+  "materials": [
+   "timber",
+   "stone"
+  ],
+  "period": "historic",
+  "image_type": "photo_bw",
+  "confidence": "medium",
+  "notes": "Page discusses decaying Altit fort."
+ },
+ {
+  "candidate_id": "dpc1579_p213_02",
+  "class": "architecture",
+  "title": "Decaying interior, Altit fort",
+  "description": "Interior with carved posts, debris and a seated figure.",
+  "caption_verbatim": "",
+  "place": "Altit fort",
+  "region": "GB – Hunza",
+  "building_type": "fort/palace",
+  "structural_system": "",
+  "materials": [
+   "timber",
+   "stone"
+  ],
+  "period": "historic",
+  "image_type": "photo_bw",
+  "confidence": "medium",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dpc1579_p214_01",
+  "class": "architecture",
+  "title": "Aerial view of Shigar fort in its oasis",
+  "description": "Aerial view over trees with the fort among them and the valley beyond.",
+  "caption_verbatim": "Fig. . Aerial view of Shigar fort in the Shigar oasis, with a sweeping view towards the Indus valley.",
+  "place": "Shigar",
+  "region": "GB – Baltistan",
+  "building_type": "fort/palace",
+  "structural_system": "",
+  "materials": [],
+  "period": "historic",
+  "image_type": "photo_bw",
+  "confidence": "low",
+  "notes": "Fort small in frame."
+ },
+ {
+  "candidate_id": "dpc1579_p214_02",
+  "class": "architecture",
+  "title": "Shigar fort and village from the cliff",
+  "description": "View down on the fort and surrounding village houses.",
+  "caption_verbatim": "Fig. . View of the fort (centre) from the cliff above the fort. Shigar village is in the ...",
+  "place": "Shigar",
+  "region": "GB – Baltistan",
+  "building_type": "settlement",
+  "structural_system": "",
+  "materials": [],
+  "period": "historic",
+  "image_type": "photo_bw",
+  "confidence": "medium",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dpc1579_p215_01",
+  "class": "architecture",
+  "title": "Site plan of Shigar fort complex",
+  "description": "Site plan showing fort, Old House, Garden House, garden and stream.",
+  "caption_verbatim": "Fig. . Site plan of Shigar fort/palace complex, which clearly identifies the three 'modules'.",
+  "place": "Shigar fort",
+  "region": "GB – Baltistan",
+  "building_type": "fort/palace",
+  "structural_system": "",
+  "materials": [],
+  "period": "conservation_works",
+  "image_type": "plan",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dpc1579_p215_02",
+  "class": "construction",
+  "title": "Shigar fort enveloped in scaffolding",
+  "description": "Fort complex wrapped in scaffolding seen from the river.",
+  "caption_verbatim": "Fig. . View from the river of Shigar fort complex enveloped in scaffolding, seen from the south-east.",
+  "place": "Shigar fort",
+  "region": "GB – Baltistan",
+  "building_type": "fort/palace",
+  "structural_system": "",
+  "materials": [],
+  "period": "conservation_works",
+  "image_type": "photo_bw",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dpc1579_p216_01",
+  "class": "architecture",
+  "title": "Old House and Garden House, Shigar",
+  "description": "Timber galleried buildings flanking a stone stair, scaffolding behind.",
+  "caption_verbatim": "",
+  "place": "Shigar fort",
+  "region": "GB – Baltistan",
+  "building_type": "fort/palace",
+  "structural_system": "timber-laced stone masonry",
+  "materials": [
+   "timber",
+   "stone"
+  ],
+  "period": "conservation_works",
+  "image_type": "photo_bw",
+  "confidence": "medium",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dpc1579_p216_02",
+  "class": "architecture",
+  "title": "Timber gallery building, Shigar fort",
+  "description": "Building with timber balcony on a stone base, scaffolding behind.",
+  "caption_verbatim": "",
+  "place": "Shigar fort",
+  "region": "GB – Baltistan",
+  "building_type": "fort/palace",
+  "structural_system": "",
+  "materials": [
+   "timber",
+   "stone"
+  ],
+  "period": "conservation_works",
+  "image_type": "photo_bw",
+  "confidence": "medium",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dpc1579_p217_01",
+  "class": "architecture",
+  "title": "Shigar fort and Old House",
+  "description": "Fort/palace block with stone base among trees.",
+  "caption_verbatim": "",
+  "place": "Shigar fort",
+  "region": "GB – Baltistan",
+  "building_type": "fort/palace",
+  "structural_system": "",
+  "materials": [
+   "stone",
+   "timber"
+  ],
+  "period": "historic",
+  "image_type": "photo_bw",
+  "confidence": "medium",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dpc1579_p218_01",
+  "class": "construction",
+  "title": "South front of Shigar fort platform",
+  "description": "Massive stonework with reinforcing timber 'cators' forming the raised platform, timber-laced walls above.",
+  "caption_verbatim": "Fig. . The restored south front showing the massive stonework and reinforcing 'cators' forming the raised platform.",
+  "place": "Shigar fort",
+  "region": "GB – Baltistan",
+  "building_type": "fort/palace",
+  "structural_system": "timber-laced stone masonry",
+  "materials": [
+   "stone",
+   "timber"
+  ],
+  "period": "conservation_works",
+  "image_type": "photo_bw",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dpc1579_p219_01",
+  "class": "architecture",
+  "title": "Plan of Shigar fort",
+  "description": "Line plan of the fort complex.",
+  "caption_verbatim": "",
+  "place": "Shigar fort",
+  "region": "GB – Baltistan",
+  "building_type": "fort/palace",
+  "structural_system": "",
+  "materials": [],
+  "period": "historic",
+  "image_type": "plan",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dpc1579_p219_02",
+  "class": "architecture",
+  "title": "Projecting balcony, Shigar fort",
+  "description": "Timber projecting balcony of the top room with missing jali windows.",
+  "caption_verbatim": "Fig. . The projecting balcony of the top room (with missing jali windows).",
+  "place": "Shigar fort",
+  "region": "GB – Baltistan",
+  "building_type": "fort/palace",
+  "structural_system": "",
+  "materials": [
+   "timber"
+  ],
+  "period": "historic",
+  "image_type": "photo_bw",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dpc1579_p220_01",
+  "class": "architecture",
+  "title": "South elevation of Module I, Shigar fort",
+  "description": "Measured elevation showing timber-laced walls on the stone platform around the rock.",
+  "caption_verbatim": "Fig. . The south elevation (Module I) of Shigar fort sitting on the platform built around the rock.",
+  "place": "Shigar fort",
+  "region": "GB – Baltistan",
+  "building_type": "fort/palace",
+  "structural_system": "timber-laced stone masonry",
+  "materials": [],
+  "period": "historic",
+  "image_type": "elevation",
+  "confidence": "high",
+  "notes": "Caption read from crop."
+ },
+ {
+  "candidate_id": "dpc1579_p221_01",
+  "class": "architecture",
+  "title": "Fort walls rising beside the rock, Shigar",
+  "description": "Timber-laced walls and jali windows above a huge boulder and passage.",
+  "caption_verbatim": "",
+  "place": "Shigar fort",
+  "region": "GB – Baltistan",
+  "building_type": "fort/palace",
+  "structural_system": "timber-laced stone masonry",
+  "materials": [
+   "timber",
+   "stone"
+  ],
+  "period": "historic",
+  "image_type": "photo_bw",
+  "confidence": "medium",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dpc1579_p221_02",
+  "class": "architecture",
+  "title": "Main entrance door, Shigar fort",
+  "description": "Carved timber door frame set into a timber-laced wall.",
+  "caption_verbatim": "",
+  "place": "Shigar fort",
+  "region": "GB – Baltistan",
+  "building_type": "fort/palace",
+  "structural_system": "timber-laced stone masonry",
+  "materials": [
+   "timber",
+   "stone"
+  ],
+  "period": "historic",
+  "image_type": "photo_bw",
+  "confidence": "medium",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dpc1579_p222_01",
+  "class": "architecture",
+  "title": "Elevations of Shigar fort",
+  "description": "Measured eastern and western elevations.",
+  "caption_verbatim": "Figs. -. Elevations and sections of Shigar fort/palace. Above, the eastern elevation as found; middle, the western elevation in restored condition.",
+  "place": "Shigar fort",
+  "region": "GB – Baltistan",
+  "building_type": "fort/palace",
+  "structural_system": "",
+  "materials": [],
+  "period": "conservation_works",
+  "image_type": "elevation",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dpc1579_p222_02",
+  "class": "architecture",
+  "title": "Section through Modules I and II, Shigar fort",
+  "description": "Measured north-south section.",
+  "caption_verbatim": "Figs. -. ... below, the north-south section through Modules I and II as found.",
+  "place": "Shigar fort",
+  "region": "GB – Baltistan",
+  "building_type": "fort/palace",
+  "structural_system": "",
+  "materials": [],
+  "period": "historic",
+  "image_type": "section",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dpc1579_p223_01",
+  "class": "construction",
+  "title": "Restoration work around the courtyard, Shigar fort",
+  "description": "Courtyard with partly dismantled structures and timber stacks.",
+  "caption_verbatim": "Figs. , . Two phases of restoration work around the courtyard on the upper platform.",
+  "place": "Shigar fort",
+  "region": "GB – Baltistan",
+  "building_type": "fort/palace",
+  "structural_system": "timber-laced stone masonry",
+  "materials": [
+   "timber",
+   "stone"
+  ],
+  "period": "conservation_works",
+  "image_type": "photo_bw",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dpc1579_p223_02",
+  "class": "construction",
+  "title": "Upper floor reconstruction of Module I, Shigar fort",
+  "description": "Courtyard during reconstruction with exposed walls and timbers.",
+  "caption_verbatim": "Figs. , . Two phases of restoration work around the courtyard on the upper platform.",
+  "place": "Shigar fort",
+  "region": "GB – Baltistan",
+  "building_type": "fort/palace",
+  "structural_system": "timber-laced stone masonry",
+  "materials": [
+   "timber",
+   "stone"
+  ],
+  "period": "conservation_works",
+  "image_type": "photo_bw",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dpc1579_p224_01",
+  "class": "architecture",
+  "title": "Completed restoration of Modules I and II, Shigar",
+  "description": "Restored timber-laced fort buildings with new external stairway.",
+  "caption_verbatim": "Fig. . Completed restoration of Modules I and II, with the new external wall of the audience hall rebuilt on the old foundations, and a new external stairway leading to the upper floor.",
+  "place": "Shigar fort",
+  "region": "GB – Baltistan",
+  "building_type": "fort/palace",
+  "structural_system": "timber-laced stone masonry",
+  "materials": [
+   "timber",
+   "stone"
+  ],
+  "period": "conservation_works",
+  "image_type": "photo_bw",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dpc1579_p226_01",
+  "class": "architecture",
+  "title": "Eastern wing (Module I) after restoration, Shigar",
+  "description": "Exterior of timber-laced wing with projecting upper floor.",
+  "caption_verbatim": "Figs. , . The eastern wing (Module I) before restoration, seen from the inner courtyard, and after restoration, seen from outside.",
+  "place": "Shigar fort",
+  "region": "GB – Baltistan",
+  "building_type": "fort/palace",
+  "structural_system": "timber-laced stone masonry",
+  "materials": [
+   "timber",
+   "stone"
+  ],
+  "period": "conservation_works",
+  "image_type": "photo_bw",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dpc1579_p226_02",
+  "class": "construction",
+  "title": "Eastern wing (Module I) before restoration, Shigar",
+  "description": "Roofless wing showing timber frame, cribbage and masonry, with debris.",
+  "caption_verbatim": "Figs. , . The eastern wing (Module I) before restoration, seen from the inner courtyard, and after restoration, seen from outside.",
+  "place": "Shigar fort",
+  "region": "GB – Baltistan",
+  "building_type": "fort/palace",
+  "structural_system": "timber-laced stone masonry",
+  "materials": [
+   "timber",
+   "stone"
+  ],
+  "period": "conservation_works",
+  "image_type": "photo_bw",
+  "confidence": "medium",
+  "notes": "Shows exposed structural frame."
+ },
+ {
+  "candidate_id": "dpc1579_p227_01",
+  "class": "construction",
+  "title": "Uncovering the old audience hall pillars, Shigar",
+  "description": "Four views: carved pillar buried in a later rubble infill wall, the extracted pillar, and propped beams during works.",
+  "caption_verbatim": "Figs. -. Above, the old central pillar 'buried' in the more recent ... infill wall, and highlighted in its original ...",
+  "place": "Shigar fort",
+  "region": "GB – Baltistan",
+  "building_type": "fort/palace",
+  "structural_system": "timber post-and-beam",
+  "materials": [
+   "timber",
+   "stone"
+  ],
+  "period": "conservation_works",
+  "image_type": "photo_bw",
+  "confidence": "medium",
+  "notes": "Caption partially legible in crop."
+ },
+ {
+  "candidate_id": "dpc1579_p228_01",
+  "class": "architecture",
+  "title": "Timber-laced walls along a passage, Shigar fort",
+  "description": "Narrow passage between walls of alternating timber and stone courses.",
+  "caption_verbatim": "",
+  "place": "Shigar fort",
+  "region": "GB – Baltistan",
+  "building_type": "fort/palace",
+  "structural_system": "timber-laced stone masonry",
+  "materials": [
+   "timber",
+   "stone"
+  ],
+  "period": "conservation_works",
+  "image_type": "photo_bw",
+  "confidence": "medium",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dpc1579_p228_02",
+  "class": "architecture",
+  "title": "Restored audience hall with central pillar, Shigar",
+  "description": "Hall with carved central column, beams and carved door frame.",
+  "caption_verbatim": "Figs. -. Left, the restored audience hall with the old central pillar ...",
+  "place": "Shigar fort",
+  "region": "GB – Baltistan",
+  "building_type": "fort/palace",
+  "structural_system": "timber post-and-beam",
+  "materials": [
+   "timber"
+  ],
+  "period": "conservation_works",
+  "image_type": "photo_bw",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dpc1579_p229_01",
+  "class": "architecture",
+  "title": "Plan of the Old House, Shigar",
+  "description": "Measured floor plan (furnished or structural) of the Old House building.",
+  "caption_verbatim": "",
+  "place": "Shigar fort",
+  "region": "GB – Baltistan",
+  "building_type": "fort/palace",
+  "structural_system": "",
+  "materials": [],
+  "period": "conservation_works",
+  "image_type": "plan",
+  "confidence": "medium",
+  "notes": "Referenced as plans of the Old House on plate page."
+ },
+ {
+  "candidate_id": "dpc1579_p229_02",
+  "class": "architecture",
+  "title": "Plan of the Old House, Shigar",
+  "description": "Measured floor plan (furnished or structural) of the Old House building.",
+  "caption_verbatim": "",
+  "place": "Shigar fort",
+  "region": "GB – Baltistan",
+  "building_type": "fort/palace",
+  "structural_system": "",
+  "materials": [],
+  "period": "conservation_works",
+  "image_type": "plan",
+  "confidence": "medium",
+  "notes": "Referenced as plans of the Old House on plate page."
+ },
+ {
+  "candidate_id": "dpc1579_p229_03",
+  "class": "architecture",
+  "title": "Plan of the Old House, Shigar",
+  "description": "Measured floor plan (furnished or structural) of the Old House building.",
+  "caption_verbatim": "",
+  "place": "Shigar fort",
+  "region": "GB – Baltistan",
+  "building_type": "fort/palace",
+  "structural_system": "",
+  "materials": [],
+  "period": "conservation_works",
+  "image_type": "plan",
+  "confidence": "medium",
+  "notes": "Referenced as plans of the Old House on plate page."
+ },
+ {
+  "candidate_id": "dpc1579_p229_04",
+  "class": "architecture",
+  "title": "Plan of the Old House, Shigar",
+  "description": "Measured floor plan (furnished or structural) of the Old House building.",
+  "caption_verbatim": "",
+  "place": "Shigar fort",
+  "region": "GB – Baltistan",
+  "building_type": "fort/palace",
+  "structural_system": "",
+  "materials": [],
+  "period": "conservation_works",
+  "image_type": "plan",
+  "confidence": "medium",
+  "notes": "Referenced as plans of the Old House on plate page."
+ },
+ {
+  "candidate_id": "dpc1579_p230_01",
+  "class": "architecture",
+  "title": "Old House restaurant interior, Shigar",
+  "description": "Dining room with timber ceiling joists.",
+  "caption_verbatim": "",
+  "place": "Shigar fort",
+  "region": "GB – Baltistan",
+  "building_type": "fort/palace",
+  "structural_system": "",
+  "materials": [
+   "timber"
+  ],
+  "period": "conservation_works",
+  "image_type": "photo_bw",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dpc1579_p230_02",
+  "class": "architecture",
+  "title": "Old House exterior, Shigar",
+  "description": "Building with timber gallery over stone ground floor.",
+  "caption_verbatim": "",
+  "place": "Shigar fort",
+  "region": "GB – Baltistan",
+  "building_type": "fort/palace",
+  "structural_system": "timber-laced stone masonry",
+  "materials": [
+   "timber",
+   "stone"
+  ],
+  "period": "conservation_works",
+  "image_type": "photo_bw",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dpc1579_p230_03",
+  "class": "architecture",
+  "title": "Restaurant with cyclopean masonry, Shigar",
+  "description": "Dining room with a large-stone wall.",
+  "caption_verbatim": "",
+  "place": "Shigar fort",
+  "region": "GB – Baltistan",
+  "building_type": "fort/palace",
+  "structural_system": "",
+  "materials": [
+   "stone",
+   "timber"
+  ],
+  "period": "conservation_works",
+  "image_type": "photo_bw",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dpc1579_p230_04",
+  "class": "architecture",
+  "title": "Old House veranda, Shigar",
+  "description": "Veranda dining area overlooking the stream.",
+  "caption_verbatim": "",
+  "place": "Shigar fort",
+  "region": "GB – Baltistan",
+  "building_type": "fort/palace",
+  "structural_system": "",
+  "materials": [
+   "timber"
+  ],
+  "period": "conservation_works",
+  "image_type": "photo_bw",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dpc1579_p231_01",
+  "class": "architecture",
+  "title": "First upper level plan, Shigar palace",
+  "description": "Plan of an upper level after restoration with numbered rooms.",
+  "caption_verbatim": "Figs. -. Plans of the three upper levels of Shigar palace (above the platform) after restoration and conversion into a guest residence.",
+  "place": "Shigar fort",
+  "region": "GB – Baltistan",
+  "building_type": "fort/palace",
+  "structural_system": "",
+  "materials": [],
+  "period": "conservation_works",
+  "image_type": "plan",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dpc1579_p231_02",
+  "class": "architecture",
+  "title": "Second upper level plan, Shigar palace",
+  "description": "Plan of an upper level after restoration.",
+  "caption_verbatim": "Figs. -. Plans of the three upper levels of Shigar palace (above the platform) after restoration and conversion into a guest residence.",
+  "place": "Shigar fort",
+  "region": "GB – Baltistan",
+  "building_type": "fort/palace",
+  "structural_system": "",
+  "materials": [],
+  "period": "conservation_works",
+  "image_type": "plan",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dpc1579_p231_03",
+  "class": "architecture",
+  "title": "Third upper level plan, Shigar palace",
+  "description": "Plan of the top level after restoration.",
+  "caption_verbatim": "Figs. -. Plans of the three upper levels of Shigar palace (above the platform) after restoration and conversion into a guest residence.",
+  "place": "Shigar fort",
+  "region": "GB – Baltistan",
+  "building_type": "fort/palace",
+  "structural_system": "",
+  "materials": [],
+  "period": "conservation_works",
+  "image_type": "plan",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dpc1579_p232_01",
+  "class": "architecture",
+  "title": "Raja's room with jali windows, Shigar Fort Residence",
+  "description": "Restored interior with timber ceiling and fittings.",
+  "caption_verbatim": "",
+  "place": "Shigar fort",
+  "region": "GB – Baltistan",
+  "building_type": "fort/palace",
+  "structural_system": "",
+  "materials": [
+   "timber"
+  ],
+  "period": "conservation_works",
+  "image_type": "photo_bw",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dpc1579_p232_02",
+  "class": "architecture",
+  "title": "Guest room, Shigar Fort Residence",
+  "description": "Restored interior with timber ceiling and fittings.",
+  "caption_verbatim": "",
+  "place": "Shigar fort",
+  "region": "GB – Baltistan",
+  "building_type": "fort/palace",
+  "structural_system": "",
+  "materials": [
+   "timber"
+  ],
+  "period": "conservation_works",
+  "image_type": "photo_bw",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dpc1579_p232_03",
+  "class": "architecture",
+  "title": "Guest room, Shigar Fort Residence",
+  "description": "Restored interior with timber ceiling and fittings.",
+  "caption_verbatim": "",
+  "place": "Shigar fort",
+  "region": "GB – Baltistan",
+  "building_type": "fort/palace",
+  "structural_system": "",
+  "materials": [
+   "timber"
+  ],
+  "period": "conservation_works",
+  "image_type": "photo_bw",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dpc1579_p232_04",
+  "class": "architecture",
+  "title": "Guest room with carved ceiling, Shigar Fort Residence",
+  "description": "Restored interior with timber ceiling and fittings.",
+  "caption_verbatim": "",
+  "place": "Shigar fort",
+  "region": "GB – Baltistan",
+  "building_type": "fort/palace",
+  "structural_system": "",
+  "materials": [
+   "timber"
+  ],
+  "period": "conservation_works",
+  "image_type": "photo_bw",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dpc1579_p232_05",
+  "class": "architecture",
+  "title": "Audience hall museum, Shigar Fort Residence",
+  "description": "Restored interior with timber ceiling and fittings.",
+  "caption_verbatim": "",
+  "place": "Shigar fort",
+  "region": "GB – Baltistan",
+  "building_type": "fort/palace",
+  "structural_system": "",
+  "materials": [
+   "timber"
+  ],
+  "period": "conservation_works",
+  "image_type": "photo_bw",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dpc1579_p232_06",
+  "class": "architecture",
+  "title": "Guest room with carved arcade, Shigar Fort Residence",
+  "description": "Restored interior with timber ceiling and fittings.",
+  "caption_verbatim": "",
+  "place": "Shigar fort",
+  "region": "GB – Baltistan",
+  "building_type": "fort/palace",
+  "structural_system": "",
+  "materials": [
+   "timber"
+  ],
+  "period": "conservation_works",
+  "image_type": "photo_bw",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dpc1579_p233_01",
+  "class": "architecture",
+  "title": "General view of Shigar fort complex after restoration",
+  "description": "Timber galleried buildings, stairs and courtyard.",
+  "caption_verbatim": "Fig. . General view of the fort/palace complex from the entrance (after restoration), with the Old House to the left and the Garden House to the right.",
+  "place": "Shigar fort",
+  "region": "GB – Baltistan",
+  "building_type": "fort/palace",
+  "structural_system": "",
+  "materials": [
+   "timber",
+   "stone"
+  ],
+  "period": "conservation_works",
+  "image_type": "photo_bw",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dpc1579_p234_01",
+  "class": "architecture",
+  "title": "Site plan of Shigar Fort Residence",
+  "description": "Site plan with fort, gardens, baradari and legend.",
+  "caption_verbatim": "Fig. . Site plan of the Shigar ...",
+  "place": "Shigar fort",
+  "region": "GB – Baltistan",
+  "building_type": "fort/palace",
+  "structural_system": "",
+  "materials": [],
+  "period": "conservation_works",
+  "image_type": "plan",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dpc1579_p235_01",
+  "class": "architecture",
+  "title": "Window with jali panels, Shigar fort",
+  "description": "Window bay with carved lattice panels in a timber-laced wall.",
+  "caption_verbatim": "",
+  "place": "Shigar fort",
+  "region": "GB – Baltistan",
+  "building_type": "fort/palace",
+  "structural_system": "",
+  "materials": [
+   "timber"
+  ],
+  "period": "conservation_works",
+  "image_type": "photo_bw",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dpc1579_p235_02",
+  "class": "construction",
+  "title": "Bathroom shaft in light infill construction, Shigar",
+  "description": "Timber-framed light infill partition being built within a room.",
+  "caption_verbatim": "Fig. . Bathroom (left) and ventilation shaft being built as light infill construction (to be plastered over) in one of the rooms.",
+  "place": "Shigar fort",
+  "region": "GB – Baltistan",
+  "building_type": "fort/palace",
+  "structural_system": "",
+  "materials": [
+   "timber"
+  ],
+  "period": "conservation_works",
+  "image_type": "photo_bw",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dpc1579_p235_03",
+  "class": "construction",
+  "title": "Living room under preparation, Shigar fort",
+  "description": "Room with timber window frames and exposed floor joists during works.",
+  "caption_verbatim": "Living room (with projecting balcony) during preparation",
+  "place": "Shigar fort",
+  "region": "GB – Baltistan",
+  "building_type": "fort/palace",
+  "structural_system": "",
+  "materials": [
+   "timber"
+  ],
+  "period": "conservation_works",
+  "image_type": "photo_bw",
+  "confidence": "medium",
+  "notes": "Caption partially legible in crop."
+ },
+ {
+  "candidate_id": "dpc1579_p236_01",
+  "class": "architecture",
+  "title": "Staircase and corridor, Shigar fort",
+  "description": "Timber staircase and corridor with timber-laced walls.",
+  "caption_verbatim": "Fig. . Staircase and corridor on the first floor of Module , with locally woven carpets on the floor.",
+  "place": "Shigar fort",
+  "region": "GB – Baltistan",
+  "building_type": "fort/palace",
+  "structural_system": "",
+  "materials": [
+   "timber"
+  ],
+  "period": "conservation_works",
+  "image_type": "photo_bw",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dpc1579_p238_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "dpc1579_p239_01",
+  "class": "architecture",
+  "title": "Baradari pavilion in the Shigar fort garden",
+  "description": "Small pavilion in a garden with stone-edged pool.",
+  "caption_verbatim": "",
+  "place": "Shigar fort",
+  "region": "GB – Baltistan",
+  "building_type": "pavilion",
+  "structural_system": "",
+  "materials": [],
+  "period": "conservation_works",
+  "image_type": "photo_bw",
+  "confidence": "low",
+  "notes": "Building small in frame."
+ },
+ {
+  "candidate_id": "dpc1579_p239_02",
+  "class": "architecture",
+  "title": "Baradari pavilion and pool, Shigar",
+  "description": "Pavilion surrounded by a pool and flower beds.",
+  "caption_verbatim": "",
+  "place": "Shigar fort",
+  "region": "GB – Baltistan",
+  "building_type": "pavilion",
+  "structural_system": "",
+  "materials": [],
+  "period": "conservation_works",
+  "image_type": "photo_bw",
+  "confidence": "medium",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dpc1579_p240_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "dpc1579_p240_02",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "dpc1579_p240_03",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "dpc1579_p242_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "dpc1579_p243_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "dpc1579_p243_02",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "dpc1579_p244_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "dpc1579_p246_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "dpc1579_p247_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "dpc1579_p252_01",
+  "class": "architecture",
+  "title": "Aerial view of Altit fort and village",
+  "description": "Altit fort on its rock with dense village houses below.",
+  "caption_verbatim": "",
+  "place": "Altit",
+  "region": "GB – Hunza",
+  "building_type": "settlement",
+  "structural_system": "",
+  "materials": [],
+  "period": "historic",
+  "image_type": "photo_bw",
+  "confidence": "medium",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dpc1579_p253_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "dpc1579_p253_02",
+  "class": "architecture",
+  "title": "Village street in Karimabad",
+  "description": "Street with single-storey shops/houses and pedestrians.",
+  "caption_verbatim": "",
+  "place": "Karimabad",
+  "region": "GB – Hunza",
+  "building_type": "settlement",
+  "structural_system": "",
+  "materials": [],
+  "period": "modern",
+  "image_type": "photo_bw",
+  "confidence": "low",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dpc1579_p254_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "dpc1579_p258_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "dpc1579_p256_01",
+  "class": "architecture",
+  "title": "Village spine before sewerage works, Karimabad",
+  "description": "Stepped alley under a house with timber balcony.",
+  "caption_verbatim": "Figs. , . The main village spine leading up to Baltit fort, before and after installing sewerage collectors and flag stone pavements.",
+  "place": "Karimabad",
+  "region": "GB – Hunza",
+  "building_type": "settlement",
+  "structural_system": "",
+  "materials": [
+   "stone",
+   "timber"
+  ],
+  "period": "traditional",
+  "image_type": "photo_bw",
+  "confidence": "medium",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dpc1579_p256_02",
+  "class": "construction",
+  "title": "Village spine during works, Karimabad",
+  "description": "Alley with rubble and people, apparently during paving works.",
+  "caption_verbatim": "Figs. , . The main village spine leading up to Baltit fort, before and after installing sewerage collectors and flag stone pavements.",
+  "place": "Karimabad",
+  "region": "GB – Hunza",
+  "building_type": "settlement",
+  "structural_system": "",
+  "materials": [
+   "stone"
+  ],
+  "period": "conservation_works",
+  "image_type": "photo_bw",
+  "confidence": "low",
+  "notes": "Unclear whether before or during works."
+ },
+ {
+  "candidate_id": "dpc1579_p260_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "dpc1579_p261_01",
+  "class": "construction",
+  "title": "Rehabilitating a house below Baltit fort",
+  "description": "Roofless stone house with timber beams being reconstructed on a hillside.",
+  "caption_verbatim": "Rehabilitating a house on the steep hillside below Baltit fort.",
+  "place": "Karimabad",
+  "region": "GB – Hunza",
+  "building_type": "house",
+  "structural_system": "rubble masonry",
+  "materials": [
+   "stone",
+   "timber"
+  ],
+  "period": "conservation_works",
+  "image_type": "photo_colour",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dpc1579_p261_02",
+  "class": "architecture",
+  "title": "Residential alleyway in Karimabad before rehabilitation",
+  "description": "Stone houses and stepped alley.",
+  "caption_verbatim": ". One of the horizontal residential alleyways in Karimabad, before rehabilitation.",
+  "place": "Karimabad",
+  "region": "GB – Hunza",
+  "building_type": "settlement",
+  "structural_system": "rubble masonry",
+  "materials": [
+   "stone"
+  ],
+  "period": "traditional",
+  "image_type": "photo_colour",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dpc1579_p261_03",
+  "class": "architecture",
+  "title": "Rehabilitated house, Karimabad",
+  "description": "Mud-plastered house with timber door frame and woman in doorway.",
+  "caption_verbatim": "The first of many rehabilitated houses ...",
+  "place": "Karimabad",
+  "region": "GB – Hunza",
+  "building_type": "house",
+  "structural_system": "",
+  "materials": [
+   "mud plaster",
+   "timber"
+  ],
+  "period": "conservation_works",
+  "image_type": "photo_colour",
+  "confidence": "medium",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dpc1579_p261_04",
+  "class": "architecture",
+  "title": "Alley in Karimabad",
+  "description": "Narrow stone alley with timber ladder and houses.",
+  "caption_verbatim": "",
+  "place": "Karimabad",
+  "region": "GB – Hunza",
+  "building_type": "settlement",
+  "structural_system": "rubble masonry",
+  "materials": [
+   "stone"
+  ],
+  "period": "traditional",
+  "image_type": "photo_colour",
+  "confidence": "medium",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dpc1579_p262_01",
+  "class": "architecture",
+  "title": "Karimabad lane leading to Baltit fort",
+  "description": "Stone-walled lane with the fort in the distance.",
+  "caption_verbatim": "",
+  "place": "Karimabad",
+  "region": "GB – Hunza",
+  "building_type": "settlement",
+  "structural_system": "",
+  "materials": [
+   "stone"
+  ],
+  "period": "traditional",
+  "image_type": "photo_colour",
+  "confidence": "medium",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dpc1579_p263_01",
+  "class": "construction",
+  "title": "Digging sanitation channels, Karimabad",
+  "description": "Residents digging channels under a narrow alley.",
+  "caption_verbatim": "Residents participate in the village upgrading works in Karimabad by digging channels for the sanitation system under the narrow alleyways.",
+  "place": "Karimabad",
+  "region": "GB – Hunza",
+  "building_type": "settlement",
+  "structural_system": "",
+  "materials": [
+   "stone"
+  ],
+  "period": "conservation_works",
+  "image_type": "photo_colour",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dpc1579_p263_02",
+  "class": "construction",
+  "title": "Housing renewal under way, Karimabad",
+  "description": "Workers among stone houses during renewal works.",
+  "caption_verbatim": "The housing renewal project in Karimabad well under way.",
+  "place": "Karimabad",
+  "region": "GB – Hunza",
+  "building_type": "house",
+  "structural_system": "",
+  "materials": [
+   "stone"
+  ],
+  "period": "conservation_works",
+  "image_type": "photo_colour",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dpc1579_p264_01",
+  "class": "architecture",
+  "title": "Rehabilitated traditional house, Karimabad",
+  "description": "Two views: house exterior and living room with central stove.",
+  "caption_verbatim": "A rehabilitated traditional house in Karimabad, with the cooking and heating stove in the centre of the living room.",
+  "place": "Karimabad",
+  "region": "GB – Hunza",
+  "building_type": "house",
+  "structural_system": "",
+  "materials": [
+   "stone",
+   "timber"
+  ],
+  "period": "conservation_works",
+  "image_type": "photo_colour",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dpc1579_p265_01",
+  "class": "construction",
+  "title": "Ganish jataq during rehabilitation",
+  "description": "Community square with timber mosques and rubble during works.",
+  "caption_verbatim": "The old jataq (community square) of Ganish during the community-driven rehabilitation works.",
+  "place": "Ganish",
+  "region": "GB – Hunza",
+  "building_type": "mosque/khanqah",
+  "structural_system": "",
+  "materials": [
+   "timber",
+   "stone"
+  ],
+  "period": "conservation_works",
+  "image_type": "photo_colour",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dpc1579_p265_02",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "dpc1579_p266_01",
+  "class": "architecture",
+  "title": "Rehabilitated jataq with family mosques, Ganish",
+  "description": "Timber mosques around the square, watchtower behind.",
+  "caption_verbatim": "The rehabilitated jataq with the restored small family mosques surrounding it.",
+  "place": "Ganish",
+  "region": "GB – Hunza",
+  "building_type": "mosque/khanqah",
+  "structural_system": "",
+  "materials": [
+   "timber",
+   "stone"
+  ],
+  "period": "conservation_works",
+  "image_type": "photo_colour",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dpc1579_p267_01",
+  "class": "construction",
+  "title": "Reconstructing a house in the enclosure wall, Ganish",
+  "description": "Workers among stone blocks reconstructing a dilapidated house.",
+  "caption_verbatim": "Reconstructing a dilapidated house to fill the gap in the enclosure wall of the village of Ganish.",
+  "place": "Ganish",
+  "region": "GB – Hunza",
+  "building_type": "house",
+  "structural_system": "rubble masonry",
+  "materials": [
+   "stone",
+   "timber"
+  ],
+  "period": "conservation_works",
+  "image_type": "photo_colour",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dpc1579_p267_02",
+  "class": "construction",
+  "title": "Ganish community pond during works",
+  "description": "Drained pond area with workers and village behind.",
+  "caption_verbatim": "The community pond in front of the fortified village of Ganish during the rehabilitation works.",
+  "place": "Ganish",
+  "region": "GB – Hunza",
+  "building_type": "public building",
+  "structural_system": "",
+  "materials": [
+   "stone"
+  ],
+  "period": "conservation_works",
+  "image_type": "photo_colour",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dpc1579_p267_03",
+  "class": "architecture",
+  "title": "Ganish community pond after completion",
+  "description": "Pond with surrounding walls and buildings.",
+  "caption_verbatim": "The community pond in front of the fortified village of Ganish ... after completion.",
+  "place": "Ganish",
+  "region": "GB – Hunza",
+  "building_type": "public building",
+  "structural_system": "",
+  "materials": [
+   "stone"
+  ],
+  "period": "conservation_works",
+  "image_type": "photo_colour",
+  "confidence": "medium",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dpc1579_p268_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "dpc1579_p268_02",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "dpc1579_p268_03",
+  "class": "architecture",
+  "title": "Rehabilitated entry zone of Ganish",
+  "description": "Pond edge with stone walls and meeting space under trees.",
+  "caption_verbatim": "The rehabilitated entry zone to the village of Ganish on the other side of the pond: a restored meeting space for the village elders.",
+  "place": "Ganish",
+  "region": "GB – Hunza",
+  "building_type": "settlement",
+  "structural_system": "",
+  "materials": [
+   "stone"
+  ],
+  "period": "conservation_works",
+  "image_type": "photo_colour",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dpc1579_p269_01",
+  "class": "construction",
+  "title": "Repairing a house in Altit village",
+  "description": "Stone houses with people working, fort behind.",
+  "caption_verbatim": "Community participation in the rehabilitation programme for Altit village: repairing an individual house ...",
+  "place": "Altit",
+  "region": "GB – Hunza",
+  "building_type": "house",
+  "structural_system": "",
+  "materials": [
+   "stone"
+  ],
+  "period": "conservation_works",
+  "image_type": "photo_colour",
+  "confidence": "medium",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dpc1579_p269_02",
+  "class": "construction",
+  "title": "Carrying sewerage pipes through Altit alley",
+  "description": "People carrying a pipe through a narrow stone alley.",
+  "caption_verbatim": "... carrying sewerage pipes through the narrow alleyways.",
+  "place": "Altit",
+  "region": "GB – Hunza",
+  "building_type": "settlement",
+  "structural_system": "",
+  "materials": [
+   "stone"
+  ],
+  "period": "conservation_works",
+  "image_type": "photo_colour",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dpc1579_p269_03",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "dpc1579_p269_04",
+  "class": "construction",
+  "title": "Works in Altit village square",
+  "description": "Men working in a muddy square with stones.",
+  "caption_verbatim": "Altit village square before rehabilitation",
+  "place": "Altit",
+  "region": "GB – Hunza",
+  "building_type": "settlement",
+  "structural_system": "",
+  "materials": [
+   "stone"
+  ],
+  "period": "conservation_works",
+  "image_type": "photo_colour",
+  "confidence": "low",
+  "notes": "Could be the 'before' view rather than works."
+ },
+ {
+  "candidate_id": "dpc1579_p270_01",
+  "class": "architecture",
+  "title": "Roofs of old Altit village from the fort",
+  "description": "Aerial view of densely packed flat roofs.",
+  "caption_verbatim": "The roofs and narrow alleyways of the old Altit village as seen from the fort above, before rehabilitation.",
+  "place": "Altit",
+  "region": "GB – Hunza",
+  "building_type": "settlement",
+  "structural_system": "",
+  "materials": [],
+  "period": "traditional",
+  "image_type": "photo_colour",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dpc1579_p270_02",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "dpc1579_p271_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "dpc1579_p271_02",
+  "class": "construction",
+  "title": "Initiating stone pavement in Khaplu",
+  "description": "Men laying stones in a narrow alley.",
+  "caption_verbatim": "Discussing village rehabilitation projects with residents in Khaplu, and initiating stone pavement of alleyways.",
+  "place": "Khaplu",
+  "region": "GB – Baltistan",
+  "building_type": "settlement",
+  "structural_system": "",
+  "materials": [
+   "stone"
+  ],
+  "period": "conservation_works",
+  "image_type": "photo_colour",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dpc1579_p271_03",
+  "class": "architecture",
+  "title": "Village alley in Khaplu",
+  "description": "Alley with houses and timber balconies, people walking.",
+  "caption_verbatim": "Discussing village rehabilitation projects with residents in Khaplu",
+  "place": "Khaplu",
+  "region": "GB – Baltistan",
+  "building_type": "settlement",
+  "structural_system": "",
+  "materials": [
+   "stone",
+   "timber"
+  ],
+  "period": "traditional",
+  "image_type": "photo_colour",
+  "confidence": "medium",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dpc1579_p272_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "dpc1579_p272_02",
+  "class": "architecture",
+  "title": "Village section of Khaplu",
+  "description": "Stone houses and walls with timber elements among trees.",
+  "caption_verbatim": ". View of a village section of Khaplu (for a complete plan see pl. ).",
+  "place": "Khaplu",
+  "region": "GB – Baltistan",
+  "building_type": "settlement",
+  "structural_system": "rubble masonry",
+  "materials": [
+   "stone",
+   "timber"
+  ],
+  "period": "traditional",
+  "image_type": "photo_colour",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dpc1579_p273_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "dpc1579_p274_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "dpc1579_p274_02",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "dpc1579_p274_03",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "dpc1579_p275_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "dpc1579_p275_02",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "dpc1579_p276_01",
+  "class": "architecture",
+  "title": "New street pavement, Karimabad",
+  "description": "Stone steps and paving through trees.",
+  "caption_verbatim": "Fig. . New street pavement with buried sewerage and electricity lines.",
+  "place": "Karimabad",
+  "region": "GB – Hunza",
+  "building_type": "settlement",
+  "structural_system": "",
+  "materials": [
+   "stone"
+  ],
+  "period": "conservation_works",
+  "image_type": "photo_bw",
+  "confidence": "medium",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dpc1579_p276_02",
+  "class": "architecture",
+  "title": "Rehabilitated village sector with watchtower, Karimabad",
+  "description": "Stone houses with restored watchtower.",
+  "caption_verbatim": "Fig. . Rehabilitated village sector of Karimabad, with restored watchtower (shikari).",
+  "place": "Karimabad",
+  "region": "GB – Hunza",
+  "building_type": "tower",
+  "structural_system": "",
+  "materials": [
+   "stone"
+  ],
+  "period": "conservation_works",
+  "image_type": "photo_bw",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dpc1579_p278_01",
+  "class": "construction",
+  "title": "Cluster housing under construction, Karimabad",
+  "description": "Two views of new houses being built with stone.",
+  "caption_verbatim": "Figs. 281, 282. The cluster housing project in Karimabad: building adapted new houses with traditional materials",
+  "place": "Karimabad",
+  "region": "GB – Hunza",
+  "building_type": "house",
+  "structural_system": "rubble masonry",
+  "materials": [
+   "stone"
+  ],
+  "period": "modern",
+  "image_type": "photo_bw",
+  "confidence": "high",
+  "notes": "Caption read from crop."
+ },
+ {
+  "candidate_id": "dpc1579_p278_02",
+  "class": "architecture",
+  "title": "Sketch of cluster housing, Karimabad",
+  "description": "Axonometric sketch of clustered flat-roofed houses among trees.",
+  "caption_verbatim": "",
+  "place": "Karimabad",
+  "region": "GB – Hunza",
+  "building_type": "house",
+  "structural_system": "",
+  "materials": [],
+  "period": "modern",
+  "image_type": "drawing",
+  "confidence": "medium",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dpc1579_p279_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "dpc1579_p279_02",
+  "class": "construction",
+  "title": "Ganish jataq during works (B/W)",
+  "description": "Square with timber mosques, timber and rubble during works.",
+  "caption_verbatim": "",
+  "place": "Ganish",
+  "region": "GB – Hunza",
+  "building_type": "mosque/khanqah",
+  "structural_system": "",
+  "materials": [
+   "timber",
+   "stone"
+  ],
+  "period": "conservation_works",
+  "image_type": "photo_bw",
+  "confidence": "medium",
+  "notes": "B/W version of p265_01."
+ },
+ {
+  "candidate_id": "dpc1579_p279_03",
+  "class": "architecture",
+  "title": "Repaired water reservoir and bath house, Ganish",
+  "description": "Reservoir with bath house, enclosure walls and towers.",
+  "caption_verbatim": "Fig. . The repaired water reservoir with a small public bath house (in the centre) with the restored enclosure walls and towers.",
+  "place": "Ganish",
+  "region": "GB – Hunza",
+  "building_type": "public building",
+  "structural_system": "",
+  "materials": [
+   "stone"
+  ],
+  "period": "conservation_works",
+  "image_type": "photo_bw",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dpc1579_p279_04",
+  "class": "construction",
+  "title": "Dredging and repairing the Ganish pharee",
+  "description": "Drained reservoir with workers and houses behind.",
+  "caption_verbatim": "Fig. . The dredging and repair of the water reservoir (pharee) in Ganish, done in cooperation with the community.",
+  "place": "Ganish",
+  "region": "GB – Hunza",
+  "building_type": "public building",
+  "structural_system": "",
+  "materials": [
+   "stone"
+  ],
+  "period": "conservation_works",
+  "image_type": "photo_bw",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dpc1579_p280_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "dpc1579_p280_02",
+  "class": "construction",
+  "title": "Laying sewerage lines in Altit",
+  "description": "Workers in a trench in front of a house.",
+  "caption_verbatim": "Figs. , . Laying sewerage lines and repairing a house in the old village of Altit.",
+  "place": "Altit",
+  "region": "GB – Hunza",
+  "building_type": "settlement",
+  "structural_system": "",
+  "materials": [
+   "stone"
+  ],
+  "period": "conservation_works",
+  "image_type": "photo_bw",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dpc1579_p280_03",
+  "class": "construction",
+  "title": "Repairing a house in Altit",
+  "description": "Workers with timber and stones repairing a house.",
+  "caption_verbatim": "Figs. , . Laying sewerage lines and repairing a house in the old village of Altit.",
+  "place": "Altit",
+  "region": "GB – Hunza",
+  "building_type": "house",
+  "structural_system": "",
+  "materials": [
+   "stone",
+   "timber"
+  ],
+  "period": "conservation_works",
+  "image_type": "photo_bw",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dpc1579_p281_01",
+  "class": "architecture",
+  "title": "Survey drawing of a ruined house, Banpi",
+  "description": "Measured drawing of a timber-laced house with collapsed roof.",
+  "caption_verbatim": "Fig. 293. Survey drawing of the ruin ...",
+  "place": "Banpi, Khaplu",
+  "region": "GB – Baltistan",
+  "building_type": "house",
+  "structural_system": "timber-laced stone masonry",
+  "materials": [
+   "timber",
+   "stone"
+  ],
+  "period": "historic",
+  "image_type": "drawing",
+  "confidence": "medium",
+  "notes": "Caption partially legible."
+ },
+ {
+  "candidate_id": "dpc1579_p281_02",
+  "class": "architecture",
+  "title": "Restored timber shrine with spire, Khaplu",
+  "description": "Timber-laced shrine with spire among poplars.",
+  "caption_verbatim": "",
+  "place": "Khaplu",
+  "region": "GB – Baltistan",
+  "building_type": "mosque/khanqah",
+  "structural_system": "timber-laced stone masonry",
+  "materials": [
+   "timber",
+   "stone"
+  ],
+  "period": "conservation_works",
+  "image_type": "photo_bw",
+  "confidence": "medium",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dpc1579_p281_03",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "dpc1579_p282_01",
+  "class": "architecture",
+  "title": "Restored Sayyed Mohammad astana, Khaplu",
+  "description": "Timber shrine with lattice walls and spire.",
+  "caption_verbatim": "Figs. , . Above, the restored Sayyed Mohammad astana in Khaplu.",
+  "place": "Khaplu",
+  "region": "GB – Baltistan",
+  "building_type": "mosque/khanqah",
+  "structural_system": "",
+  "materials": [
+   "timber"
+  ],
+  "period": "conservation_works",
+  "image_type": "photo_bw",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dpc1579_p282_02",
+  "class": "construction",
+  "title": "Shrine of Sayyed Mir Yahya during restoration, Shigar",
+  "description": "Shrine with spire surrounded by timber and rubble during works.",
+  "caption_verbatim": "Below, the shrine of Sayyed Mir Yahya in Shigar during the community-driven restoration process.",
+  "place": "Shigar",
+  "region": "GB – Baltistan",
+  "building_type": "mosque/khanqah",
+  "structural_system": "",
+  "materials": [
+   "timber"
+  ],
+  "period": "conservation_works",
+  "image_type": "photo_bw",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dpc1579_p283_01",
+  "class": "construction",
+  "title": "Village upgrading works, Shigar",
+  "description": "Men working with stones in front of rubble walls.",
+  "caption_verbatim": "",
+  "place": "Shigar villages",
+  "region": "GB – Baltistan",
+  "building_type": "settlement",
+  "structural_system": "rubble masonry",
+  "materials": [
+   "stone"
+  ],
+  "period": "conservation_works",
+  "image_type": "photo_bw",
+  "confidence": "medium",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dpc1579_p283_02",
+  "class": "construction",
+  "title": "Village lane during upgrading, Shigar",
+  "description": "Lane with houses and stone works.",
+  "caption_verbatim": "",
+  "place": "Shigar villages",
+  "region": "GB – Baltistan",
+  "building_type": "settlement",
+  "structural_system": "",
+  "materials": [
+   "stone"
+  ],
+  "period": "conservation_works",
+  "image_type": "photo_bw",
+  "confidence": "medium",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dpc1579_p284_01",
+  "class": "construction",
+  "title": "Paving works in Shigar villages",
+  "description": "Workers handling large stone slabs in a lane.",
+  "caption_verbatim": "",
+  "place": "Shigar villages",
+  "region": "GB – Baltistan",
+  "building_type": "settlement",
+  "structural_system": "",
+  "materials": [
+   "stone"
+  ],
+  "period": "conservation_works",
+  "image_type": "photo_bw",
+  "confidence": "medium",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dpc1579_p284_02",
+  "class": "construction",
+  "title": "Laying a channel in Shigar villages",
+  "description": "Workers laying a channel or pipe in a narrow lane.",
+  "caption_verbatim": "",
+  "place": "Shigar villages",
+  "region": "GB – Baltistan",
+  "building_type": "settlement",
+  "structural_system": "",
+  "materials": [
+   "stone"
+  ],
+  "period": "conservation_works",
+  "image_type": "photo_bw",
+  "confidence": "medium",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dpc1579_p287_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "dpc1579_p287_02",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "dpc1579_p288_01",
+  "class": "construction",
+  "title": "Carpentry workshop under timber shed",
+  "description": "Carpenters working at benches under an open timber-framed shed.",
+  "caption_verbatim": "",
+  "place": "",
+  "region": "GB – Hunza",
+  "building_type": "n/a",
+  "structural_system": "timber post-and-beam",
+  "materials": [
+   "timber"
+  ],
+  "period": "conservation_works",
+  "image_type": "photo_bw",
+  "confidence": "low",
+  "notes": "Workshop likely tied to the fort projects; place not stated."
+ },
+ {
+  "candidate_id": "dpc1579_p288_02",
+  "class": "construction",
+  "title": "Carpentry workshop shed",
+  "description": "Open timber-framed workshop shed with workers.",
+  "caption_verbatim": "",
+  "place": "",
+  "region": "GB – Hunza",
+  "building_type": "n/a",
+  "structural_system": "timber post-and-beam",
+  "materials": [
+   "timber"
+  ],
+  "period": "conservation_works",
+  "image_type": "photo_bw",
+  "confidence": "low",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dpc1579_p290_01",
+  "class": "architecture",
+  "title": "Survey drawing of the collapsing Sayyed Mohammad astana",
+  "description": "Measured elevation of the shrine showing distorted roof and spire.",
+  "caption_verbatim": "Fig. . Survey drawing of the nearly collapsed Sayyed Mohammad astana in Khaplu, saved by a community effort.",
+  "place": "Khaplu",
+  "region": "GB – Baltistan",
+  "building_type": "mosque/khanqah",
+  "structural_system": "",
+  "materials": [
+   "timber"
+  ],
+  "period": "historic",
+  "image_type": "elevation",
+  "confidence": "high",
+  "notes": "Shows deformation; could also be construction."
+ },
+ {
+  "candidate_id": "dpc1579_p292_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "dpc1579_p292_02",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "dpc1579_p294_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "dpc1579_p294_02",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "dpc1579_p295_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "dpc1579_p295_02",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "dpc1579_p295_03",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "dpc1579_p295_04",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "dpc1579_p296_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "dpc1579_p296_02",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "dpc1579_p296_03",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "dpc1579_p299_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "dpc1579_p300_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "dpc1579_p300_02",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "dpc1579_p302_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "dpc1579_p304_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "dpc1579_p304_02",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "dpc1579_p305_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "dpc1579_p306_01",
+  "class": "architecture",
+  "title": "Main spine of rehabilitated Karimabad",
+  "description": "Stepped lane with stone walls leading to the restored fort.",
+  "caption_verbatim": "Fig. . The main spine of the rehabilitated village of Karimabad leading up to the restored fort.",
+  "place": "Karimabad",
+  "region": "GB – Hunza",
+  "building_type": "settlement",
+  "structural_system": "",
+  "materials": [
+   "stone"
+  ],
+  "period": "conservation_works",
+  "image_type": "photo_colour",
+  "confidence": "high",
+  "notes": ""
+ }
+]

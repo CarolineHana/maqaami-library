@@ -1,0 +1,502 @@
+{
+ "sources": [
+  {
+   "source_id": "rafi2017",
+   "file": "JMUEN.16.00047.pdf",
+   "title": "Seismic risk reduction in northern Pakistan",
+   "author_or_body": "Muhammad Masood Rafi, Sarosh Hashmat Lodi, Amit Kumar, Firoz Verjee",
+   "year": "2017 (accepted 08/06/2017; document is an author proof)",
+   "publisher_or_venue": "Proceedings of the Institution of Civil Engineers – Municipal Engineer (ICE Publishing), Paper 1600047",
+   "doi_isbn": "10.1680/jmuen.16.00047",
+   "scope": "Covers GB directly: building typology survey of all six GB districts plus Chitral (KP); shake-table test of the Hunza Ha vernacular house from Hunza, GB."
+  },
+  {
+   "source_id": "inventory_np",
+   "file": "33DevelopmentofbuildinginventoryfornorthernPakistanforseismicriskreduction.pdf",
+   "title": "Development of building inventory for northern Pakistan for seismic risk reduction",
+   "author_or_body": "Muhammad Masood Rafi, Sarosh Hashmat Lodi, Muhammad Ahmed, Amit Kumar, Firoz Verjee",
+   "year": "2016",
+   "publisher_or_venue": "International Journal of Disaster Resilience in the Built Environment, Vol. 7 No. 5, pp. 501-520 (Emerald)",
+   "doi_isbn": "10.1108/IJDRBE-05-2015-0028",
+   "scope": "Covers GB directly: 41 surveyed towns/cities in all GB districts (Gilgit, Hunza, Nagar, Ghizer, Skardu, Ghanche, Astore, Diamir) plus Booni/Mastuj in Chitral (KP); per-town building counts by type."
+  },
+  {
+   "source_id": "himalayan_stone",
+   "file": "SeismicPerformanceofStoneMasonryBuildingsUsedintheHimalayanBelt.pdf",
+   "title": "Seismic Performance of Stone Masonry Buildings Used in the Himalayan Belt",
+   "author_or_body": "Qaisar Ali, Akhtar Naeem Khan, Mohammad Ashraf, Awais Ahmed, Bashir Alam, Naveed Ahmad, Mohammad Javed, Shahzad Rahman, Mohammad Fahim, Mohammad Umar",
+   "year": "2013",
+   "publisher_or_venue": "Earthquake Spectra, Vol. 29, No. 4, pp. 1159-1181 (EERI)",
+   "doi_isbn": "10.1193/091711EQS228M",
+   "scope": "Himalayan belt / northern Pakistan in general; laboratory shake-table tests at UET Peshawar. GB appears only as one photo example (timber bands in a Gilgit stone building); not a GB field study."
+  },
+  {
+   "source_id": "timberlaced",
+   "file": "Seismic_behaviour_of_timber-laced_stone_masonry_bu.pdf",
+   "title": "Seismic behaviour of timber-laced stone masonry buildings before and after interventions: shaking table tests on a two-storey masonry model",
+   "author_or_body": "Charalambos Mouzakis, Chrissy-Elpida Adami, Lucia Karapitta, Elizabeth Vintzileou",
+   "year": "2018 (published online 21 September 2017)",
+   "publisher_or_venue": "Bulletin of Earthquake Engineering 16:803-829 (Springer)",
+   "doi_isbn": "10.1007/s10518-017-0220-9",
+   "scope": "Greece / Eastern Mediterranean historic timber-laced masonry; laboratory tests at NTUA Athens. Does NOT cover GB or Pakistan; relevant only by analogy to timber-laced (cribbage) systems."
+  },
+  {
+   "source_id": "psha_pk",
+   "file": "ProbabilisticSeismicHazardAnalysisBasedZoningMapofPakistan.pdf",
+   "title": "Probabilistic Seismic Hazard Analysis Based Zoning Map of Pakistan",
+   "author_or_body": "Muhammad Ahmed, Sarosh Hashmat Lodi, Muhammad Masood Rafi",
+   "year": "2019",
+   "publisher_or_venue": "Journal of Earthquake Engineering (Taylor & Francis), published online 11 Nov 2019",
+   "doi_isbn": "10.1080/13632469.2019.1684401",
+   "scope": "Pakistan national hazard study; includes Gilgit as one of nine cities with PGA by return period, seismic zone and UHS, and northern faults (Raikot, Karakoram Thrust, MBT). Covers GB only via Gilgit city values and regional faults."
+  },
+  {
+   "source_id": "haqqi_stone",
+   "file": "Stone Masonry By Inam ul Haq Haqqi.pdf",
+   "title": "Tarbiyati kitabcha bara-e patthar ki chinai (Training booklet for stone masonry) [Urdu]",
+   "author_or_body": "Inam ul Haq (architect)",
+   "year": "2014 (preface dated August 2014, Gilgit)",
+   "publisher_or_venue": "Rupani Foundation Pakistan, with GIZ / TVET Reform Support Programme",
+   "doi_isbn": null,
+   "scope": "Covers GB directly: written in Gilgit for mason training in Gilgit, Ghizer and Hunza-Nagar districts; GB-specific statements on stone availability, seismic zone, orientation, mud roofs, wooden bands and poplar. Text is Urdu in a non-extractable font; facts were read from page images."
+  },
+  {
+   "source_id": "confined_masonry_gb",
+   "file": "conf. masonry guidebook engl. jan.07b.pdf",
+   "title": "Confined masonry – An illustrated guide for masons",
+   "author_or_body": "Swiss Agency for Development and Cooperation SDC (translation by the French Red Cross)",
+   "year": "2007 (Mansehra, 5 January 2007)",
+   "publisher_or_venue": "SDC guidebook (grey literature)",
+   "doi_isbn": null,
+   "scope": "Generic mason guide prepared in Mansehra (KP) after the 2005 earthquake. Does NOT mention GB anywhere despite the assigned slug; no region is stated in the rules."
+  },
+  {
+   "source_id": "recon_pk",
+   "file": "Pagesfromfile_SaiwH4rRdnAkHh1Oz2mR.pdf",
+   "title": "Pakistan's Experience with Post-Earthquake Reconstruction and Rehabilitation",
+   "author_or_body": "Muhammad Masood Rafi, Sarosh Hashmat Lodi, Sohail Bashir, Aziz Jamali",
+   "year": "2016",
+   "publisher_or_venue": "Nepal Engineer's Association Technical Journal, Gorkha Earthquake 2015 Special, pp. 116-120",
+   "doi_isbn": null,
+   "scope": "2005 Kashmir earthquake districts in KP and AJK (incl. Kohistan, Mansehra, Muzaffarabad) and 2013 Awaran earthquake in Balochistan. Does NOT cover GB."
+  },
+  {
+   "source_id": "erra_leepa",
+   "file": "2008 ERRA Guidelines for the Compliant Leepa-type Timber post and beam houses UN HABITAT.pdf",
+   "title": "Leepa: Guidelines for the compliant construction of Leepa-type timber post and beam houses",
+   "author_or_body": "ERRA with UN-HABITAT",
+   "year": 2008,
+   "publisher_or_venue": "",
+   "doi_isbn": "",
+   "scope": "Leepa valley, Azad Jammu & Kashmir (2005 earthquake zone)"
+  },
+  {
+   "source_id": "erra_rural",
+   "file": "2008 ERRA Guidelines for the Compliant Rural Houses.pdf",
+   "title": "Compliance Catalogue: Guidelines for the Construction of Compliant Rural Houses (incl. Compliance Updates and Remedial Measures)",
+   "author_or_body": "Earthquake Reconstruction and Rehabilitation Authority (ERRA), with UN-Habitat and NESPAK",
+   "year": 2008,
+   "publisher_or_venue": "",
+   "doi_isbn": "",
+   "scope": "2005 earthquake-affected districts of AJK and KP (NWFP), Pakistan"
+  },
+  {
+   "source_id": "dhajji_ndma",
+   "file": "2009 Dhajji Construction Guidebook for one & two storey earthquake resistant houses NDMA & UN.pdf",
+   "title": "Dhajji Construction for one and two storey earthquake resistant houses: a guidebook for technicians and artisans",
+   "author_or_body": "NDMA Pakistan with UN-Habitat; authors T. Schacher (SUPSI) and Q. Ali (UET Peshawar)",
+   "year": 2009,
+   "publisher_or_venue": "",
+   "doi_isbn": "",
+   "scope": "Kashmir mountains / 2005 earthquake zone, Pakistan"
+  },
+  {
+   "source_id": "kohistan_guide",
+   "file": "02-Construction Guidelines for Dir Kohistan V-1 Zahid Usman.pdf",
+   "title": "Building Construction Guidelines for Dir Kohistan (draft, V-1)",
+   "author_or_body": "KITE Project (KP Tourism Dept., World Bank); author Ar. Dr. Zahid Usman",
+   "year": 2025,
+   "publisher_or_venue": "",
+   "doi_isbn": "",
+   "scope": "Upper Dir Kohistan, Khyber Pakhtunkhwa"
+  },
+  {
+   "source_id": "kstdp_plan",
+   "file": "01. KSTDP Volume 1 - Plan - Zahid Usman.pdf",
+   "title": "Kumrat Sustainable Tourism Development Plan (2025-2050), Volume 1 - Plan",
+   "author_or_body": "KITE Project, Government of Khyber Pakhtunkhwa",
+   "year": 2025,
+   "publisher_or_venue": "",
+   "doi_isbn": "",
+   "scope": "Kumrat Valley / Kalkot Tehsil, Upper Dir, KP"
+  },
+  {
+   "source_id": "kstdp_consult",
+   "file": "KSTDP - Public Consultation Document - 11082026.pdf",
+   "title": "Kumrat Sustainable Tourism Development Plan - public consultation document (Urdu, Vol. 1)",
+   "author_or_body": "Tourism, Culture, Archaeology & Museums Dept., Government of Khyber Pakhtunkhwa",
+   "year": 2026,
+   "publisher_or_venue": "",
+   "doi_isbn": "",
+   "scope": "Kumrat Valley / Kalkot Tehsil, Upper Dir, KP"
+  },
+  {
+   "source_id": "kstdp_pres",
+   "file": "KSTDP - Final Plan Presentation - 24072026.pdf",
+   "title": "KSTDP Final Plan Presentation",
+   "author_or_body": "KITE Project / SPKDA, Government of Khyber Pakhtunkhwa",
+   "year": 2026,
+   "publisher_or_venue": "",
+   "doi_isbn": "",
+   "scope": "Kumrat Valley / Kalkot Tehsil, Upper Dir, KP"
+  },
+  {
+   "source_id": "satreps_bhutan",
+   "file": "SATREPS-Guidelines-for-Construction-of-Seismic-Resilient-Traditional-Houses-in-Bhutan 2023.pdf",
+   "title": "Manual for Seismic Resilient Construction and Retrofitting of Rammed earth and Stone masonry Houses in Bhutan",
+   "author_or_body": "SATREPS project (JICA/JST with Royal Government of Bhutan)",
+   "year": 2023,
+   "publisher_or_venue": "",
+   "doi_isbn": "",
+   "scope": "Bhutan (comparative)"
+  },
+  {
+   "source_id": "gb_dma_2017",
+   "file": "2019-02-26 16_24_53gb-desaster-management-act-2017.pdf (duplicate: GB Disaster Management Act 2017.pdf)",
+   "title": "The Gilgit-Baltistan Disaster Management Act, 2017 (Act No. II of 2017)",
+   "author_or_body": "Gilgit-Baltistan Legislative Assembly / Government of Gilgit-Baltistan",
+   "year": 2017,
+   "publisher_or_venue": "",
+   "doi_isbn": "",
+   "scope": "Legal framework for disaster management in GB: Commission, GBDMA, DDMAs, local authorities, plans, relief standards, construction standards, institute, response force, funds, offences. Duplicate note: the two files contain the same Act; 'GB Disaster Management Act 2017.pdf' is a scanned Gazette of Pakistan (Extra., August 9, 2017) copy with poor OCR (its first page also carries the tail of an unrelated Loudspeakers Ordinance repeal), while the 2019-02-26 file is a clean typed copy headed 'Gilgit dated 15-01-2016'. Facts were extracted once, from the typed copy; page numbers refer to that file."
+  },
+  {
+   "source_id": "par_gb_dma",
+   "file": "9. PAR on GB DMA.pdf",
+   "title": "Performance Audit Report on Gilgit-Baltistan Disaster Management Authority, Gilgit, Audit Year 2022-23",
+   "author_or_body": "Auditor-General of Gilgit-Baltistan (Directorate General Audit GB)",
+   "year": 2023,
+   "publisher_or_venue": "",
+   "doi_isbn": "",
+   "scope": "Performance audit of GBDMA for FY 2017-18 to 2021-22: institutions, budgets, procurement (incl. gabions), works (district offices), HVRA project, relief stocks and shelter items, recommendations incl. disaster-resistant building codes."
+  },
+  {
+   "source_id": "gb_drr_roadmap",
+   "file": "discourse-2025-04-14-road-map-for-gilgit-baltistan-disaster-risk-reduction-policy-gb-drr-policy.pdf",
+   "title": "Road Map for Gilgit Baltistan Disaster Risk Reduction Policy (GB-DRR Policy)",
+   "author_or_body": "Wajhullah Fahim (Discourse 2025, pp. 54-57)",
+   "year": 2025,
+   "publisher_or_venue": "",
+   "doi_isbn": "",
+   "scope": "Policy commentary proposing GB DRR policy pillars and a phased roadmap (hazard zoning, safe shelters, DRR-integrated building code, anti-encroachment, financing)."
+  },
+  {
+   "source_id": "pip_gb_dm",
+   "file": "pip-reforming-gbs-disaster-management-for-a-safer-tomorrow.pdf",
+   "title": "Reforming GB's disaster management for a safer tomorrow",
+   "author_or_body": "Wajhullah Fahim & Muhammad Faisal Ali (PIDE)",
+   "year": 2025,
+   "publisher_or_venue": "",
+   "doi_isbn": "",
+   "scope": "Op-ed (8 May 2025) on GBDMA capacity, glacier-melt hazards, Naltar GLOF 2024, Skardu machinery, DRR policy recommendations."
+  },
+  {
+   "source_id": "fahim_thesis",
+   "file": "mphil-public-policy-2021-wajhullah-fahim--evaluation-of-disaster-risk-management-a-case-study-of-gilgit-baltistan THESIS.pdf",
+   "title": "Evaluation of Disaster Risk Management: A Case Study of Gilgit Baltistan",
+   "author_or_body": "Wajhullah Fahim, MPhil Public Policy, PIDE Islamabad",
+   "year": 2021,
+   "publisher_or_venue": "",
+   "doi_isbn": "",
+   "scope": "Key-informant interviews (18) on DDMA Skardu effectiveness plus survey of 102 flood-affected households on willingness to pay for flood insurance; includes house type (Kacha/Pakka), house area, damage and compensation data. Year taken from file name; the text cites sources up to 2024."
+  },
+  {
+   "source_id": "postflood_gb",
+   "file": "Strengthening_Post-Flood_Public_Health_and_Nutrition in GB.pdf",
+   "title": "Strengthening Post-Flood Public Health and Nutrition Preparedness in Gilgit-Baltistan, Pakistan: An Integrated Assessment ... Following the 2025 Floods",
+   "author_or_body": "Muhram Ali, Abdul Basit, Adnan Ghani, Atta Ur Rehman (Wah Academia Journal of Health and Nutrition 2-1)",
+   "year": 2026,
+   "publisher_or_venue": "",
+   "doi_isbn": "",
+   "scope": "Post-flood assessment (Sept-Oct 2025) of July-August 2025 floods: affected population, displacement camps, health facility damage, WASH, disease outbreaks."
+  },
+  {
+   "source_id": "thesis_pervin2015",
+   "file": "THESIS mphil-development-studies-2015-gulshan-pervin--concept-of-power-among-burusho-and-shin-women-a-case-study-of-danyore-gilgit.pdf",
+   "title": "Concept of Power among Burusho and Shin Women: A Case Study of Danyore Gilgit",
+   "author_or_body": "Gulshan Pervin, MPhil Development Studies (PIDE)",
+   "year": 2015,
+   "publisher_or_venue": "",
+   "doi_isbn": "",
+   "scope": "Gender/power study; only Danyore settlement demographics, canal history and home-based work extracted."
+  },
+  {
+   "source_id": "thesis_deedar2018",
+   "file": "THESIS mphil-development-studies-2018-nazia-deedar--ecotourism-as-a-sustainable-livelihood-option-in-mountain-community-a-case-study-of-hunza-valley.pdf",
+   "title": "Ecotourism as a Sustainable Livelihood Option in Mountain Community: A Case Study of Hunza Valley",
+   "author_or_body": "Nazia Deedar, MPhil Development Studies (PIDE)",
+   "year": 2018,
+   "publisher_or_venue": "",
+   "doi_isbn": "",
+   "scope": "Qualitative study (42 interviews) of tourism in Hunza; extracted content on hotel construction pressure, land conversion, landscape, heritage forts, settlement services."
+  },
+  {
+   "source_id": "thesis_murad2019",
+   "file": "THESIS mphil-development-studies-2019-hamza-murad--agha-khan-rural-support-program-a-critical-analysis.pdf",
+   "title": "Agha Khan Rural Support Program: A Critical Analysis",
+   "author_or_body": "Hamza Murad, MPhil Development Studies (PIDE)",
+   "year": 2019,
+   "publisher_or_venue": "",
+   "doi_isbn": "",
+   "scope": "Analysis of AKRSP; extracted content on community infrastructure (irrigation, roads, bridges, micro-hydel), housing investment, energy and fuelwood, settlement isolation."
+  },
+  {
+   "source_id": "thesis_ishrat2020",
+   "file": "THESIS mphil-development-studies-2020-ishrat--defining-power-from-the-perspective-of-powerless-a-standpoint-perspective-of-ismaili-women-of-gilgit-baltistan.pdf",
+   "title": "Defining Power from the Perspective of Powerless: A Standpoint Perspective of Ismaili Women of Gilgit Baltistan",
+   "author_or_body": "Ishrat, MPhil Development Studies (PIDE)",
+   "year": 2020,
+   "publisher_or_venue": "",
+   "doi_isbn": "",
+   "scope": "Gender study in Hunza; only health-facility construction mentions extracted."
+  },
+  {
+   "source_id": "recon_gb_docx",
+   "file": "Post disaster Reconstruction in GB.docx",
+   "title": "Post disaster Reconstruction in GB (compiled collection)",
+   "author_or_body": "Compilation: Eng. Muhammad Darjat article (Aug 2026); AKRSP-sourced news item; Astore news item; LinkedIn posts by Sabuhi Essa and Ali Mujeeb; Kamran Akbar (World Bank) article (28 Apr 2022); AKRSP RENEW project description",
+   "year": 2026,
+   "publisher_or_venue": "",
+   "doi_isbn": "",
+   "scope": "Indigenous vs concrete irrigation infrastructure, nature-based design, 2025-2026 flood damage and rehabilitation in GB, community recovery deaths in Danyore, lessons from 2005 Pakistan / 2015 Nepal earthquake housing reconstruction, RENEW programme. Contains 4 embedded images (see docx_media/MANIFEST.txt)."
+  },
+  {
+   "source_id": "dpc1579",
+   "file": "DPC1579.pdf",
+   "title": "Karakoram: Hidden Treasures in the Northern Areas of Pakistan",
+   "author_or_body": "Stefano Bianca (ed.)",
+   "year": 2005,
+   "publisher_or_venue": "Umberto Allemandi & C., Turin, Italy, for the Aga Khan Trust for Culture",
+   "doi_isbn": "978-88-422-1330-7",
+   "scope": "Gilgit-Baltistan (Northern Areas) – whole book"
+  },
+  {
+   "source_id": "archnet",
+   "file": "130136_sv.json, 130138_sv.json, 130149_sv.json, 130159_sv.json, 163951_sv.json",
+   "title": "Archnet media records (site 6666 and related)",
+   "author_or_body": "Archnet / Aga Khan Documentation Center, MIT",
+   "year": "",
+   "publisher_or_venue": "archnet.org",
+   "doi_isbn": "",
+   "scope": "Northern Areas (GB). Site page https://www.archnet.org/sites/6666 could not be fetched (HTTP 429, 16 Nov 2026)."
+  },
+  {
+   "source_id": "user_photo",
+   "file": "22 Feb 2026 [3|4] Chupursan Hunza.jpg",
+   "title": "Field photographs, Chupursan",
+   "author_or_body": "user-supplied",
+   "year": "2026",
+   "publisher_or_venue": "",
+   "doi_isbn": "",
+   "scope": "GB – Hunza (Gojal), Chupursan"
+  },
+  {
+   "source_id": "ora_videos",
+   "file": "WhatsApp Video 2026-11-16 at 10.42.24/25/28 AM.mp4",
+   "title": "Phone videos of an ORA building in Hunza",
+   "author_or_body": "user-supplied; architect ORA (per user)",
+   "year": "2026 (received)",
+   "publisher_or_venue": "",
+   "doi_isbn": "",
+   "scope": "GB – Hunza"
+  },
+  {
+   "source_id": "akva_pirani",
+   "file": "66434 - MIT Archive Images (zip); Slide Record Table - Slide Records copy.csv",
+   "title": "Khalil Pirani, slides of Gilgit and Hunza · MIT Aga Khan Visual Archive",
+   "author_or_body": "Khalil Pirani (photographer)",
+   "year": "",
+   "publisher_or_venue": "MIT Libraries, Aga Khan Visual Archive",
+   "doi_isbn": "",
+   "scope": "GB – Gilgit, Karimabad (Baltit), Altit; houses, forts, new construction. Photographs late 1980s–1990s; roll 0 presentation boards dated Nov 1, 1987. Box 93."
+  },
+  {
+   "source_id": "akva_66436",
+   "file": "66436 (zip)",
+   "title": "Slide set 66436 (K. Dunham, N. Elias) · MIT Aga Khan Visual Archive",
+   "author_or_body": "K. Dunham, N. Elias (per mount labels)",
+   "year": "1992 (mount labels 'PA 92')",
+   "publisher_or_venue": "MIT Libraries, Aga Khan Visual Archive",
+   "doi_isbn": "",
+   "scope": "GB – Hunza: Karimabad, Gulmit"
+  }
+ ],
+ "karakoram_book_detail": {
+  "source_id": "dpc1579",
+  "source_file": "DPC1579.pdf",
+  "title": "Karakoram: Hidden Treasures in the Northern Areas of Pakistan",
+  "editor": "Stefano Bianca",
+  "publisher": "Umberto Allemandi & C., Turin, Italy, for the Aga Khan Trust for Culture",
+  "copyright": "© 2005 The Aga Khan Trust for Culture",
+  "edition": "Second edition revised, printed in Italy, June 2007",
+  "year": 2005,
+  "year_note": "Copyright 2005; second revised edition printed June 2007",
+  "isbn": "978-88-422-1330-7",
+  "page_numbering_note": "PDF page index = printed page + 1 for pp. 1-~183 (front matter to ch. 8); from ch. 9 onward PDF page index = printed page - 1 (two unnumbered spreads/plates shift the count).",
+  "prefaces": [
+   {
+    "author": "Pervez Musharraf, President of Pakistan",
+    "pdf_pages": "6"
+   },
+   {
+    "author": "His Highness the Aga Khan",
+    "pdf_pages": "8-9"
+   }
+  ],
+  "chapters": [
+   {
+    "no": null,
+    "title": "Introduction: Reclaiming the Cultural Heritage of the Northern Areas as Part of an Integrated Development Process",
+    "author": "Stefano Bianca",
+    "printed_pages": "11-20",
+    "pdf_pages": "12-21"
+   },
+   {
+    "no": 1,
+    "part": "I: Historic Context",
+    "title": "Pre-Islamic Heritage in the Northern Areas of Pakistan",
+    "author": "Harald Hauptmann",
+    "printed_pages": "21-40",
+    "pdf_pages": "22-41"
+   },
+   {
+    "no": 2,
+    "part": "I: Historic Context",
+    "title": "The Karakoram Landscape and the Recent History of the Northern Areas",
+    "author": "Hermann Kreutzmann",
+    "printed_pages": "41-76",
+    "pdf_pages": "42-77"
+   },
+   {
+    "no": 3,
+    "part": "I: Historic Context",
+    "title": "Changing Development Patterns in the Mountain Areas",
+    "author": "Abdul Malik and Izhar Ali Hunzai",
+    "printed_pages": "77-86",
+    "pdf_pages": "78-87"
+   },
+   {
+    "no": 4,
+    "part": "I: Historic Context",
+    "title": "Hunza in Transition: Now and Then... and Then Again",
+    "author": "Julie Flowerday",
+    "printed_pages": "87-98",
+    "pdf_pages": "88-99"
+   },
+   {
+    "no": 5,
+    "part": "I: Historic Context",
+    "title": "Vernacular Architecture and Construction Techniques in the Karakoram",
+    "author": "Richard Hughes",
+    "printed_pages": "99-132",
+    "pdf_pages": "100-133"
+   },
+   {
+    "no": 6,
+    "part": "I: Historic Context",
+    "title": "Traditional Art and Architecture in Hunza and Nager",
+    "author": "Jürgen Wasim Frembgen",
+    "printed_pages": "133-148",
+    "pdf_pages": "134-149"
+   },
+   {
+    "no": 7,
+    "part": "I: Historic Context",
+    "title": "Traditional Art and Architecture in Baltistan",
+    "author": "Max Klimburg",
+    "printed_pages": "149-164",
+    "pdf_pages": "150-165"
+   },
+   {
+    "no": 8,
+    "part": "II: Project Development",
+    "title": "Towards an Inventory of Historic Buildings and Cultural Landscapes",
+    "author": "Yasmin Cheema",
+    "printed_pages": "165-184",
+    "pdf_pages": "166-185"
+   },
+   {
+    "no": 9,
+    "part": "II: Project Development",
+    "title": "The Restoration of Baltit Fort",
+    "author": "Richard Hughes",
+    "printed_pages": "185-214",
+    "pdf_pages": "184-213"
+   },
+   {
+    "no": 10,
+    "part": "II: Project Development",
+    "title": "Restoring and Adapting Shigar Fort/Palace",
+    "author": "Masood Khan",
+    "printed_pages": "215-238",
+    "pdf_pages": "214-237"
+   },
+   {
+    "no": 11,
+    "part": "II: Project Development",
+    "title": "Gardens and Horticulture in Baltistan",
+    "author": "Benedict Bull",
+    "printed_pages": "239-250",
+    "pdf_pages": "238-249"
+   },
+   {
+    "no": 12,
+    "part": "II: Project Development",
+    "title": "Village Rehabilitation and Community Development",
+    "author": "Masood Khan",
+    "printed_pages": "251-286",
+    "pdf_pages": "250-285"
+   },
+   {
+    "no": 13,
+    "part": "II: Project Development",
+    "title": "Building Institutions for the Management of Cultural Assets",
+    "author": "Salman Beg",
+    "printed_pages": "287-298",
+    "pdf_pages": "286-297"
+   },
+   {
+    "no": 14,
+    "part": "II: Project Development",
+    "title": "Prospects for Cultural Tourism in the Northern Areas",
+    "author": "Safiullah Baig",
+    "printed_pages": "299-308",
+    "pdf_pages": "298-307"
+   },
+   {
+    "no": null,
+    "title": "Biographies",
+    "printed_pages": "309-312",
+    "pdf_pages": "308-311"
+   },
+   {
+    "no": null,
+    "title": "Selected Bibliography",
+    "printed_pages": "313-320",
+    "pdf_pages": "312-320"
+   },
+   {
+    "no": null,
+    "title": "Acknowledgments",
+    "printed_pages": "321",
+    "pdf_pages": "321-322"
+   }
+  ],
+  "credits": {
+   "copy_editing": "Harriet Graham",
+   "layout": "Alessandra Barra",
+   "photolithography": "Fotomec, Turin, Italy"
+  },
+  "text_layer_notes": "Old-style numerals encoded in Private Use Area (U+F730-U+F739) of font PoliphilusExpertMT; remapped to 0-9 during extraction. Pages with no text: 2, 3, 5, 7, 50, 53, 56, 58, 59, 61, 64, 99, 114, 117, 120, 122, 124, 126, 127, 128, 196, 198, 199, 204, 208, 260, 262, 264, 266, 270, 274, 285, 307 (image-only)."
+ }
+}

@@ -1,0 +1,5015 @@
+[
+ {
+  "candidate_id": "erra_leepa_p001_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "erra_leepa_p002_01",
+  "class": "construction",
+  "title": "Dry stone back wall beside timber post",
+  "description": "Close view of a dry-laid flat stone wall with a separate timber post standing beside it.",
+  "caption_verbatim": "Back wall",
+  "place": "Leepa",
+  "region": "AJK – Leepa",
+  "building_type": "house",
+  "structural_system": "timber post-and-beam with dry stone back wall",
+  "materials": [
+   "stone",
+   "timber"
+  ],
+  "period": "traditional",
+  "image_type": "photo_colour",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "erra_leepa_p002_02",
+  "class": "construction",
+  "title": "Upper timber frame fixed on top of stone back wall",
+  "description": "Timber-boarded upper frame with diagonal props sitting on a stone masonry lower wall.",
+  "caption_verbatim": "Upper storey frame is fixed to top of the wall.",
+  "place": "Leepa",
+  "region": "AJK – Leepa",
+  "building_type": "house",
+  "structural_system": "timber post-and-beam on stone back wall",
+  "materials": [
+   "timber",
+   "stone"
+  ],
+  "period": "traditional",
+  "image_type": "photo_colour",
+  "confidence": "medium",
+  "notes": ""
+ },
+ {
+  "candidate_id": "erra_leepa_p002_03",
+  "class": "construction",
+  "title": "New timber frame on cement-rendered stone plinth",
+  "description": "Timber post-and-beam frame of a house under construction standing on a rendered masonry base, with a ladder.",
+  "caption_verbatim": "Traditional practice is to have back wall of stone.",
+  "place": "Leepa",
+  "region": "AJK – Leepa",
+  "building_type": "house",
+  "structural_system": "timber post-and-beam",
+  "materials": [
+   "timber",
+   "stone",
+   "cement plaster"
+  ],
+  "period": "traditional",
+  "image_type": "photo_colour",
+  "confidence": "medium",
+  "notes": ""
+ },
+ {
+  "candidate_id": "erra_leepa_p002_04",
+  "class": "construction",
+  "title": "Dry stone wall with RCC bands and separate timber posts",
+  "description": "Dry stone masonry wall with horizontal concrete bands; timber posts stand inside and separate from the wall.",
+  "caption_verbatim": "Timber posts inside and separate to the wall. RCC bands between well laid dry stone masonry.",
+  "place": "Leepa",
+  "region": "AJK – Leepa",
+  "building_type": "house",
+  "structural_system": "dry stone masonry with RCC bands + timber posts",
+  "materials": [
+   "stone",
+   "reinforced concrete",
+   "timber"
+  ],
+  "period": "traditional",
+  "image_type": "photo_colour",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "erra_leepa_p002_05",
+  "class": "construction",
+  "title": "Stone back wall under timber veranda frame",
+  "description": "Coursed dry stone wall at the rear of a timber-framed veranda with posts and roof overhang.",
+  "caption_verbatim": "Back wall",
+  "place": "Leepa",
+  "region": "AJK – Leepa",
+  "building_type": "house",
+  "structural_system": "timber post-and-beam with dry stone back wall",
+  "materials": [
+   "stone",
+   "timber"
+  ],
+  "period": "traditional",
+  "image_type": "photo_colour",
+  "confidence": "medium",
+  "notes": ""
+ },
+ {
+  "candidate_id": "erra_leepa_p002_06",
+  "class": "construction",
+  "title": "Timber beam ends projecting through mud-plastered wall",
+  "description": "Plastered wall face with projecting timber beam/joist ends and a ladder.",
+  "caption_verbatim": "",
+  "place": "Leepa",
+  "region": "AJK – Leepa",
+  "building_type": "house",
+  "structural_system": "timber post-and-beam",
+  "materials": [
+   "timber",
+   "mud plaster"
+  ],
+  "period": "traditional",
+  "image_type": "photo_colour",
+  "confidence": "medium",
+  "notes": ""
+ },
+ {
+  "candidate_id": "erra_leepa_p002_07",
+  "class": "construction",
+  "title": "Base plate on raised stone plinth",
+  "description": "Timber base plate and posts resting on a low packed stone plinth.",
+  "caption_verbatim": "A good plinth protects the base plate and ensures it dries quickly.",
+  "place": "Leepa",
+  "region": "AJK – Leepa",
+  "building_type": "house",
+  "structural_system": "timber post-and-beam",
+  "materials": [
+   "timber",
+   "stone"
+  ],
+  "period": "traditional",
+  "image_type": "photo_colour",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "erra_leepa_p003_01",
+  "class": "reject_offregion"
+ },
+ {
+  "candidate_id": "erra_leepa_p003_02",
+  "class": "reject_offregion"
+ },
+ {
+  "candidate_id": "erra_leepa_p003_03",
+  "class": "reject_offregion"
+ },
+ {
+  "candidate_id": "erra_leepa_p003_04",
+  "class": "reject_offregion"
+ },
+ {
+  "candidate_id": "erra_leepa_p003_05",
+  "class": "construction",
+  "title": "House with open timber post-and-beam ground storey",
+  "description": "Two-storey house whose lower storey is an open timber post frame, showing the structural frame; livestock in front.",
+  "caption_verbatim": "Section",
+  "place": "Leepa",
+  "region": "AJK – Leepa",
+  "building_type": "house",
+  "structural_system": "timber post-and-beam",
+  "materials": [
+   "timber",
+   "CGI sheet"
+  ],
+  "period": "traditional",
+  "image_type": "photo_colour",
+  "confidence": "medium",
+  "notes": ""
+ },
+ {
+  "candidate_id": "erra_leepa_p003_06",
+  "class": "construction",
+  "title": "Non-compliant: multi-storey retaining wall under timber house (marked X)",
+  "description": "House on a slope with a stone retaining/basement wall more than one storey high and uneven storey plan areas; marked as bad practice.",
+  "caption_verbatim": "More than 1 storey retaining wall. Plan area not same for each storey.",
+  "place": "Leepa",
+  "region": "AJK – Leepa",
+  "building_type": "house",
+  "structural_system": "timber post-and-beam on stone basement",
+  "materials": [
+   "stone",
+   "timber"
+  ],
+  "period": "traditional",
+  "image_type": "photo_colour",
+  "confidence": "medium",
+  "notes": ""
+ },
+ {
+  "candidate_id": "erra_leepa_p003_07",
+  "class": "construction",
+  "title": "Non-compliant: tall slender house (marked X)",
+  "description": "Narrow multi-storey timber and stone house whose height exceeds its plan dimensions; marked as bad practice.",
+  "caption_verbatim": "Building height greater than length or width.",
+  "place": "Leepa",
+  "region": "AJK – Leepa",
+  "building_type": "house",
+  "structural_system": "timber post-and-beam",
+  "materials": [
+   "timber",
+   "stone"
+  ],
+  "period": "traditional",
+  "image_type": "photo_colour",
+  "confidence": "medium",
+  "notes": "Configuration example; whole-building photo used as structural guidance."
+ },
+ {
+  "candidate_id": "erra_leepa_p004_01",
+  "class": "construction",
+  "title": "Timber posts and base plates at ground level",
+  "description": "Heavy timber posts and sill/base plates of a frame under construction, with braces.",
+  "caption_verbatim": "",
+  "place": "Leepa",
+  "region": "AJK – Leepa",
+  "building_type": "house",
+  "structural_system": "timber post-and-beam",
+  "materials": [
+   "timber"
+  ],
+  "period": "traditional",
+  "image_type": "photo_colour",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "erra_leepa_p004_02",
+  "class": "construction",
+  "title": "Braced timber wall framing under construction",
+  "description": "Timber frame with vertical studs, horizontal rails and a long diagonal brace.",
+  "caption_verbatim": "Vertical",
+  "place": "Leepa",
+  "region": "AJK – Leepa",
+  "building_type": "house",
+  "structural_system": "timber post-and-beam",
+  "materials": [
+   "timber"
+  ],
+  "period": "traditional",
+  "image_type": "photo_colour",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "erra_leepa_p004_03",
+  "class": "construction",
+  "title": "Timber posts in front of stone wall",
+  "description": "Row of timber posts and rails standing in front of a stone wall, part of a timber frame.",
+  "caption_verbatim": "",
+  "place": "Leepa",
+  "region": "AJK – Leepa",
+  "building_type": "house",
+  "structural_system": "timber post-and-beam",
+  "materials": [
+   "timber",
+   "stone"
+  ],
+  "period": "traditional",
+  "image_type": "photo_colour",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "erra_leepa_p004_04",
+  "class": "construction",
+  "title": "Floor joists over timber beam",
+  "description": "Underside view of timber floor joists resting on a main timber beam and posts.",
+  "caption_verbatim": "",
+  "place": "Leepa",
+  "region": "AJK – Leepa",
+  "building_type": "house",
+  "structural_system": "timber post-and-beam",
+  "materials": [
+   "timber"
+  ],
+  "period": "traditional",
+  "image_type": "photo_colour",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "erra_leepa_p004_05",
+  "class": "construction",
+  "title": "Interior timber posts and floor beams",
+  "description": "Interior of a timber-framed house showing posts, beams and plank walls.",
+  "caption_verbatim": "",
+  "place": "Leepa",
+  "region": "AJK – Leepa",
+  "building_type": "house",
+  "structural_system": "timber post-and-beam",
+  "materials": [
+   "timber"
+  ],
+  "period": "traditional",
+  "image_type": "photo_colour",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "erra_leepa_p004_06",
+  "class": "construction",
+  "title": "Overlapping timber beams at post head",
+  "description": "Close-up of stacked/overlapping timber beams over a post.",
+  "caption_verbatim": "Horizontal",
+  "place": "Leepa",
+  "region": "AJK – Leepa",
+  "building_type": "house",
+  "structural_system": "timber post-and-beam",
+  "materials": [
+   "timber"
+  ],
+  "period": "traditional",
+  "image_type": "photo_colour",
+  "confidence": "medium",
+  "notes": ""
+ },
+ {
+  "candidate_id": "erra_leepa_p004_07",
+  "class": "construction",
+  "title": "Single-piece timber post against stone wall",
+  "description": "A timber post standing in front of a stone and mud-plastered wall.",
+  "caption_verbatim": "Posts should be made of a single piece.",
+  "place": "Leepa",
+  "region": "AJK – Leepa",
+  "building_type": "house",
+  "structural_system": "timber post-and-beam",
+  "materials": [
+   "timber",
+   "stone",
+   "mud plaster"
+  ],
+  "period": "traditional",
+  "image_type": "photo_colour",
+  "confidence": "medium",
+  "notes": ""
+ },
+ {
+  "candidate_id": "erra_leepa_p005_01",
+  "class": "construction",
+  "title": "Timber frame storey with window sub-frames under construction",
+  "description": "Open timber storey frame with posts, rails and window frames; a man stands inside.",
+  "caption_verbatim": "",
+  "place": "Leepa",
+  "region": "AJK – Leepa",
+  "building_type": "house",
+  "structural_system": "timber post-and-beam",
+  "materials": [
+   "timber"
+  ],
+  "period": "traditional",
+  "image_type": "photo_colour",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "erra_leepa_p005_02",
+  "class": "construction",
+  "title": "Timber frame upper storey and roof under construction",
+  "description": "Upper storey timber framing and roof structure being built above a boarded lower storey on a stone base.",
+  "caption_verbatim": "",
+  "place": "Leepa",
+  "region": "AJK – Leepa",
+  "building_type": "house",
+  "structural_system": "timber post-and-beam",
+  "materials": [
+   "timber",
+   "stone"
+  ],
+  "period": "traditional",
+  "image_type": "photo_colour",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "erra_leepa_p005_03",
+  "class": "reject_offregion"
+ },
+ {
+  "candidate_id": "erra_leepa_p005_04",
+  "class": "construction",
+  "title": "Large window frame with sub-frames (interior)",
+  "description": "Interior view of a large timber window subdivided by sub-frames.",
+  "caption_verbatim": "Large window frames should have sub frames like this.",
+  "place": "Leepa",
+  "region": "AJK – Leepa",
+  "building_type": "house",
+  "structural_system": "timber post-and-beam",
+  "materials": [
+   "timber",
+   "glass"
+  ],
+  "period": "traditional",
+  "image_type": "photo_colour",
+  "confidence": "medium",
+  "notes": ""
+ },
+ {
+  "candidate_id": "erra_leepa_p005_05",
+  "class": "reject_offregion"
+ },
+ {
+  "candidate_id": "erra_leepa_p005_06",
+  "class": "construction",
+  "title": "Non-compliant timber frame under construction (marked X)",
+  "description": "Timber frame under construction with workers; marked as bad practice (openings/corners).",
+  "caption_verbatim": "",
+  "place": "Leepa",
+  "region": "AJK – Leepa",
+  "building_type": "house",
+  "structural_system": "timber post-and-beam",
+  "materials": [
+   "timber"
+  ],
+  "period": "traditional",
+  "image_type": "photo_colour",
+  "confidence": "medium",
+  "notes": ""
+ },
+ {
+  "candidate_id": "erra_leepa_p005_07",
+  "class": "construction",
+  "title": "Non-compliant open ground storey (marked X)",
+  "description": "House with an open timber post ground storey under a CGI roof; marked as bad practice.",
+  "caption_verbatim": "",
+  "place": "Leepa",
+  "region": "AJK – Leepa",
+  "building_type": "house",
+  "structural_system": "timber post-and-beam",
+  "materials": [
+   "timber",
+   "CGI sheet"
+  ],
+  "period": "traditional",
+  "image_type": "photo_colour",
+  "confidence": "medium",
+  "notes": ""
+ },
+ {
+  "candidate_id": "erra_leepa_p006_01",
+  "class": "construction",
+  "title": "Mortise-and-tenon post-to-beam joint",
+  "description": "Close-up of a timber post tenoned into a horizontal beam.",
+  "caption_verbatim": "Joints and Framing",
+  "place": "Leepa",
+  "region": "AJK – Leepa",
+  "building_type": "house",
+  "structural_system": "timber post-and-beam",
+  "materials": [
+   "timber"
+  ],
+  "period": "traditional",
+  "image_type": "photo_colour",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "erra_leepa_p006_02",
+  "class": "construction",
+  "title": "Post joint into base plate",
+  "description": "Close-up of a timber post seated on a base plate.",
+  "caption_verbatim": "",
+  "place": "Leepa",
+  "region": "AJK – Leepa",
+  "building_type": "house",
+  "structural_system": "timber post-and-beam",
+  "materials": [
+   "timber"
+  ],
+  "period": "traditional",
+  "image_type": "photo_colour",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "erra_leepa_p006_03",
+  "class": "construction",
+  "title": "Pegged post-to-base-plate joint",
+  "description": "Timber post fixed into a base plate with wooden pegs.",
+  "caption_verbatim": "",
+  "place": "Leepa",
+  "region": "AJK – Leepa",
+  "building_type": "house",
+  "structural_system": "timber post-and-beam",
+  "materials": [
+   "timber"
+  ],
+  "period": "traditional",
+  "image_type": "photo_colour",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "erra_leepa_p006_04",
+  "class": "construction",
+  "title": "End grain of timber beam at corner joint",
+  "description": "Close-up of a timber beam end projecting at a corner joint over stone.",
+  "caption_verbatim": "",
+  "place": "Leepa",
+  "region": "AJK – Leepa",
+  "building_type": "house",
+  "structural_system": "timber post-and-beam",
+  "materials": [
+   "timber",
+   "stone"
+  ],
+  "period": "traditional",
+  "image_type": "photo_colour",
+  "confidence": "medium",
+  "notes": ""
+ },
+ {
+  "candidate_id": "erra_leepa_p006_05",
+  "class": "construction",
+  "title": "Scarf joint in horizontal beam (compliant)",
+  "description": "Horizontal timber beam with a long scarf joint over a post; marked with a tick.",
+  "caption_verbatim": "Horizontal",
+  "place": "Leepa",
+  "region": "AJK – Leepa",
+  "building_type": "house",
+  "structural_system": "timber post-and-beam",
+  "materials": [
+   "timber"
+  ],
+  "period": "traditional",
+  "image_type": "photo_colour",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "erra_leepa_p006_06",
+  "class": "construction",
+  "title": "Base plate joint over stone (compliant)",
+  "description": "Timber base plate and post on stone masonry; marked with a tick.",
+  "caption_verbatim": "",
+  "place": "Leepa",
+  "region": "AJK – Leepa",
+  "building_type": "house",
+  "structural_system": "timber post-and-beam",
+  "materials": [
+   "timber",
+   "stone"
+  ],
+  "period": "traditional",
+  "image_type": "photo_colour",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "erra_leepa_p006_07",
+  "class": "construction",
+  "title": "Weak butt joint in base plate (marked X)",
+  "description": "Base plate pieces butted together over stone without proper joint; marked as bad practice.",
+  "caption_verbatim": "",
+  "place": "Leepa",
+  "region": "AJK – Leepa",
+  "building_type": "house",
+  "structural_system": "timber post-and-beam",
+  "materials": [
+   "timber",
+   "stone"
+  ],
+  "period": "traditional",
+  "image_type": "photo_colour",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "erra_leepa_p007_01",
+  "class": "construction",
+  "title": "Interlocking timber board corners on raised house",
+  "description": "House with load-bearing timber plank walls interlocked at corners on a stacked timber/stone base.",
+  "caption_verbatim": "Timber Boarding",
+  "place": "Leepa",
+  "region": "AJK – Leepa",
+  "building_type": "house",
+  "structural_system": "timber boarding (plank walls)",
+  "materials": [
+   "timber"
+  ],
+  "period": "traditional",
+  "image_type": "photo_colour",
+  "confidence": "medium",
+  "notes": ""
+ },
+ {
+  "candidate_id": "erra_leepa_p007_02",
+  "class": "construction",
+  "title": "Interlocked timber board corner (compliant)",
+  "description": "Corner of thick timber plank walls with interlocking notched ends; tick.",
+  "caption_verbatim": "",
+  "place": "Leepa",
+  "region": "AJK – Leepa",
+  "building_type": "house",
+  "structural_system": "timber boarding (plank walls)",
+  "materials": [
+   "timber"
+  ],
+  "period": "traditional",
+  "image_type": "photo_colour",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "erra_leepa_p007_03",
+  "class": "construction",
+  "title": "Interlocked plank corner with protected ends (compliant)",
+  "description": "Corner of plank wall with interlocking boards; tick.",
+  "caption_verbatim": "",
+  "place": "Leepa",
+  "region": "AJK – Leepa",
+  "building_type": "house",
+  "structural_system": "timber boarding (plank walls)",
+  "materials": [
+   "timber"
+  ],
+  "period": "traditional",
+  "image_type": "photo_colour",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "erra_leepa_p007_04",
+  "class": "construction",
+  "title": "Board joint detail (compliant)",
+  "description": "Horizontal timber board with a properly made joint; tick.",
+  "caption_verbatim": "",
+  "place": "Leepa",
+  "region": "AJK – Leepa",
+  "building_type": "house",
+  "structural_system": "timber boarding (plank walls)",
+  "materials": [
+   "timber"
+  ],
+  "period": "traditional",
+  "image_type": "photo_colour",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "erra_leepa_p007_05",
+  "class": "construction",
+  "title": "Thin nailed boards at corner (marked X)",
+  "description": "Corner of thin boards nailed at weak locations with unprotected ends; marked X.",
+  "caption_verbatim": "Boards ends not protected, nailed at weak location.",
+  "place": "Leepa",
+  "region": "AJK – Leepa",
+  "building_type": "house",
+  "structural_system": "timber boarding (plank walls)",
+  "materials": [
+   "timber"
+  ],
+  "period": "traditional",
+  "image_type": "photo_colour",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "erra_leepa_p007_06",
+  "class": "construction",
+  "title": "Boards cut off without interlocking (marked X)",
+  "description": "Corner where boards are cut flush and nailed rather than interlocked; marked X.",
+  "caption_verbatim": "Boards should not be cut off without proper interlocking.",
+  "place": "Leepa",
+  "region": "AJK – Leepa",
+  "building_type": "house",
+  "structural_system": "timber boarding (plank walls)",
+  "materials": [
+   "timber"
+  ],
+  "period": "traditional",
+  "image_type": "photo_colour",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "erra_leepa_p007_07",
+  "class": "construction",
+  "title": "Thin warped boards at corner (marked X)",
+  "description": "Corner of thin boards that may split or warp; marked X.",
+  "caption_verbatim": "Thin boards may split or warp, nailed at weak location.",
+  "place": "Leepa",
+  "region": "AJK – Leepa",
+  "building_type": "house",
+  "structural_system": "timber boarding (plank walls)",
+  "materials": [
+   "timber"
+  ],
+  "period": "traditional",
+  "image_type": "photo_colour",
+  "confidence": "high",
+  "notes": "near-duplicate of erra_leepa_p007_05"
+ },
+ {
+  "candidate_id": "erra_leepa_p008_01",
+  "class": "construction",
+  "title": "Dhajji wall with packed stone infill (compliant)",
+  "description": "Timber-framed wall with diagonal braces and well-packed stone infill around a window; tick.",
+  "caption_verbatim": "Dhajji",
+  "place": "Leepa",
+  "region": "AJK – Leepa",
+  "building_type": "house",
+  "structural_system": "dhajji",
+  "materials": [
+   "timber",
+   "stone"
+  ],
+  "period": "traditional",
+  "image_type": "photo_colour",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "erra_leepa_p008_02",
+  "class": "construction",
+  "title": "Dhajji frame with new infill (marked X)",
+  "description": "Timber-framed wall with plastered/concrete infill; marked X.",
+  "caption_verbatim": "New Infill",
+  "place": "Leepa",
+  "region": "AJK – Leepa",
+  "building_type": "house",
+  "structural_system": "dhajji",
+  "materials": [
+   "timber",
+   "concrete"
+  ],
+  "period": "traditional",
+  "image_type": "photo_colour",
+  "confidence": "medium",
+  "notes": ""
+ },
+ {
+  "candidate_id": "erra_leepa_p008_03",
+  "class": "construction",
+  "title": "In situ concrete infill in timber frame (marked X)",
+  "description": "Timber frame with concrete poured in situ at the base; marked X.",
+  "caption_verbatim": "Even small areas of in situ may weaken the frame.",
+  "place": "Leepa",
+  "region": "AJK – Leepa",
+  "building_type": "house",
+  "structural_system": "dhajji / timber frame",
+  "materials": [
+   "timber",
+   "concrete"
+  ],
+  "period": "traditional",
+  "image_type": "photo_colour",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "erra_leepa_p008_04",
+  "class": "construction",
+  "title": "Concrete block infill without bracing (marked X)",
+  "description": "Wall of concrete blocks with sand-cement mortar between timber posts, without bracing; marked X.",
+  "caption_verbatim": "Masonry with sand cement mortar.",
+  "place": "Leepa",
+  "region": "AJK – Leepa",
+  "building_type": "house",
+  "structural_system": "timber frame with block infill",
+  "materials": [
+   "concrete block",
+   "timber",
+   "cement mortar"
+  ],
+  "period": "traditional",
+  "image_type": "photo_colour",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "erra_leepa_p008_05",
+  "class": "construction",
+  "title": "Stonework infill with no bracing (marked X)",
+  "description": "Stone infill between timber posts without diagonal bracing; marked X.",
+  "caption_verbatim": "Stonework with no bracing",
+  "place": "Leepa",
+  "region": "AJK – Leepa",
+  "building_type": "house",
+  "structural_system": "timber frame with stone infill",
+  "materials": [
+   "stone",
+   "timber"
+  ],
+  "period": "traditional",
+  "image_type": "photo_colour",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "erra_leepa_p008_06",
+  "class": "construction",
+  "title": "Braced dhajji panel with stone infill (compliant)",
+  "description": "Timber frame with diagonal braces and small stone infill; tick.",
+  "caption_verbatim": "",
+  "place": "Leepa",
+  "region": "AJK – Leepa",
+  "building_type": "house",
+  "structural_system": "dhajji",
+  "materials": [
+   "timber",
+   "stone"
+  ],
+  "period": "traditional",
+  "image_type": "photo_colour",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "erra_leepa_p008_07",
+  "class": "construction",
+  "title": "Close-up of dhajji bracing with flat stone infill (compliant)",
+  "description": "Diagonal timber braces with flat stone infill packed between them; tick.",
+  "caption_verbatim": "",
+  "place": "Leepa",
+  "region": "AJK – Leepa",
+  "building_type": "house",
+  "structural_system": "dhajji",
+  "materials": [
+   "timber",
+   "stone"
+  ],
+  "period": "traditional",
+  "image_type": "photo_colour",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "erra_leepa_p008_08",
+  "class": "construction",
+  "title": "Plaster cracks along dhajji frame members",
+  "description": "Plastered dhajji wall showing vertical cracks along hidden timber members; tick.",
+  "caption_verbatim": "",
+  "place": "Leepa",
+  "region": "AJK – Leepa",
+  "building_type": "house",
+  "structural_system": "dhajji",
+  "materials": [
+   "plaster",
+   "timber"
+  ],
+  "period": "traditional",
+  "image_type": "photo_colour",
+  "confidence": "medium",
+  "notes": ""
+ },
+ {
+  "candidate_id": "erra_leepa_p009_01",
+  "class": "construction",
+  "title": "Platform frame: storey box with own base plate (compliant)",
+  "description": "Stacked timber base plates and floor beams forming a platform for the upper storey; tick.",
+  "caption_verbatim": "Platform Frame",
+  "place": "Leepa",
+  "region": "AJK – Leepa",
+  "building_type": "house",
+  "structural_system": "timber platform frame",
+  "materials": [
+   "timber"
+  ],
+  "period": "traditional",
+  "image_type": "photo_colour",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "erra_leepa_p009_02",
+  "class": "construction",
+  "title": "Timber veranda frame with braces (compliant)",
+  "description": "Timber post-and-beam veranda with knee braces and railing; tick.",
+  "caption_verbatim": "",
+  "place": "Leepa",
+  "region": "AJK – Leepa",
+  "building_type": "house",
+  "structural_system": "timber post-and-beam",
+  "materials": [
+   "timber"
+  ],
+  "period": "traditional",
+  "image_type": "photo_colour",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "erra_leepa_p009_03",
+  "class": "construction",
+  "title": "Stone house with RCC frame members (marked X)",
+  "description": "Stone masonry house combined with concrete frame members; marked X.",
+  "caption_verbatim": "RCC frame members",
+  "place": "Leepa",
+  "region": "AJK – Leepa",
+  "building_type": "house",
+  "structural_system": "hybrid (RCC + stone + timber)",
+  "materials": [
+   "stone",
+   "reinforced concrete",
+   "timber"
+  ],
+  "period": "traditional",
+  "image_type": "photo_colour",
+  "confidence": "medium",
+  "notes": ""
+ },
+ {
+  "candidate_id": "erra_leepa_p009_04",
+  "class": "construction",
+  "title": "RCC beam under timber frame, cracked (marked X)",
+  "description": "Concrete beam with crack beneath timber floor beams; marked X.",
+  "caption_verbatim": "RCC beams and columns should not be used in combination with timber framing.",
+  "place": "Leepa",
+  "region": "AJK – Leepa",
+  "building_type": "house",
+  "structural_system": "hybrid (RCC + timber)",
+  "materials": [
+   "reinforced concrete",
+   "timber"
+  ],
+  "period": "traditional",
+  "image_type": "photo_colour",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "erra_leepa_p009_05",
+  "class": "construction",
+  "title": "RCC column fixed to timber beam (marked X)",
+  "description": "Concrete capital/column supporting timber beams; marked X.",
+  "caption_verbatim": "RCC column fixed to timber beam. This is not permitted.",
+  "place": "Leepa",
+  "region": "AJK – Leepa",
+  "building_type": "house",
+  "structural_system": "hybrid (RCC + timber)",
+  "materials": [
+   "reinforced concrete",
+   "timber"
+  ],
+  "period": "traditional",
+  "image_type": "photo_colour",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "erra_leepa_p009_06",
+  "class": "construction",
+  "title": "RCC beam not connected to timber posts (marked X)",
+  "description": "Cracked concrete beam under timber posts with no connection; marked X.",
+  "caption_verbatim": "RCC beam has no connection to the timber posts. The frame is not well connected. Framing must be all timber",
+  "place": "Leepa",
+  "region": "AJK – Leepa",
+  "building_type": "house",
+  "structural_system": "hybrid (RCC + timber)",
+  "materials": [
+   "reinforced concrete",
+   "timber"
+  ],
+  "period": "traditional",
+  "image_type": "photo_colour",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "erra_leepa_p009_07",
+  "class": "construction",
+  "title": "Heavy roof insulation layer (marked X)",
+  "description": "Thick dark earth/insulation layer over timber roof boards; marked X.",
+  "caption_verbatim": "Heavy insulation in the roof is dangerous.",
+  "place": "Leepa",
+  "region": "AJK – Leepa",
+  "building_type": "house",
+  "structural_system": "timber post-and-beam",
+  "materials": [
+   "timber",
+   "earth"
+  ],
+  "period": "traditional",
+  "image_type": "photo_colour",
+  "confidence": "medium",
+  "notes": ""
+ },
+ {
+  "candidate_id": "erra_leepa_p009_08",
+  "class": "construction",
+  "title": "Discontinuous base plate, posts on wall plate below (marked X)",
+  "description": "Stone wall with timber plates where posts sit on wall plate below rather than continuous base plate; marked X.",
+  "caption_verbatim": "Base plate not continuous, posts fixed on wall plate below.",
+  "place": "Leepa",
+  "region": "AJK – Leepa",
+  "building_type": "house",
+  "structural_system": "timber-laced stone masonry / timber frame",
+  "materials": [
+   "stone",
+   "timber"
+  ],
+  "period": "traditional",
+  "image_type": "photo_colour",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "erra_leepa_p010_01",
+  "class": "construction",
+  "title": "Rehabilitated and retrofitted Leepa-type house",
+  "description": "Traditional timber house on a stone base after rehabilitation/retrofitting.",
+  "caption_verbatim": "Previous Leepa type houses have been rehabilitated and retrofitted appropriately to improve their seismic safety",
+  "place": "Leepa",
+  "region": "AJK – Leepa",
+  "building_type": "house",
+  "structural_system": "timber post-and-beam",
+  "materials": [
+   "timber",
+   "stone"
+  ],
+  "period": "conservation_works",
+  "image_type": "photo_colour",
+  "confidence": "medium",
+  "notes": ""
+ },
+ {
+  "candidate_id": "erra_leepa_p010_02",
+  "class": "reject_offregion"
+ },
+ {
+  "candidate_id": "erra_leepa_p010_03",
+  "class": "construction",
+  "title": "New Leepa-type house frame under reconstruction",
+  "description": "New timber post-and-beam house frame under construction on a stone plinth, with tarpaulin.",
+  "caption_verbatim": "705 New Leepa type houses were reconstructed using the ERRA Leepa Standards",
+  "place": "Leepa",
+  "region": "AJK – Leepa",
+  "building_type": "house",
+  "structural_system": "timber post-and-beam",
+  "materials": [
+   "timber",
+   "stone"
+  ],
+  "period": "modern",
+  "image_type": "photo_colour",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "erra_leepa_p011_01",
+  "class": "reject_offregion"
+ },
+ {
+  "candidate_id": "erra_leepa_p011_02",
+  "class": "reject_offregion"
+ },
+ {
+  "candidate_id": "erra_leepa_p011_03",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "erra_leepa_p011_04",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "erra_leepa_p011_05",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "erra_leepa_p012_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "erra_leepa_p012_02",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "dhajji_ndma_p001_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "dhajji_ndma_p001_02",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "dhajji_ndma_p002_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "dhajji_ndma_p002_02",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "dhajji_ndma_p003_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "dhajji_ndma_p003_02",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "dhajji_ndma_p004_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "dhajji_ndma_p004_02",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "dhajji_ndma_p005_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "dhajji_ndma_p005_02",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "dhajji_ndma_p006_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "dhajji_ndma_p006_02",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "dhajji_ndma_p017_03",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "dhajji_ndma_p021_03",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "dhajji_ndma_p031_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "dhajji_ndma_p031_02",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "dhajji_ndma_p031_04",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "dhajji_ndma_p031_05",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "dhajji_ndma_p031_06",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "dhajji_ndma_p032_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "dhajji_ndma_p032_02",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "dhajji_ndma_p033_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "dhajji_ndma_p033_03",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "dhajji_ndma_p034_02",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "dhajji_ndma_p035_02",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "dhajji_ndma_p036_02",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "dhajji_ndma_p037_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "dhajji_ndma_p037_02",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "dhajji_ndma_p038_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "dhajji_ndma_p038_02",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "dhajji_ndma_p039_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "dhajji_ndma_p039_02",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "dhajji_ndma_p007_01",
+  "class": "construction",
+  "title": "Dhajji wall terminology (labelled axonometric)",
+  "description": "Axonometric of a dhajji wall frame on a stone plinth with labelled base plate, posts, studs, braces, wall plate and joists.",
+  "caption_verbatim": "Timber boards | Joists | Wall plate | Posts (main frame) | Studs (thinner than posts) | Horizontal boards | Bracing boards | Base",
+  "place": "",
+  "region": "AJK/KP (guideline drawing)",
+  "building_type": "house",
+  "structural_system": "dhajji",
+  "materials": [
+   "timber",
+   "stone"
+  ],
+  "period": "modern",
+  "image_type": "diagram",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dhajji_ndma_p009_01",
+  "class": "construction",
+  "title": "Site selection: avoid landslide-prone slopes",
+  "description": "Diagram of a hillside with trees and arrows showing slope movement (site hazard 1).",
+  "caption_verbatim": "",
+  "place": "",
+  "region": "AJK/KP (guideline drawing)",
+  "building_type": "n/a",
+  "structural_system": "site selection guidance",
+  "materials": [],
+  "period": "modern",
+  "image_type": "diagram",
+  "confidence": "medium",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dhajji_ndma_p009_02",
+  "class": "construction",
+  "title": "Site selection: cracked unstable slope",
+  "description": "Hillside section with red cracks and arrow indicating sliding ground.",
+  "caption_verbatim": "",
+  "place": "",
+  "region": "AJK/KP (guideline drawing)",
+  "building_type": "n/a",
+  "structural_system": "site selection guidance",
+  "materials": [],
+  "period": "modern",
+  "image_type": "diagram",
+  "confidence": "medium",
+  "notes": "near-duplicate of dhajji_ndma_p009_01"
+ },
+ {
+  "candidate_id": "dhajji_ndma_p009_03",
+  "class": "construction",
+  "title": "Site selection: rockfall hazard",
+  "description": "Diagram of rocks falling onto a house below a slope.",
+  "caption_verbatim": "",
+  "place": "",
+  "region": "AJK/KP (guideline drawing)",
+  "building_type": "house",
+  "structural_system": "site selection guidance",
+  "materials": [],
+  "period": "modern",
+  "image_type": "diagram",
+  "confidence": "medium",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dhajji_ndma_p009_04",
+  "class": "construction",
+  "title": "Site selection: house above slip surface",
+  "description": "House on a slope above a sliding surface.",
+  "caption_verbatim": "",
+  "place": "",
+  "region": "AJK/KP (guideline drawing)",
+  "building_type": "house",
+  "structural_system": "site selection guidance",
+  "materials": [],
+  "period": "modern",
+  "image_type": "diagram",
+  "confidence": "medium",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dhajji_ndma_p009_05",
+  "class": "construction",
+  "title": "Site selection: house on unstable cut slope",
+  "description": "House on a hillside with arrows showing ground movement around it.",
+  "caption_verbatim": "",
+  "place": "",
+  "region": "AJK/KP (guideline drawing)",
+  "building_type": "house",
+  "structural_system": "site selection guidance",
+  "materials": [],
+  "period": "modern",
+  "image_type": "diagram",
+  "confidence": "medium",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dhajji_ndma_p009_06",
+  "class": "construction",
+  "title": "Site selection: flood/depression area",
+  "description": "Flat site with house next to a depression and water flow arrows.",
+  "caption_verbatim": "",
+  "place": "",
+  "region": "AJK/KP (guideline drawing)",
+  "building_type": "house",
+  "structural_system": "site selection guidance",
+  "materials": [],
+  "period": "modern",
+  "image_type": "diagram",
+  "confidence": "medium",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dhajji_ndma_p010_01",
+  "class": "construction",
+  "title": "Plan proportion: length max 3L (good vs bad)",
+  "description": "Two block house forms comparing a compact plan (good) with an over-long one (bad).",
+  "caption_verbatim": "Good | Bad",
+  "place": "",
+  "region": "AJK/KP (guideline drawing)",
+  "building_type": "house",
+  "structural_system": "building configuration",
+  "materials": [],
+  "period": "modern",
+  "image_type": "diagram",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dhajji_ndma_p010_02",
+  "class": "construction",
+  "title": "Room layout: good vs acceptable wall arrangements",
+  "description": "Cut-away house plans showing well-distributed internal walls.",
+  "caption_verbatim": "Good",
+  "place": "",
+  "region": "AJK/KP (guideline drawing)",
+  "building_type": "house",
+  "structural_system": "building configuration",
+  "materials": [],
+  "period": "modern",
+  "image_type": "diagram",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dhajji_ndma_p010_03",
+  "class": "construction",
+  "title": "Avoid a shop-window front",
+  "description": "Cut-away house plan with a fully open front wall, marked bad.",
+  "caption_verbatim": "Avoid a 'shop window front'",
+  "place": "",
+  "region": "AJK/KP (guideline drawing)",
+  "building_type": "house",
+  "structural_system": "building configuration",
+  "materials": [],
+  "period": "modern",
+  "image_type": "diagram",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dhajji_ndma_p011_01",
+  "class": "construction",
+  "title": "Height limits: max 2 storeys, max 10 ft storey",
+  "description": "Diagrams of a two-storey and one-storey house with height limits.",
+  "caption_verbatim": "",
+  "place": "",
+  "region": "AJK/KP (guideline drawing)",
+  "building_type": "house",
+  "structural_system": "building configuration",
+  "materials": [],
+  "period": "modern",
+  "image_type": "diagram",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dhajji_ndma_p011_02",
+  "class": "construction",
+  "title": "Wall length limits, buttress walls and connection beam",
+  "description": "Plan-axonometric showing max 15 ft wall lengths, inserted buttress wall and connection beam.",
+  "caption_verbatim": "",
+  "place": "",
+  "region": "AJK/KP (guideline drawing)",
+  "building_type": "house",
+  "structural_system": "building configuration",
+  "materials": [],
+  "period": "modern",
+  "image_type": "diagram",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dhajji_ndma_p011_03",
+  "class": "construction",
+  "title": "Cut slope height limit behind house with drainage channel",
+  "description": "Section of house below a cut slope with max 1/2 H and drainage channel; Avoid.",
+  "caption_verbatim": "Drainage channel",
+  "place": "",
+  "region": "AJK/KP (guideline drawing)",
+  "building_type": "house",
+  "structural_system": "site preparation",
+  "materials": [],
+  "period": "modern",
+  "image_type": "section",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dhajji_ndma_p011_04",
+  "class": "construction",
+  "title": "Gap between house and retaining wall",
+  "description": "Two sections showing min 3 ft or 18 in gap between house and retaining wall with drainage channel.",
+  "caption_verbatim": "Drainage channel",
+  "place": "",
+  "region": "AJK/KP (guideline drawing)",
+  "building_type": "house",
+  "structural_system": "site preparation",
+  "materials": [],
+  "period": "modern",
+  "image_type": "section",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dhajji_ndma_p012_01",
+  "class": "construction",
+  "title": "Openings: windows too big (NO)",
+  "description": "House drawing with oversized openings marked NO.",
+  "caption_verbatim": "Windows too big",
+  "place": "",
+  "region": "AJK/KP (guideline drawing)",
+  "building_type": "house",
+  "structural_system": "building configuration",
+  "materials": [],
+  "period": "modern",
+  "image_type": "diagram",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dhajji_ndma_p012_02",
+  "class": "construction",
+  "title": "Openings: all on same side (NO)",
+  "description": "House drawing with all openings on one wall marked NO.",
+  "caption_verbatim": "All openings on same side",
+  "place": "",
+  "region": "AJK/KP (guideline drawing)",
+  "building_type": "house",
+  "structural_system": "building configuration",
+  "materials": [],
+  "period": "modern",
+  "image_type": "diagram",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dhajji_ndma_p012_03",
+  "class": "construction",
+  "title": "Openings: 2 ft from corners (YES)",
+  "description": "House drawing with openings kept 2 ft from corners.",
+  "caption_verbatim": "",
+  "place": "",
+  "region": "AJK/KP (guideline drawing)",
+  "building_type": "house",
+  "structural_system": "building configuration",
+  "materials": [],
+  "period": "modern",
+  "image_type": "diagram",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dhajji_ndma_p012_04",
+  "class": "construction",
+  "title": "Openings too near to the corner (NO)",
+  "description": "House drawing with openings close to corners marked NO.",
+  "caption_verbatim": "Openings too near to the corner",
+  "place": "",
+  "region": "AJK/KP (guideline drawing)",
+  "building_type": "house",
+  "structural_system": "building configuration",
+  "materials": [],
+  "period": "modern",
+  "image_type": "diagram",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dhajji_ndma_p012_05",
+  "class": "construction",
+  "title": "Openings well distributed (YES)",
+  "description": "House drawing with small, well distributed openings marked YES.",
+  "caption_verbatim": "",
+  "place": "",
+  "region": "AJK/KP (guideline drawing)",
+  "building_type": "house",
+  "structural_system": "building configuration",
+  "materials": [],
+  "period": "modern",
+  "image_type": "diagram",
+  "confidence": "high",
+  "notes": "near-duplicate of dhajji_ndma_p012_03"
+ },
+ {
+  "candidate_id": "dhajji_ndma_p012_06",
+  "class": "construction",
+  "title": "Veranda depth max 1/3 L",
+  "description": "Two house drawings comparing an acceptable veranda with one too deep.",
+  "caption_verbatim": "Veranda too deep",
+  "place": "",
+  "region": "AJK/KP (guideline drawing)",
+  "building_type": "house",
+  "structural_system": "building configuration",
+  "materials": [],
+  "period": "modern",
+  "image_type": "diagram",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dhajji_ndma_p013_01",
+  "class": "construction",
+  "title": "Site preparation: clearing topsoil",
+  "description": "Sketch of a sloping site being cleared with topsoil set aside.",
+  "caption_verbatim": "",
+  "place": "",
+  "region": "AJK/KP (guideline drawing)",
+  "building_type": "n/a",
+  "structural_system": "site preparation",
+  "materials": [],
+  "period": "modern",
+  "image_type": "drawing",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dhajji_ndma_p013_02",
+  "class": "construction",
+  "title": "Site preparation: filling in 8-inch layers",
+  "description": "Sketch of a terrace being filled in compacted 8 in layers.",
+  "caption_verbatim": "8\" Layers",
+  "place": "",
+  "region": "AJK/KP (guideline drawing)",
+  "building_type": "house",
+  "structural_system": "site preparation",
+  "materials": [],
+  "period": "modern",
+  "image_type": "drawing",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dhajji_ndma_p013_03",
+  "class": "construction",
+  "title": "Site preparation: levelled platform",
+  "description": "Sketch of a levelled building platform cut into a slope.",
+  "caption_verbatim": "",
+  "place": "",
+  "region": "AJK/KP (guideline drawing)",
+  "building_type": "house",
+  "structural_system": "site preparation",
+  "materials": [],
+  "period": "modern",
+  "image_type": "drawing",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dhajji_ndma_p013_04",
+  "class": "construction",
+  "title": "Setting out a right angle with 3-4-5 triangle",
+  "description": "Plan sketch of setting out the house with diagonals and a triangle.",
+  "caption_verbatim": "",
+  "place": "",
+  "region": "AJK/KP (guideline drawing)",
+  "building_type": "house",
+  "structural_system": "setting out",
+  "materials": [],
+  "period": "modern",
+  "image_type": "diagram",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dhajji_ndma_p013_05",
+  "class": "construction",
+  "title": "Site shed for cement and tools",
+  "description": "Sketch of a timber shed storing cement bags off the ground with drainage.",
+  "caption_verbatim": "Cement bags off the ground",
+  "place": "",
+  "region": "AJK/KP (guideline drawing)",
+  "building_type": "house",
+  "structural_system": "site preparation",
+  "materials": [],
+  "period": "modern",
+  "image_type": "drawing",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dhajji_ndma_p013_06",
+  "class": "construction",
+  "title": "Levelling with a water hose",
+  "description": "Sketch of workers using a levelling hose against a measuring rod.",
+  "caption_verbatim": "Levelling hose",
+  "place": "",
+  "region": "AJK/KP (guideline drawing)",
+  "building_type": "house",
+  "structural_system": "setting out",
+  "materials": [],
+  "period": "modern",
+  "image_type": "drawing",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dhajji_ndma_p013_07",
+  "class": "construction",
+  "title": "Profile/batter boards with tracing string and plumb line",
+  "description": "Sketch of setting-out frames with strings and plumb lines over trenches.",
+  "caption_verbatim": "Tracing string Plumb line",
+  "place": "",
+  "region": "AJK/KP (guideline drawing)",
+  "building_type": "house",
+  "structural_system": "setting out",
+  "materials": [],
+  "period": "modern",
+  "image_type": "drawing",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dhajji_ndma_p014_01",
+  "class": "construction",
+  "title": "Retaining wall front slope 1/5 H",
+  "description": "Section of a stone retaining wall with front batter of 1/5 of height.",
+  "caption_verbatim": "Slope of front 1/5",
+  "place": "",
+  "region": "AJK/KP (guideline drawing)",
+  "building_type": "house",
+  "structural_system": "stone retaining wall",
+  "materials": [
+   "stone"
+  ],
+  "period": "modern",
+  "image_type": "section",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dhajji_ndma_p014_02",
+  "class": "construction",
+  "title": "Retaining wall dimensions (max 8 ft, base 1/2 H)",
+  "description": "Section of dry stone retaining wall with dimensions and stones at right angle.",
+  "caption_verbatim": "",
+  "place": "",
+  "region": "AJK/KP (guideline drawing)",
+  "building_type": "house",
+  "structural_system": "stone retaining wall",
+  "materials": [
+   "stone"
+  ],
+  "period": "modern",
+  "image_type": "section",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dhajji_ndma_p014_03",
+  "class": "construction",
+  "title": "Retaining wall through-stones",
+  "description": "Axonometric of a retaining wall with through-stones every 2 ft.",
+  "caption_verbatim": "Through-stones",
+  "place": "",
+  "region": "AJK/KP (guideline drawing)",
+  "building_type": "house",
+  "structural_system": "stone retaining wall",
+  "materials": [
+   "stone"
+  ],
+  "period": "modern",
+  "image_type": "diagram",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dhajji_ndma_p014_04",
+  "class": "construction",
+  "title": "Curved retaining wall in plan",
+  "description": "Axonometric of a curved retaining wall following the slope.",
+  "caption_verbatim": "",
+  "place": "",
+  "region": "AJK/KP (guideline drawing)",
+  "building_type": "house",
+  "structural_system": "stone retaining wall",
+  "materials": [
+   "stone"
+  ],
+  "period": "modern",
+  "image_type": "diagram",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dhajji_ndma_p014_05",
+  "class": "construction",
+  "title": "Terraced retaining walls and distance from house",
+  "description": "Section of stepped retaining walls with min 3 ft spacing near a house.",
+  "caption_verbatim": "",
+  "place": "",
+  "region": "AJK/KP (guideline drawing)",
+  "building_type": "house",
+  "structural_system": "stone retaining wall",
+  "materials": [
+   "stone"
+  ],
+  "period": "modern",
+  "image_type": "section",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dhajji_ndma_p015_01",
+  "class": "construction",
+  "title": "Foundation and plinth for dhajji wall",
+  "description": "Page of drawings: stone strip foundation, plinth, anchor bolts for base plate and correct/incorrect details.",
+  "caption_verbatim": "",
+  "place": "",
+  "region": "AJK/KP (guideline drawing)",
+  "building_type": "house",
+  "structural_system": "dhajji",
+  "materials": [
+   "stone",
+   "cement mortar",
+   "steel"
+  ],
+  "period": "modern",
+  "image_type": "diagram",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dhajji_ndma_p016_01",
+  "class": "construction",
+  "title": "Main frame and secondary subdivision of walls",
+  "description": "Elevation drawings showing main post frame layout and secondary subdivision of the wall.",
+  "caption_verbatim": "Main frame | Secondary subdivision",
+  "place": "",
+  "region": "AJK/KP (guideline drawing)",
+  "building_type": "house",
+  "structural_system": "dhajji",
+  "materials": [
+   "timber"
+  ],
+  "period": "modern",
+  "image_type": "elevation",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dhajji_ndma_p017_01",
+  "class": "construction",
+  "title": "Dhajji bracing patterns B and C",
+  "description": "Elevations of two dhajji wall panels with herringbone and diagonal bracing patterns.",
+  "caption_verbatim": "",
+  "place": "",
+  "region": "AJK/KP (guideline drawing)",
+  "building_type": "house",
+  "structural_system": "dhajji",
+  "materials": [
+   "timber"
+  ],
+  "period": "modern",
+  "image_type": "elevation",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dhajji_ndma_p017_02",
+  "class": "construction",
+  "title": "Dhajji bracing patterns A and D",
+  "description": "Elevations of two wall panels with cross-bracing patterns and 1x4 in boards.",
+  "caption_verbatim": "1\"x 4\"",
+  "place": "",
+  "region": "AJK/KP (guideline drawing)",
+  "building_type": "house",
+  "structural_system": "dhajji",
+  "materials": [
+   "timber"
+  ],
+  "period": "modern",
+  "image_type": "elevation",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dhajji_ndma_p017_04",
+  "class": "construction",
+  "title": "Dhajji bracing pattern E",
+  "description": "Elevation of wall panel with lattice diagonal bracing in 1x4 in boards.",
+  "caption_verbatim": "1\"x 4\"",
+  "place": "",
+  "region": "AJK/KP (guideline drawing)",
+  "building_type": "house",
+  "structural_system": "dhajji",
+  "materials": [
+   "timber"
+  ],
+  "period": "modern",
+  "image_type": "elevation",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dhajji_ndma_p017_05",
+  "class": "construction",
+  "title": "Dhajji bracing pattern F",
+  "description": "Elevation of wall panel with chevron bracing.",
+  "caption_verbatim": "",
+  "place": "",
+  "region": "AJK/KP (guideline drawing)",
+  "building_type": "house",
+  "structural_system": "dhajji",
+  "materials": [
+   "timber"
+  ],
+  "period": "modern",
+  "image_type": "elevation",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dhajji_ndma_p018_01",
+  "class": "construction",
+  "title": "Carpentry connections: blocking pads and nailing at T-joints",
+  "description": "Step drawings of post-to-plate T-joints with blocking pads and 4-6 in nails.",
+  "caption_verbatim": "Blocking pads",
+  "place": "",
+  "region": "AJK/KP (guideline drawing)",
+  "building_type": "house",
+  "structural_system": "dhajji",
+  "materials": [
+   "timber",
+   "nails"
+  ],
+  "period": "modern",
+  "image_type": "diagram",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dhajji_ndma_p018_02",
+  "class": "construction",
+  "title": "Carpentry connections: straps and boards at T-joints",
+  "description": "Drawings of T-joints secured with 1/10 in steel straps and 1-1.5 in boards.",
+  "caption_verbatim": "",
+  "place": "",
+  "region": "AJK/KP (guideline drawing)",
+  "building_type": "house",
+  "structural_system": "dhajji",
+  "materials": [
+   "timber",
+   "steel strap"
+  ],
+  "period": "modern",
+  "image_type": "diagram",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dhajji_ndma_p018_03",
+  "class": "construction",
+  "title": "Carpentry connections: splicing plates",
+  "description": "Drawings of lap/splice joints in plates with nails.",
+  "caption_verbatim": "",
+  "place": "",
+  "region": "AJK/KP (guideline drawing)",
+  "building_type": "house",
+  "structural_system": "dhajji",
+  "materials": [
+   "timber",
+   "nails"
+  ],
+  "period": "modern",
+  "image_type": "diagram",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dhajji_ndma_p019_01",
+  "class": "construction",
+  "title": "Carpentry connections at corners",
+  "description": "Page of drawings of corner joints with blocking pads, straps and nails.",
+  "caption_verbatim": "Inner blocking pads: straight",
+  "place": "",
+  "region": "AJK/KP (guideline drawing)",
+  "building_type": "house",
+  "structural_system": "dhajji",
+  "materials": [
+   "timber",
+   "steel strap",
+   "nails"
+  ],
+  "period": "modern",
+  "image_type": "diagram",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dhajji_ndma_p020_01",
+  "class": "construction",
+  "title": "Clinching nails",
+  "description": "Drawing of hands bending over a nail with a hammer.",
+  "caption_verbatim": "",
+  "place": "",
+  "region": "AJK/KP (guideline drawing)",
+  "building_type": "house",
+  "structural_system": "dhajji",
+  "materials": [
+   "nails",
+   "timber"
+  ],
+  "period": "modern",
+  "image_type": "drawing",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dhajji_ndma_p020_02",
+  "class": "construction",
+  "title": "Veranda post connections with capital",
+  "description": "Drawings of veranda post to beam connections with a capital and 6 in nails.",
+  "caption_verbatim": "Capital",
+  "place": "",
+  "region": "AJK/KP (guideline drawing)",
+  "building_type": "house",
+  "structural_system": "timber post-and-beam",
+  "materials": [
+   "timber"
+  ],
+  "period": "modern",
+  "image_type": "diagram",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dhajji_ndma_p020_03",
+  "class": "construction",
+  "title": "Veranda post base anchored to plinth",
+  "description": "Drawings of a post base strapped around rebars into a concrete plinth; weak connection marked NO.",
+  "caption_verbatim": "",
+  "place": "",
+  "region": "AJK/KP (guideline drawing)",
+  "building_type": "house",
+  "structural_system": "timber post-and-beam",
+  "materials": [
+   "timber",
+   "concrete",
+   "steel strap"
+  ],
+  "period": "modern",
+  "image_type": "diagram",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dhajji_ndma_p021_01",
+  "class": "construction",
+  "title": "Floor joists on wall plate with blocking pads",
+  "description": "Axonometric of joists spanning onto the wall plate of a dhajji wall with blocking pads.",
+  "caption_verbatim": "Blocking pads",
+  "place": "",
+  "region": "AJK/KP (guideline drawing)",
+  "building_type": "house",
+  "structural_system": "dhajji",
+  "materials": [
+   "timber"
+  ],
+  "period": "modern",
+  "image_type": "diagram",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dhajji_ndma_p021_02",
+  "class": "construction",
+  "title": "Joist layout and mortise-and-tenon joints",
+  "description": "Axonometric of joist grid and joints A/B.",
+  "caption_verbatim": "",
+  "place": "",
+  "region": "AJK/KP (guideline drawing)",
+  "building_type": "house",
+  "structural_system": "dhajji",
+  "materials": [
+   "timber"
+  ],
+  "period": "modern",
+  "image_type": "diagram",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dhajji_ndma_p022_01",
+  "class": "construction",
+  "title": "Tying floor to walls: threaded anchor bars (Method A)",
+  "description": "Axonometric with detail of joists tied to plates using threaded rods and washers.",
+  "caption_verbatim": "Method A: Tie by using threaded bars (anchor bars)",
+  "place": "",
+  "region": "AJK/KP (guideline drawing)",
+  "building_type": "house",
+  "structural_system": "dhajji",
+  "materials": [
+   "timber",
+   "steel"
+  ],
+  "period": "modern",
+  "image_type": "diagram",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dhajji_ndma_p022_02",
+  "class": "construction",
+  "title": "Tying floor to walls: Method B overview",
+  "description": "Axonometric of floor frame with joists over posts.",
+  "caption_verbatim": "Method B: Tie by nailing timber boards to the plates",
+  "place": "",
+  "region": "AJK/KP (guideline drawing)",
+  "building_type": "house",
+  "structural_system": "dhajji",
+  "materials": [
+   "timber"
+  ],
+  "period": "modern",
+  "image_type": "diagram",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dhajji_ndma_p022_03",
+  "class": "construction",
+  "title": "Method B: vertical fastening boards nailed to plates",
+  "description": "Axonometric with detail of vertical fastening boards linking upper and wall plates.",
+  "caption_verbatim": "Vertical fastening boards",
+  "place": "",
+  "region": "AJK/KP (guideline drawing)",
+  "building_type": "house",
+  "structural_system": "dhajji",
+  "materials": [
+   "timber",
+   "nails"
+  ],
+  "period": "modern",
+  "image_type": "diagram",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dhajji_ndma_p023_01",
+  "class": "construction",
+  "title": "Two-storey dhajji house with weather boards",
+  "description": "Simple drawing of a two-storey house with weather boarding at floor level.",
+  "caption_verbatim": "A house with weather boards may look like on this illustration.",
+  "place": "",
+  "region": "AJK/KP (guideline drawing)",
+  "building_type": "house",
+  "structural_system": "dhajji",
+  "materials": [],
+  "period": "modern",
+  "image_type": "diagram",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dhajji_ndma_p023_02",
+  "class": "construction",
+  "title": "Adding a second storey on the upper plate",
+  "description": "Sequence of axonometrics adding floor boards and second-storey frame with flashing.",
+  "caption_verbatim": "The upper plate acts as the base plate for the new wall.",
+  "place": "",
+  "region": "AJK/KP (guideline drawing)",
+  "building_type": "house",
+  "structural_system": "dhajji",
+  "materials": [
+   "timber"
+  ],
+  "period": "modern",
+  "image_type": "diagram",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dhajji_ndma_p024_01",
+  "class": "construction",
+  "title": "Roof types: hipped roofs",
+  "description": "Three house forms with hipped roofs.",
+  "caption_verbatim": "Hipped roofs",
+  "place": "",
+  "region": "AJK/KP (guideline drawing)",
+  "building_type": "house",
+  "structural_system": "roof carpentry",
+  "materials": [],
+  "period": "modern",
+  "image_type": "diagram",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dhajji_ndma_p024_02",
+  "class": "construction",
+  "title": "Roof supporting posts max 15 ft",
+  "description": "Two roof sections with supporting posts and max 15 ft spans.",
+  "caption_verbatim": "Supporting posts",
+  "place": "",
+  "region": "AJK/KP (guideline drawing)",
+  "building_type": "house",
+  "structural_system": "roof carpentry",
+  "materials": [
+   "timber"
+  ],
+  "period": "modern",
+  "image_type": "section",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dhajji_ndma_p024_03",
+  "class": "construction",
+  "title": "Unsupported roof posts (bad)",
+  "description": "Roof sections with unsupported posts marked in red.",
+  "caption_verbatim": "Unsupported",
+  "place": "",
+  "region": "AJK/KP (guideline drawing)",
+  "building_type": "house",
+  "structural_system": "roof carpentry",
+  "materials": [
+   "timber"
+  ],
+  "period": "modern",
+  "image_type": "section",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dhajji_ndma_p024_04",
+  "class": "construction",
+  "title": "Gable roof with gable wall and internal bracings",
+  "description": "Gable roof house and roof frame with internal bracings.",
+  "caption_verbatim": "Gable roof",
+  "place": "",
+  "region": "AJK/KP (guideline drawing)",
+  "building_type": "house",
+  "structural_system": "roof carpentry",
+  "materials": [
+   "timber"
+  ],
+  "period": "modern",
+  "image_type": "diagram",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dhajji_ndma_p025_01",
+  "class": "construction",
+  "title": "Roof carpentry details",
+  "description": "Page of drawings of rafters, collar ties, ridge and rafter-to-plate connections.",
+  "caption_verbatim": "",
+  "place": "",
+  "region": "AJK/KP (guideline drawing)",
+  "building_type": "house",
+  "structural_system": "roof carpentry",
+  "materials": [
+   "timber"
+  ],
+  "period": "modern",
+  "image_type": "diagram",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dhajji_ndma_p026_01",
+  "class": "construction",
+  "title": "Flat roof build-up layers",
+  "description": "Exploded axonometric of a flat mud roof on joists over a dhajji wall.",
+  "caption_verbatim": "",
+  "place": "",
+  "region": "AJK/KP (guideline drawing)",
+  "building_type": "house",
+  "structural_system": "flat earth roof on timber joists",
+  "materials": [
+   "timber",
+   "earth"
+  ],
+  "period": "modern",
+  "image_type": "diagram",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dhajji_ndma_p026_02",
+  "class": "construction",
+  "title": "Flat roof edge details with waterproofing",
+  "description": "Two section-axonometrics of roof/parapet edge with waterproofing and insulation layers.",
+  "caption_verbatim": "",
+  "place": "",
+  "region": "AJK/KP (guideline drawing)",
+  "building_type": "house",
+  "structural_system": "flat earth roof on timber joists",
+  "materials": [
+   "timber",
+   "earth",
+   "stone"
+  ],
+  "period": "modern",
+  "image_type": "section",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dhajji_ndma_p027_01",
+  "class": "construction",
+  "title": "Good infill: 3/4 stones, 1/4 mud, stone flakes",
+  "description": "Dhajji panel with properly packed stone infill.",
+  "caption_verbatim": "Good: 3/4 stones, 1/4 mud, stone flakes",
+  "place": "",
+  "region": "AJK/KP (guideline drawing)",
+  "building_type": "house",
+  "structural_system": "dhajji",
+  "materials": [
+   "stone",
+   "mud mortar",
+   "timber"
+  ],
+  "period": "modern",
+  "image_type": "elevation",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dhajji_ndma_p027_02",
+  "class": "construction",
+  "title": "Bad infill: too much mortar",
+  "description": "Dhajji panel with excessive mortar.",
+  "caption_verbatim": "Too much mortar",
+  "place": "",
+  "region": "AJK/KP (guideline drawing)",
+  "building_type": "house",
+  "structural_system": "dhajji",
+  "materials": [
+   "stone",
+   "mortar",
+   "timber"
+  ],
+  "period": "modern",
+  "image_type": "elevation",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dhajji_ndma_p027_03",
+  "class": "construction",
+  "title": "Bad infill: shaped stones",
+  "description": "Dhajji panel with stones cut to shape of gaps.",
+  "caption_verbatim": "Shaped stones are not good",
+  "place": "",
+  "region": "AJK/KP (guideline drawing)",
+  "building_type": "house",
+  "structural_system": "dhajji",
+  "materials": [
+   "stone",
+   "timber"
+  ],
+  "period": "modern",
+  "image_type": "elevation",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dhajji_ndma_p027_04",
+  "class": "construction",
+  "title": "Bad infill: cement mortar",
+  "description": "Dhajji panel with brick/block-like infill in cement mortar.",
+  "caption_verbatim": "Don't use cement mortar!",
+  "place": "",
+  "region": "AJK/KP (guideline drawing)",
+  "building_type": "house",
+  "structural_system": "dhajji",
+  "materials": [
+   "cement mortar",
+   "timber"
+  ],
+  "period": "modern",
+  "image_type": "elevation",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dhajji_ndma_p027_05",
+  "class": "construction",
+  "title": "Infilling sequence with temporary boards",
+  "description": "Axonometrics showing infill built against temporary boards or CGI sheets.",
+  "caption_verbatim": "Temporary boards or CGI sheets",
+  "place": "",
+  "region": "AJK/KP (guideline drawing)",
+  "building_type": "house",
+  "structural_system": "dhajji",
+  "materials": [
+   "stone",
+   "timber"
+  ],
+  "period": "modern",
+  "image_type": "diagram",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dhajji_ndma_p028_01",
+  "class": "construction",
+  "title": "Plastering dhajji walls and base flashing",
+  "description": "Drawings of mud plaster on wire mesh and metal flashing at the wall base.",
+  "caption_verbatim": "",
+  "place": "",
+  "region": "AJK/KP (guideline drawing)",
+  "building_type": "house",
+  "structural_system": "dhajji",
+  "materials": [
+   "mud plaster",
+   "wire mesh",
+   "galvanised flashing",
+   "timber"
+  ],
+  "period": "modern",
+  "image_type": "diagram",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dhajji_ndma_p029_01",
+  "class": "construction",
+  "title": "Floor construction on stone plinth",
+  "description": "Section-axonometrics of a ground floor build-up inside the plinth.",
+  "caption_verbatim": "",
+  "place": "",
+  "region": "AJK/KP (guideline drawing)",
+  "building_type": "house",
+  "structural_system": "dhajji",
+  "materials": [
+   "stone",
+   "earth",
+   "timber"
+  ],
+  "period": "modern",
+  "image_type": "diagram",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dhajji_ndma_p030_01",
+  "class": "construction",
+  "title": "Timber log section: heartwood and sapwood",
+  "description": "Drawing of a log cross-section labelling heartwood and sapwood.",
+  "caption_verbatim": "Inner darker part: Heartwood | Outer lighter part: Sapwood",
+  "place": "",
+  "region": "AJK/KP (guideline drawing)",
+  "building_type": "n/a",
+  "structural_system": "timber (material)",
+  "materials": [
+   "timber"
+  ],
+  "period": "modern",
+  "image_type": "drawing",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dhajji_ndma_p031_03",
+  "class": "construction",
+  "title": "Protecting base plate ends from moisture",
+  "description": "Small drawings of base plate and wall corner protected by weatherboard.",
+  "caption_verbatim": "",
+  "place": "",
+  "region": "AJK/KP (guideline drawing)",
+  "building_type": "house",
+  "structural_system": "dhajji",
+  "materials": [
+   "timber"
+  ],
+  "period": "modern",
+  "image_type": "diagram",
+  "confidence": "medium",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dhajji_ndma_p033_02",
+  "class": "construction",
+  "title": "Flat roof with mud cover on dhajji wall",
+  "description": "Axonometric of thick mud roof on joists over a dhajji wall.",
+  "caption_verbatim": "",
+  "place": "",
+  "region": "AJK/KP (guideline drawing)",
+  "building_type": "house",
+  "structural_system": "flat earth roof on timber joists",
+  "materials": [
+   "earth",
+   "timber"
+  ],
+  "period": "modern",
+  "image_type": "diagram",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dhajji_ndma_p034_01",
+  "class": "construction",
+  "title": "Rafter geometry: roof slope 1 in 2 (26.5 deg)",
+  "description": "Diagram of a rafter span at 1:2 slope.",
+  "caption_verbatim": "Roof slope: 1 in 2",
+  "place": "",
+  "region": "AJK/KP (guideline drawing)",
+  "building_type": "house",
+  "structural_system": "roof carpentry",
+  "materials": [
+   "timber"
+  ],
+  "period": "modern",
+  "image_type": "diagram",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dhajji_ndma_p035_01",
+  "class": "construction",
+  "title": "Rafter geometry: roof slope 3 in 4 (36.5 deg)",
+  "description": "Diagram of a rafter span at 3:4 slope.",
+  "caption_verbatim": "Roof slope: 3 in 4",
+  "place": "",
+  "region": "AJK/KP (guideline drawing)",
+  "building_type": "house",
+  "structural_system": "roof carpentry",
+  "materials": [
+   "timber"
+  ],
+  "period": "modern",
+  "image_type": "diagram",
+  "confidence": "high",
+  "notes": "near-duplicate of dhajji_ndma_p034_01"
+ },
+ {
+  "candidate_id": "dhajji_ndma_p036_01",
+  "class": "construction",
+  "title": "Rafter geometry: roof slope 1 in 1 (45 deg)",
+  "description": "Diagram of a rafter span at 1:1 slope.",
+  "caption_verbatim": "Roof slope: 1 in 1",
+  "place": "",
+  "region": "AJK/KP (guideline drawing)",
+  "building_type": "house",
+  "structural_system": "roof carpentry",
+  "materials": [
+   "timber"
+  ],
+  "period": "modern",
+  "image_type": "diagram",
+  "confidence": "high",
+  "notes": "near-duplicate of dhajji_ndma_p034_01"
+ },
+ {
+  "candidate_id": "kohistan_guide_p001_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "kohistan_guide_p009_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "kohistan_guide_p012_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "kohistan_guide_p013_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "kohistan_guide_p014_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "kohistan_guide_p020_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "kohistan_guide_p021_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "kohistan_guide_p045_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "kohistan_guide_p045_02",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "kohistan_guide_p045_03",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "kohistan_guide_p047_02",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "kohistan_guide_p056_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "kohistan_guide_p057_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "kohistan_guide_p057_02",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "kohistan_guide_p059_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "kohistan_guide_p063_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "kohistan_guide_p075_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "kohistan_guide_p080_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "kohistan_guide_p090_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "kohistan_guide_p092_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "kohistan_guide_p095_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "kohistan_guide_p098_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "kohistan_guide_p099_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "kohistan_guide_p104_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "kohistan_guide_p105_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "kohistan_guide_p108_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "kohistan_guide_p109_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "kohistan_guide_p111_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "kohistan_guide_p114_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "kohistan_guide_p116_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "kohistan_guide_p118_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "kohistan_guide_p121_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "kohistan_guide_p123_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "kohistan_guide_p128_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "kohistan_guide_p019_01",
+  "class": "construction",
+  "title": "Natural slope gradients (200% and 25%)",
+  "description": "Two slope sections labelled minimum gradients and heights.",
+  "caption_verbatim": "Fig. 1. Figure. Natural slope and gradation",
+  "place": "Dir Kohistan",
+  "region": "KP – Dir Kohistan",
+  "building_type": "n/a",
+  "structural_system": "site planning / slope construction",
+  "materials": [],
+  "period": "modern",
+  "image_type": "section",
+  "confidence": "medium",
+  "notes": ""
+ },
+ {
+  "candidate_id": "kohistan_guide_p026_01",
+  "class": "construction",
+  "title": "Lots following hillside contours",
+  "description": "Planning sketch of lots and streets along contours with sections.",
+  "caption_verbatim": "",
+  "place": "Dir Kohistan",
+  "region": "KP – Dir Kohistan",
+  "building_type": "settlement",
+  "structural_system": "site planning / slope construction",
+  "materials": [],
+  "period": "modern",
+  "image_type": "diagram",
+  "confidence": "medium",
+  "notes": ""
+ },
+ {
+  "candidate_id": "kohistan_guide_p027_01",
+  "class": "construction",
+  "title": "Single-loaded streets on hillsides",
+  "description": "Sections of buildings along single-loaded hillside streets.",
+  "caption_verbatim": "",
+  "place": "Dir Kohistan",
+  "region": "KP – Dir Kohistan",
+  "building_type": "settlement",
+  "structural_system": "site planning / slope construction",
+  "materials": [],
+  "period": "modern",
+  "image_type": "section",
+  "confidence": "medium",
+  "notes": ""
+ },
+ {
+  "candidate_id": "kohistan_guide_p027_02",
+  "class": "construction",
+  "title": "Split-level streets and hillside parking",
+  "description": "Sections showing split-level roads and parking for hillside structures.",
+  "caption_verbatim": "",
+  "place": "Dir Kohistan",
+  "region": "KP – Dir Kohistan",
+  "building_type": "settlement",
+  "structural_system": "site planning / slope construction",
+  "materials": [],
+  "period": "modern",
+  "image_type": "section",
+  "confidence": "medium",
+  "notes": ""
+ },
+ {
+  "candidate_id": "kohistan_guide_p028_01",
+  "class": "construction",
+  "title": "Building formation with gap joint",
+  "description": "Plan and axonometric showing an L-shaped building separated into blocks by a gap joint.",
+  "caption_verbatim": "The shape of the house affects how it behaves in earthquakes.",
+  "place": "Dir Kohistan",
+  "region": "KP – Dir Kohistan",
+  "building_type": "house",
+  "structural_system": "building configuration",
+  "materials": [],
+  "period": "modern",
+  "image_type": "diagram",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "kohistan_guide_p033_01",
+  "class": "construction",
+  "title": "Foundations by slope: gentle, moderate, steep",
+  "description": "Sections of buildings on pad, retaining wall/pier and pile/post foundations by slope.",
+  "caption_verbatim": "",
+  "place": "Dir Kohistan",
+  "region": "KP – Dir Kohistan",
+  "building_type": "house",
+  "structural_system": "site planning / slope construction",
+  "materials": [],
+  "period": "modern",
+  "image_type": "section",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "kohistan_guide_p034_01",
+  "class": "construction",
+  "title": "Cut-and-retain details for fill, clay and rock",
+  "description": "Small sections of cut slopes and retaining for different soils.",
+  "caption_verbatim": "",
+  "place": "Dir Kohistan",
+  "region": "KP – Dir Kohistan",
+  "building_type": "house",
+  "structural_system": "site planning / slope construction",
+  "materials": [],
+  "period": "modern",
+  "image_type": "section",
+  "confidence": "medium",
+  "notes": ""
+ },
+ {
+  "candidate_id": "kohistan_guide_p035_01",
+  "class": "construction",
+  "title": "Building location near ridgeline",
+  "description": "Section showing structure should not project above ridge.",
+  "caption_verbatim": "",
+  "place": "Dir Kohistan",
+  "region": "KP – Dir Kohistan",
+  "building_type": "house",
+  "structural_system": "site planning / slope construction",
+  "materials": [],
+  "period": "modern",
+  "image_type": "section",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "kohistan_guide_p036_01",
+  "class": "construction",
+  "title": "Building orientation on terrain",
+  "description": "Site plan sketch of a building placed among contours and trees.",
+  "caption_verbatim": "Fig. 3. Figure. Building orientation on terrain",
+  "place": "Dir Kohistan",
+  "region": "KP – Dir Kohistan",
+  "building_type": "house",
+  "structural_system": "site planning / slope construction",
+  "materials": [],
+  "period": "modern",
+  "image_type": "plan",
+  "confidence": "medium",
+  "notes": ""
+ },
+ {
+  "candidate_id": "kohistan_guide_p037_01",
+  "class": "construction",
+  "title": "Across vs along the contour",
+  "description": "Plan sketches comparing building across contours (bad) and along contours (good).",
+  "caption_verbatim": "Fig. 4. Figure.Form Selection for Sloped Terrain",
+  "place": "Dir Kohistan",
+  "region": "KP – Dir Kohistan",
+  "building_type": "house",
+  "structural_system": "site planning / slope construction",
+  "materials": [],
+  "period": "modern",
+  "image_type": "diagram",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "kohistan_guide_p037_02",
+  "class": "construction",
+  "title": "Massing on sloping terrain",
+  "description": "Sections comparing heavy massing on slope vs stepped, equally divided massing.",
+  "caption_verbatim": "Fig. 4. Figure.Form Selection for Sloped Terrain",
+  "place": "Dir Kohistan",
+  "region": "KP – Dir Kohistan",
+  "building_type": "house",
+  "structural_system": "site planning / slope construction",
+  "materials": [],
+  "period": "modern",
+  "image_type": "section",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "kohistan_guide_p038_01",
+  "class": "construction",
+  "title": "Types of building form on slope",
+  "description": "Six small sections: free-standing, cut and fill, platform, earth berm, hybrid, cantilever.",
+  "caption_verbatim": "Fig. 5. Figure. Types of building form on slope",
+  "place": "Dir Kohistan",
+  "region": "KP – Dir Kohistan",
+  "building_type": "house",
+  "structural_system": "site planning / slope construction",
+  "materials": [],
+  "period": "modern",
+  "image_type": "section",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "kohistan_guide_p042_01",
+  "class": "construction",
+  "title": "Stepped pads following hillside",
+  "description": "Section of multiple small stepped pads following the contour.",
+  "caption_verbatim": "",
+  "place": "Dir Kohistan",
+  "region": "KP – Dir Kohistan",
+  "building_type": "house",
+  "structural_system": "site planning / slope construction",
+  "materials": [],
+  "period": "modern",
+  "image_type": "section",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "kohistan_guide_p043_01",
+  "class": "construction",
+  "title": "Foundation types by slope (gentle, moderate, steep)",
+  "description": "Axonometrics and sections of slab, raised footing and pier foundations.",
+  "caption_verbatim": "",
+  "place": "Dir Kohistan",
+  "region": "KP – Dir Kohistan",
+  "building_type": "house",
+  "structural_system": "site planning / slope construction",
+  "materials": [],
+  "period": "modern",
+  "image_type": "diagram",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "kohistan_guide_p044_01",
+  "class": "construction",
+  "title": "Retaining wall height limits: single and multi-stepped",
+  "description": "Sections of single and stepped stone retaining walls with max heights.",
+  "caption_verbatim": "Fig. 6. Retain wall inside building",
+  "place": "Dir Kohistan",
+  "region": "KP – Dir Kohistan",
+  "building_type": "house",
+  "structural_system": "stone retaining wall",
+  "materials": [
+   "stone"
+  ],
+  "period": "modern",
+  "image_type": "section",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "kohistan_guide_p044_02",
+  "class": "construction",
+  "title": "Retaining wall inside building",
+  "description": "Section of a building stepped into slope with internal retaining wall.",
+  "caption_verbatim": "Fig. 6. Retain wall inside building",
+  "place": "Dir Kohistan",
+  "region": "KP – Dir Kohistan",
+  "building_type": "house",
+  "structural_system": "stone retaining wall",
+  "materials": [
+   "stone"
+  ],
+  "period": "modern",
+  "image_type": "section",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "kohistan_guide_p047_01",
+  "class": "construction",
+  "title": "Bhatar construction (axonometric)",
+  "description": "Axonometric of a stone masonry house with horizontal timber ladder bands at regular intervals.",
+  "caption_verbatim": "Fig. 7. Bhatar construction",
+  "place": "Dir Kohistan",
+  "region": "KP – Dir Kohistan",
+  "building_type": "house",
+  "structural_system": "timber-laced stone masonry (bhatar)",
+  "materials": [
+   "stone",
+   "timber"
+  ],
+  "period": "modern",
+  "image_type": "diagram",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "kohistan_guide_p048_01",
+  "class": "construction",
+  "title": "Timber frame structure in bhatar construction",
+  "description": "Axonometric of the timber lacing/ladder framework of a bhatar building, with masonry omitted.",
+  "caption_verbatim": "Fig. 8. Timber frame structure in bhatar construction",
+  "place": "Dir Kohistan",
+  "region": "KP – Dir Kohistan",
+  "building_type": "house",
+  "structural_system": "timber-laced stone masonry (bhatar)",
+  "materials": [
+   "timber"
+  ],
+  "period": "modern",
+  "image_type": "diagram",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "kohistan_guide_p050_01",
+  "class": "construction",
+  "title": "Plan with openings and RCC columns",
+  "description": "Plan of a two-room masonry building with dimensions of openings and RCC columns at piers.",
+  "caption_verbatim": "Solid portion between openings of less than 2 ft is acceptable if constructed as an RCC column.",
+  "place": "Dir Kohistan",
+  "region": "KP – Dir Kohistan",
+  "building_type": "house",
+  "structural_system": "confined masonry",
+  "materials": [
+   "masonry",
+   "reinforced concrete"
+  ],
+  "period": "modern",
+  "image_type": "plan",
+  "confidence": "medium",
+  "notes": ""
+ },
+ {
+  "candidate_id": "kohistan_guide_p052_01",
+  "class": "construction",
+  "title": "Trombe wall on bhatar construction",
+  "description": "Axonometric of a bhatar house with a glazed Trombe wall.",
+  "caption_verbatim": "Fig. 10. Trombe wall on bhatar construction",
+  "place": "Dir Kohistan",
+  "region": "KP – Dir Kohistan",
+  "building_type": "house",
+  "structural_system": "timber-laced stone masonry (bhatar)",
+  "materials": [
+   "stone",
+   "timber",
+   "glass"
+  ],
+  "period": "modern",
+  "image_type": "diagram",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "kohistan_guide_p054_01",
+  "class": "construction",
+  "title": "Trombe wall cross-wall sectional details",
+  "description": "Labelled section through a Trombe wall with insulation, glazing and vents.",
+  "caption_verbatim": "Fig. 12. Trombe wall cross wall sectional details",
+  "place": "Dir Kohistan",
+  "region": "KP – Dir Kohistan",
+  "building_type": "house",
+  "structural_system": "timber-laced stone masonry (bhatar)",
+  "materials": [
+   "stone",
+   "timber",
+   "glass",
+   "insulation"
+  ],
+  "period": "modern",
+  "image_type": "section",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "kohistan_guide_p060_01",
+  "class": "construction",
+  "title": "Soil field test by hand",
+  "description": "Line drawings of hands testing soil.",
+  "caption_verbatim": "",
+  "place": "Dir Kohistan",
+  "region": "KP – Dir Kohistan",
+  "building_type": "n/a",
+  "structural_system": "CSEB (soil testing)",
+  "materials": [
+   "soil"
+  ],
+  "period": "modern",
+  "image_type": "drawing",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "kohistan_guide_p062_01",
+  "class": "construction",
+  "title": "Soil ball/drop test",
+  "description": "Drawing of a soil disc and hands crumbling a soil ball.",
+  "caption_verbatim": "",
+  "place": "Dir Kohistan",
+  "region": "KP – Dir Kohistan",
+  "building_type": "n/a",
+  "structural_system": "CSEB (soil testing)",
+  "materials": [
+   "soil"
+  ],
+  "period": "modern",
+  "image_type": "drawing",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "kohistan_guide_p064_01",
+  "class": "construction",
+  "title": "Cigar test for soil",
+  "description": "Drawings of rolling a soil cigar to test clay content.",
+  "caption_verbatim": "",
+  "place": "Dir Kohistan",
+  "region": "KP – Dir Kohistan",
+  "building_type": "n/a",
+  "structural_system": "CSEB (soil testing)",
+  "materials": [
+   "soil"
+  ],
+  "period": "modern",
+  "image_type": "drawing",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "kohistan_guide_p065_01",
+  "class": "construction",
+  "title": "Jar sedimentation test (sand, silt, clay)",
+  "description": "Drawing of a jar with water and settled sand, silt and clay layers.",
+  "caption_verbatim": "",
+  "place": "Dir Kohistan",
+  "region": "KP – Dir Kohistan",
+  "building_type": "n/a",
+  "structural_system": "CSEB (soil testing)",
+  "materials": [
+   "soil",
+   "water"
+  ],
+  "period": "modern",
+  "image_type": "drawing",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "kohistan_guide_p067_01",
+  "class": "construction",
+  "title": "CSEB masonry with reinforced core",
+  "description": "Drawing of compressed stabilised earth blocks with a vertical rebar cage (3 no. 8 mm bars, 6 mm stirrups).",
+  "caption_verbatim": "Fig. 13. CSEB masonry during the construction",
+  "place": "Dir Kohistan",
+  "region": "KP – Dir Kohistan",
+  "building_type": "house",
+  "structural_system": "reinforced CSEB masonry",
+  "materials": [
+   "CSEB",
+   "steel rebar"
+  ],
+  "period": "modern",
+  "image_type": "diagram",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "kohistan_guide_p068_01",
+  "class": "construction",
+  "title": "CSEB course layout at L-junction",
+  "description": "Plans of alternating courses at a corner junction with RCC infill.",
+  "caption_verbatim": "",
+  "place": "Dir Kohistan",
+  "region": "KP – Dir Kohistan",
+  "building_type": "house",
+  "structural_system": "reinforced CSEB masonry",
+  "materials": [
+   "CSEB"
+  ],
+  "period": "modern",
+  "image_type": "plan",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "kohistan_guide_p069_01",
+  "class": "construction",
+  "title": "Sectional detail of CSEB wall with electrical network",
+  "description": "Section through a CSEB wall showing electrical conduits along wooden frames.",
+  "caption_verbatim": "Fig. 14. setional detail of CSEB including electrical network implimentation",
+  "place": "Dir Kohistan",
+  "region": "KP – Dir Kohistan",
+  "building_type": "house",
+  "structural_system": "reinforced CSEB masonry",
+  "materials": [
+   "CSEB",
+   "timber"
+  ],
+  "period": "modern",
+  "image_type": "section",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "kohistan_guide_p070_01",
+  "class": "construction",
+  "title": "CSEB wall water-protection details",
+  "description": "Axonometric of a CSEB wall with roof overhang, drip stops, waterproof plaster and raised foundation.",
+  "caption_verbatim": "Fig. 15. Sectional detail of CSEB and water prevention techniques",
+  "place": "Dir Kohistan",
+  "region": "KP – Dir Kohistan",
+  "building_type": "house",
+  "structural_system": "reinforced CSEB masonry",
+  "materials": [
+   "CSEB",
+   "stone",
+   "plaster"
+  ],
+  "period": "modern",
+  "image_type": "diagram",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "kohistan_guide_p071_01",
+  "class": "construction",
+  "title": "Appropriate exposed electrical wiring along wooden frames",
+  "description": "Drawing of wall with vertical wiring runs along door frames.",
+  "caption_verbatim": "Fig. 16. appropiate electrical wiring (if exposed)",
+  "place": "Dir Kohistan",
+  "region": "KP – Dir Kohistan",
+  "building_type": "house",
+  "structural_system": "",
+  "materials": [
+   "timber"
+  ],
+  "period": "modern",
+  "image_type": "drawing",
+  "confidence": "medium",
+  "notes": ""
+ },
+ {
+  "candidate_id": "kohistan_guide_p072_01",
+  "class": "construction",
+  "title": "CSEB construction guide (RCC column, skirting, stone foundation)",
+  "description": "Cut-away axonometric of CSEB superstructure with RCC column, wooden shaft and stone foundation.",
+  "caption_verbatim": "Fig. 17. CSEB construction GUIDE",
+  "place": "Dir Kohistan",
+  "region": "KP – Dir Kohistan",
+  "building_type": "house",
+  "structural_system": "confined CSEB masonry",
+  "materials": [
+   "CSEB",
+   "reinforced concrete",
+   "stone"
+  ],
+  "period": "modern",
+  "image_type": "diagram",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "kohistan_guide_p073_01",
+  "class": "construction",
+  "title": "Composite of concrete and bhatar",
+  "description": "Cut-away axonometric of coursed masonry with RCC column, wooden beam bands and foundation.",
+  "caption_verbatim": "Fig. 18. A construction composite using both concrete and bhatar.",
+  "place": "Dir Kohistan",
+  "region": "KP – Dir Kohistan",
+  "building_type": "house",
+  "structural_system": "hybrid (RCC + timber-laced stone)",
+  "materials": [
+   "reinforced concrete",
+   "stone",
+   "timber"
+  ],
+  "period": "modern",
+  "image_type": "diagram",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "kohistan_guide_p077_01",
+  "class": "construction",
+  "title": "Typical indoor stair details (timber)",
+  "description": "Axonometric of timber stair framing with hangers and kick plate.",
+  "caption_verbatim": "Fig. 19. Typical indoor strait details",
+  "place": "Dir Kohistan",
+  "region": "KP – Dir Kohistan",
+  "building_type": "house",
+  "structural_system": "timber framing",
+  "materials": [
+   "timber",
+   "steel"
+  ],
+  "period": "modern",
+  "image_type": "diagram",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "kohistan_guide_p079_01",
+  "class": "construction",
+  "title": "Timber beam details in flat roof",
+  "description": "Axonometric of timber roof beams and joists on timber columns over flat stones.",
+  "caption_verbatim": "Fig. 20. Timber beam details in roof",
+  "place": "Dir Kohistan",
+  "region": "KP – Dir Kohistan",
+  "building_type": "house",
+  "structural_system": "flat roof on timber beams",
+  "materials": [
+   "timber",
+   "stone"
+  ],
+  "period": "modern",
+  "image_type": "diagram",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "kohistan_guide_p081_01",
+  "class": "construction",
+  "title": "Timber joinery (Kashmiri joint, lap joint)",
+  "description": "Axonometric of timber cross and lap joints with dimensions and nails.",
+  "caption_verbatim": "Fig. 21. Timber joinery",
+  "place": "Dir Kohistan",
+  "region": "KP – Dir Kohistan",
+  "building_type": "house",
+  "structural_system": "timber joinery",
+  "materials": [
+   "timber",
+   "nails"
+  ],
+  "period": "modern",
+  "image_type": "diagram",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "confined_masonry_gb_p001_01",
+  "class": "construction",
+  "title": "Confined masonry corner with protruding column rebars (cover photo)",
+  "description": "Photo of a brick masonry corner on a concrete plinth with vertical rebar cage projecting above.",
+  "caption_verbatim": "",
+  "place": "",
+  "region": "KP – Mansehra (SDC guideline drawing)",
+  "building_type": "house",
+  "structural_system": "confined masonry",
+  "materials": [
+   "brick",
+   "reinforced concrete",
+   "steel rebar"
+  ],
+  "period": "modern",
+  "image_type": "photo_colour",
+  "confidence": "medium",
+  "notes": "Cover photo of guidebook"
+ },
+ {
+  "candidate_id": "confined_masonry_gb_p002_01",
+  "class": "construction",
+  "title": "Site selection: not too near a steep slope",
+  "description": "Sketch of a house at the top of a steep slope with arrow showing sliding.",
+  "caption_verbatim": "",
+  "place": "",
+  "region": "KP – Mansehra (SDC guideline drawing)",
+  "building_type": "house",
+  "structural_system": "site selection guidance",
+  "materials": [],
+  "period": "modern",
+  "image_type": "drawing",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "confined_masonry_gb_p002_02",
+  "class": "construction",
+  "title": "Site selection: not near a precipice",
+  "description": "Sketch of a house near a cliff edge that might break off.",
+  "caption_verbatim": "",
+  "place": "",
+  "region": "KP – Mansehra (SDC guideline drawing)",
+  "building_type": "house",
+  "structural_system": "site selection guidance",
+  "materials": [],
+  "period": "modern",
+  "image_type": "drawing",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "confined_masonry_gb_p002_03",
+  "class": "construction",
+  "title": "Site selection: rockfall hazard",
+  "description": "Sketch of rocks falling onto a house below a slope.",
+  "caption_verbatim": "1. Site selection and form of house",
+  "place": "",
+  "region": "KP – Mansehra (SDC guideline drawing)",
+  "building_type": "house",
+  "structural_system": "site selection guidance",
+  "materials": [],
+  "period": "modern",
+  "image_type": "drawing",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "confined_masonry_gb_p002_04",
+  "class": "construction",
+  "title": "Site selection: house straddling slope edge",
+  "description": "Sketch of a house on a slope edge with sliding arrow.",
+  "caption_verbatim": "",
+  "place": "",
+  "region": "KP – Mansehra (SDC guideline drawing)",
+  "building_type": "house",
+  "structural_system": "site selection guidance",
+  "materials": [],
+  "period": "modern",
+  "image_type": "drawing",
+  "confidence": "high",
+  "notes": "near-duplicate of confined_masonry_gb_p002_01"
+ },
+ {
+  "candidate_id": "confined_masonry_gb_p002_05",
+  "class": "construction",
+  "title": "Light roof on house",
+  "description": "Sketch of a house with a light timber-framed roof (rule 7).",
+  "caption_verbatim": "",
+  "place": "",
+  "region": "KP – Mansehra (SDC guideline drawing)",
+  "building_type": "house",
+  "structural_system": "building configuration",
+  "materials": [],
+  "period": "modern",
+  "image_type": "drawing",
+  "confidence": "medium",
+  "notes": ""
+ },
+ {
+  "candidate_id": "confined_masonry_gb_p002_06",
+  "class": "construction",
+  "title": "Max 2 floors and symmetric internal walls",
+  "description": "Two cut-away sketches of two-storey houses with internal walls.",
+  "caption_verbatim": "",
+  "place": "",
+  "region": "KP – Mansehra (SDC guideline drawing)",
+  "building_type": "house",
+  "structural_system": "building configuration",
+  "materials": [],
+  "period": "modern",
+  "image_type": "drawing",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "confined_masonry_gb_p002_07",
+  "class": "construction",
+  "title": "Plan proportion: length max 3 x width",
+  "description": "Two block houses, YES (L x 3L) and NO (too long).",
+  "caption_verbatim": "",
+  "place": "",
+  "region": "KP – Mansehra (SDC guideline drawing)",
+  "building_type": "house",
+  "structural_system": "building configuration",
+  "materials": [],
+  "period": "modern",
+  "image_type": "diagram",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "confined_masonry_gb_p003_01",
+  "class": "construction",
+  "title": "Wall heights 6-12 ft",
+  "description": "Coloured sketch of brick wall piers of increasing height.",
+  "caption_verbatim": "",
+  "place": "",
+  "region": "KP – Mansehra (SDC guideline drawing)",
+  "building_type": "house",
+  "structural_system": "confined masonry",
+  "materials": [
+   "brick"
+  ],
+  "period": "modern",
+  "image_type": "drawing",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "confined_masonry_gb_p004_01",
+  "class": "construction",
+  "title": "Stirrup hooks: wrong (NO)",
+  "description": "Drawings of stirrups with hooks that open in an earthquake, marked NO.",
+  "caption_verbatim": "Such hooks will open during an earthquake",
+  "place": "",
+  "region": "KP – Mansehra (SDC guideline drawing)",
+  "building_type": "house",
+  "structural_system": "confined masonry",
+  "materials": [
+   "steel rebar"
+  ],
+  "period": "modern",
+  "image_type": "drawing",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "confined_masonry_gb_p004_02",
+  "class": "construction",
+  "title": "Column reinforcement cage with 1 ft foot",
+  "description": "Drawing of a vertical rebar cage with stirrup spacing and 1 ft foot.",
+  "caption_verbatim": "Vertical re-bars minimum Ø 3/8\"",
+  "place": "",
+  "region": "KP – Mansehra (SDC guideline drawing)",
+  "building_type": "house",
+  "structural_system": "confined masonry",
+  "materials": [
+   "steel rebar"
+  ],
+  "period": "modern",
+  "image_type": "drawing",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "confined_masonry_gb_p004_03",
+  "class": "construction",
+  "title": "Stirrups with 45-degree hooks",
+  "description": "Drawing of a rebar cage with stirrup hooks highlighted.",
+  "caption_verbatim": "",
+  "place": "",
+  "region": "KP – Mansehra (SDC guideline drawing)",
+  "building_type": "house",
+  "structural_system": "confined masonry",
+  "materials": [
+   "steel rebar"
+  ],
+  "period": "modern",
+  "image_type": "drawing",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "confined_masonry_gb_p005_01",
+  "class": "construction",
+  "title": "Column bars on lean concrete bed in trench",
+  "description": "Section drawing of a column cage standing on lean concrete in a foundation trench.",
+  "caption_verbatim": "",
+  "place": "",
+  "region": "KP – Mansehra (SDC guideline drawing)",
+  "building_type": "house",
+  "structural_system": "confined masonry",
+  "materials": [
+   "steel rebar",
+   "concrete"
+  ],
+  "period": "modern",
+  "image_type": "drawing",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "confined_masonry_gb_p005_02",
+  "class": "construction",
+  "title": "Foundation: stone and concrete around column bars",
+  "description": "Section drawings of foundation trench filled with concrete and stones around column bars.",
+  "caption_verbatim": "",
+  "place": "",
+  "region": "KP – Mansehra (SDC guideline drawing)",
+  "building_type": "house",
+  "structural_system": "confined masonry",
+  "materials": [
+   "stone",
+   "concrete",
+   "steel rebar"
+  ],
+  "period": "modern",
+  "image_type": "section",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "confined_masonry_gb_p006_01",
+  "class": "construction",
+  "title": "Plinth beam reinforcement and spacers",
+  "description": "Page of drawings: plinth beam cage with stirrups, placement and mortar spacers.",
+  "caption_verbatim": "",
+  "place": "",
+  "region": "KP – Mansehra (SDC guideline drawing)",
+  "building_type": "house",
+  "structural_system": "confined masonry",
+  "materials": [
+   "steel rebar",
+   "concrete",
+   "mortar"
+  ],
+  "period": "modern",
+  "image_type": "diagram",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "confined_masonry_gb_p007_01",
+  "class": "construction",
+  "title": "Plinth beam connection through column (T-junction)",
+  "description": "Drawing of plinth beam cages connected through a column with red extra bars.",
+  "caption_verbatim": "",
+  "place": "",
+  "region": "KP – Mansehra (SDC guideline drawing)",
+  "building_type": "house",
+  "structural_system": "confined masonry",
+  "materials": [
+   "steel rebar"
+  ],
+  "period": "modern",
+  "image_type": "drawing",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "confined_masonry_gb_p007_02",
+  "class": "construction",
+  "title": "Plinth beam bars entering 2 ft past column",
+  "description": "Drawing of plinth beam cage with straight bars extending 2 ft into plinth.",
+  "caption_verbatim": "1. Connect plinth beams through the columns with 4 straight bars. 2. These bars must enter 2 ft into",
+  "place": "",
+  "region": "KP – Mansehra (SDC guideline drawing)",
+  "building_type": "house",
+  "structural_system": "confined masonry",
+  "materials": [
+   "steel rebar"
+  ],
+  "period": "modern",
+  "image_type": "drawing",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "confined_masonry_gb_p007_03",
+  "class": "construction",
+  "title": "U-shaped anchors at plinth corner",
+  "description": "Drawing of plinth beam corner with U-shaped anchor bars.",
+  "caption_verbatim": "Ø 3/8\"",
+  "place": "",
+  "region": "KP – Mansehra (SDC guideline drawing)",
+  "building_type": "house",
+  "structural_system": "confined masonry",
+  "materials": [
+   "steel rebar"
+  ],
+  "period": "modern",
+  "image_type": "drawing",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "confined_masonry_gb_p008_01",
+  "class": "construction",
+  "title": "Brick bond with continuous joints (NO)",
+  "description": "Coloured sketch of a brick wall with continuous vertical joints marked NO.",
+  "caption_verbatim": "",
+  "place": "",
+  "region": "KP – Mansehra (SDC guideline drawing)",
+  "building_type": "house",
+  "structural_system": "confined masonry",
+  "materials": [
+   "brick",
+   "mortar"
+  ],
+  "period": "modern",
+  "image_type": "drawing",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "confined_masonry_gb_p008_02",
+  "class": "construction",
+  "title": "Do not build masonry in hot weather / cure",
+  "description": "Sketch of masonry beside column bars covered for curing, thermometer at 40C.",
+  "caption_verbatim": "",
+  "place": "",
+  "region": "KP – Mansehra (SDC guideline drawing)",
+  "building_type": "house",
+  "structural_system": "confined masonry",
+  "materials": [
+   "brick",
+   "mortar"
+  ],
+  "period": "modern",
+  "image_type": "drawing",
+  "confidence": "medium",
+  "notes": ""
+ },
+ {
+  "candidate_id": "confined_masonry_gb_p008_03",
+  "class": "construction",
+  "title": "Masonry built 4 ft lifts between columns",
+  "description": "Sketch of wall built up to 4 ft between braced column bars.",
+  "caption_verbatim": "",
+  "place": "",
+  "region": "KP – Mansehra (SDC guideline drawing)",
+  "building_type": "house",
+  "structural_system": "confined masonry",
+  "materials": [
+   "brick",
+   "steel rebar"
+  ],
+  "period": "modern",
+  "image_type": "drawing",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "confined_masonry_gb_p008_04",
+  "class": "construction",
+  "title": "Watering bricks before use",
+  "description": "Sketch of a woman watering a stack of bricks with a hose.",
+  "caption_verbatim": "4 Mortar",
+  "place": "",
+  "region": "KP – Mansehra (SDC guideline drawing)",
+  "building_type": "house",
+  "structural_system": "confined masonry",
+  "materials": [
+   "brick",
+   "water"
+  ],
+  "period": "modern",
+  "image_type": "drawing",
+  "confidence": "medium",
+  "notes": ""
+ },
+ {
+  "candidate_id": "confined_masonry_gb_p009_01",
+  "class": "construction",
+  "title": "Casting confinement column with formwork",
+  "description": "Sketch of a worker pouring concrete into column formwork between brick walls.",
+  "caption_verbatim": "",
+  "place": "",
+  "region": "KP – Mansehra (SDC guideline drawing)",
+  "building_type": "house",
+  "structural_system": "confined masonry",
+  "materials": [
+   "brick",
+   "concrete",
+   "timber formwork"
+  ],
+  "period": "modern",
+  "image_type": "drawing",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "confined_masonry_gb_p009_02",
+  "class": "construction",
+  "title": "Zigzag (toothed) wall ends at column",
+  "description": "Coloured sketch of brick walls ending in toothing around a column cage.",
+  "caption_verbatim": "",
+  "place": "",
+  "region": "KP – Mansehra (SDC guideline drawing)",
+  "building_type": "house",
+  "structural_system": "confined masonry",
+  "materials": [
+   "brick",
+   "steel rebar"
+  ],
+  "period": "modern",
+  "image_type": "drawing",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "confined_masonry_gb_p009_03",
+  "class": "construction",
+  "title": "Cleaning column space before formwork",
+  "description": "Sketch of toothed walls with column space and debris.",
+  "caption_verbatim": "",
+  "place": "",
+  "region": "KP – Mansehra (SDC guideline drawing)",
+  "building_type": "house",
+  "structural_system": "confined masonry",
+  "materials": [
+   "brick",
+   "steel rebar"
+  ],
+  "period": "modern",
+  "image_type": "drawing",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "confined_masonry_gb_p009_04",
+  "class": "construction",
+  "title": "Compacting concrete in column",
+  "description": "Sketch of a worker rodding concrete into column formwork.",
+  "caption_verbatim": "",
+  "place": "",
+  "region": "KP – Mansehra (SDC guideline drawing)",
+  "building_type": "house",
+  "structural_system": "confined masonry",
+  "materials": [
+   "brick",
+   "concrete"
+  ],
+  "period": "modern",
+  "image_type": "drawing",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "confined_masonry_gb_p010_01",
+  "class": "construction",
+  "title": "Seismic band reinforcement section",
+  "description": "Section sketch of band reinforcement in a wall.",
+  "caption_verbatim": "",
+  "place": "",
+  "region": "KP – Mansehra (SDC guideline drawing)",
+  "building_type": "house",
+  "structural_system": "confined masonry (seismic band)",
+  "materials": [
+   "steel rebar",
+   "brick"
+  ],
+  "period": "modern",
+  "image_type": "section",
+  "confidence": "medium",
+  "notes": ""
+ },
+ {
+  "candidate_id": "confined_masonry_gb_p010_02",
+  "class": "construction",
+  "title": "Seismic band bars bent into column",
+  "description": "Drawing of band bars bent 1 ft into the column at a corner.",
+  "caption_verbatim": "Re-bars",
+  "place": "",
+  "region": "KP – Mansehra (SDC guideline drawing)",
+  "building_type": "house",
+  "structural_system": "confined masonry (seismic band)",
+  "materials": [
+   "steel rebar",
+   "brick"
+  ],
+  "period": "modern",
+  "image_type": "drawing",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "confined_masonry_gb_p010_03",
+  "class": "construction",
+  "title": "Plinth, sill, lintel bands and bond beam on house",
+  "description": "Coloured sketch of a brick house showing plinth band, sill band, lintel band and bond beam.",
+  "caption_verbatim": "Bond beam | Lintel band | Plinth band",
+  "place": "",
+  "region": "KP – Mansehra (SDC guideline drawing)",
+  "building_type": "house",
+  "structural_system": "confined masonry",
+  "materials": [
+   "brick",
+   "reinforced concrete"
+  ],
+  "period": "modern",
+  "image_type": "drawing",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "confined_masonry_gb_p011_01",
+  "class": "construction",
+  "title": "Vertical re-bars framing windows",
+  "description": "Drawing of window-jamb vertical bars anchored in band stirrups.",
+  "caption_verbatim": "",
+  "place": "",
+  "region": "KP – Mansehra (SDC guideline drawing)",
+  "building_type": "house",
+  "structural_system": "confined masonry",
+  "materials": [
+   "steel rebar",
+   "brick"
+  ],
+  "period": "modern",
+  "image_type": "drawing",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "confined_masonry_gb_p011_02",
+  "class": "construction",
+  "title": "Window framed by vertical RC bands",
+  "description": "Coloured sketch of window opening framed by vertical RC bands in brick wall.",
+  "caption_verbatim": "10. Windows and doors",
+  "place": "",
+  "region": "KP – Mansehra (SDC guideline drawing)",
+  "building_type": "house",
+  "structural_system": "confined masonry",
+  "materials": [
+   "brick",
+   "reinforced concrete"
+  ],
+  "period": "modern",
+  "image_type": "drawing",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "confined_masonry_gb_p011_03",
+  "class": "construction",
+  "title": "Door jamb bars starting in plinth",
+  "description": "Drawing of plinth beam cage on stone foundation with door jamb bars.",
+  "caption_verbatim": "",
+  "place": "",
+  "region": "KP – Mansehra (SDC guideline drawing)",
+  "building_type": "house",
+  "structural_system": "confined masonry",
+  "materials": [
+   "steel rebar",
+   "stone"
+  ],
+  "period": "modern",
+  "image_type": "drawing",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "confined_masonry_gb_p011_04",
+  "class": "construction",
+  "title": "House with framed openings highlighted",
+  "description": "Coloured sketch of a brick house with circled window and door framing.",
+  "caption_verbatim": "",
+  "place": "",
+  "region": "KP – Mansehra (SDC guideline drawing)",
+  "building_type": "house",
+  "structural_system": "confined masonry",
+  "materials": [
+   "brick",
+   "reinforced concrete"
+  ],
+  "period": "modern",
+  "image_type": "drawing",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "confined_masonry_gb_p012_01",
+  "class": "construction",
+  "title": "Column bars projecting 3 ft above bond beam",
+  "description": "Drawing of a column cage rising 3 ft above the bond beam.",
+  "caption_verbatim": "",
+  "place": "",
+  "region": "KP – Mansehra (SDC guideline drawing)",
+  "building_type": "house",
+  "structural_system": "confined masonry",
+  "materials": [
+   "steel rebar",
+   "brick"
+  ],
+  "period": "modern",
+  "image_type": "drawing",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "confined_masonry_gb_p012_02",
+  "class": "construction",
+  "title": "Column bars projecting 2 ft for future extension",
+  "description": "Drawing of a column cage rising 2 ft above the bond beam.",
+  "caption_verbatim": "",
+  "place": "",
+  "region": "KP – Mansehra (SDC guideline drawing)",
+  "building_type": "house",
+  "structural_system": "confined masonry",
+  "materials": [
+   "steel rebar",
+   "brick"
+  ],
+  "period": "modern",
+  "image_type": "drawing",
+  "confidence": "high",
+  "notes": "near-duplicate of confined_masonry_gb_p012_01"
+ },
+ {
+  "candidate_id": "confined_masonry_gb_p012_03",
+  "class": "construction",
+  "title": "Vertical bars bent into bond beam",
+  "description": "Drawing of bond beam cage with column bars bent into it.",
+  "caption_verbatim": "",
+  "place": "",
+  "region": "KP – Mansehra (SDC guideline drawing)",
+  "building_type": "house",
+  "structural_system": "confined masonry",
+  "materials": [
+   "steel rebar",
+   "brick"
+  ],
+  "period": "modern",
+  "image_type": "drawing",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "confined_masonry_gb_p012_04",
+  "class": "construction",
+  "title": "Bond beam details and anchors",
+  "description": "Page of drawings of bond beam reinforcement, anchors and lap lengths.",
+  "caption_verbatim": "Bend vertical re-bars into bond beam",
+  "place": "",
+  "region": "KP – Mansehra (SDC guideline drawing)",
+  "building_type": "house",
+  "structural_system": "confined masonry",
+  "materials": [
+   "steel rebar"
+  ],
+  "period": "modern",
+  "image_type": "diagram",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "confined_masonry_gb_p013_01",
+  "class": "construction",
+  "title": "Roof slab primary re-bars on walls",
+  "description": "Coloured cut-away of slab reinforcement on brick walls with span table.",
+  "caption_verbatim": "",
+  "place": "",
+  "region": "KP – Mansehra (SDC guideline drawing)",
+  "building_type": "house",
+  "structural_system": "confined masonry with RC slab",
+  "materials": [
+   "steel rebar",
+   "brick",
+   "concrete"
+  ],
+  "period": "modern",
+  "image_type": "drawing",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "confined_masonry_gb_p013_02",
+  "class": "construction",
+  "title": "Slab span L between opposing walls",
+  "description": "Coloured sketches of rooms showing the span L as the shortest distance.",
+  "caption_verbatim": "the shortest distance between two opposing walls.",
+  "place": "",
+  "region": "KP – Mansehra (SDC guideline drawing)",
+  "building_type": "house",
+  "structural_system": "confined masonry with RC slab",
+  "materials": [
+   "brick"
+  ],
+  "period": "modern",
+  "image_type": "drawing",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "confined_masonry_gb_p013_03",
+  "class": "construction",
+  "title": "Single span vs continuous slab",
+  "description": "Coloured sketches of single span (A) and continuous slab (B).",
+  "caption_verbatim": "Height h of slab: A: single span L/20",
+  "place": "",
+  "region": "KP – Mansehra (SDC guideline drawing)",
+  "building_type": "house",
+  "structural_system": "confined masonry with RC slab",
+  "materials": [
+   "brick",
+   "concrete"
+  ],
+  "period": "modern",
+  "image_type": "drawing",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "confined_masonry_gb_p014_01",
+  "class": "construction",
+  "title": "Continuous slab without upper reinforcement deforms",
+  "description": "Diagram of a slab bending over supports.",
+  "caption_verbatim": "without upper reinforcement would deform and break.",
+  "place": "",
+  "region": "KP – Mansehra (SDC guideline drawing)",
+  "building_type": "house",
+  "structural_system": "confined masonry with RC slab",
+  "materials": [
+   "concrete"
+  ],
+  "period": "modern",
+  "image_type": "diagram",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "confined_masonry_gb_p014_02",
+  "class": "construction",
+  "title": "Primary re-bars hooked into bond beam",
+  "description": "Section sketch of slab bar ending with a hook in the bond beam.",
+  "caption_verbatim": "End primary re-bars with a hook",
+  "place": "",
+  "region": "KP – Mansehra (SDC guideline drawing)",
+  "building_type": "house",
+  "structural_system": "confined masonry with RC slab",
+  "materials": [
+   "steel rebar",
+   "brick"
+  ],
+  "period": "modern",
+  "image_type": "section",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "confined_masonry_gb_p014_03",
+  "class": "construction",
+  "title": "Slab re-bars on spacers",
+  "description": "Coloured cut-away of slab reinforcement on spacers over brick walls.",
+  "caption_verbatim": "Use spacers",
+  "place": "",
+  "region": "KP – Mansehra (SDC guideline drawing)",
+  "building_type": "house",
+  "structural_system": "confined masonry with RC slab",
+  "materials": [
+   "steel rebar",
+   "brick"
+  ],
+  "period": "modern",
+  "image_type": "drawing",
+  "confidence": "high",
+  "notes": "near-duplicate of confined_masonry_gb_p013_01"
+ },
+ {
+  "candidate_id": "confined_masonry_gb_p015_01",
+  "class": "construction",
+  "title": "Crush zone between adjoining buildings",
+  "description": "Sketch of two attached buildings with a highlighted crush zone.",
+  "caption_verbatim": "Create a crush zone",
+  "place": "",
+  "region": "KP – Mansehra (SDC guideline drawing)",
+  "building_type": "house",
+  "structural_system": "building configuration",
+  "materials": [],
+  "period": "modern",
+  "image_type": "drawing",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "confined_masonry_gb_p015_02",
+  "class": "construction",
+  "title": "Extensions: separation, crush zone, light roof",
+  "description": "Page of small diagrams on building extensions and separation.",
+  "caption_verbatim": "",
+  "place": "",
+  "region": "KP – Mansehra (SDC guideline drawing)",
+  "building_type": "house",
+  "structural_system": "building configuration",
+  "materials": [],
+  "period": "modern",
+  "image_type": "diagram",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "confined_masonry_gb_p015_03",
+  "class": "construction",
+  "title": "Extension plan with separation",
+  "description": "Plan fragment of rooms with separated extension.",
+  "caption_verbatim": "",
+  "place": "",
+  "region": "KP – Mansehra (SDC guideline drawing)",
+  "building_type": "house",
+  "structural_system": "building configuration",
+  "materials": [],
+  "period": "modern",
+  "image_type": "plan",
+  "confidence": "low",
+  "notes": ""
+ },
+ {
+  "candidate_id": "confined_masonry_gb_p016_01",
+  "class": "construction",
+  "title": "Shop window problem: columns and plinth for shops",
+  "description": "Drawings of open-front shop plans (NO/YES) with column reinforcement detail.",
+  "caption_verbatim": "15. The shop window problem",
+  "place": "",
+  "region": "KP – Mansehra (SDC guideline drawing)",
+  "building_type": "house",
+  "structural_system": "confined masonry",
+  "materials": [
+   "steel rebar",
+   "brick"
+  ],
+  "period": "modern",
+  "image_type": "diagram",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "haqqi_stone_p001_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "haqqi_stone_p002_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "haqqi_stone_p015_04",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "haqqi_stone_p033_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "haqqi_stone_p039_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "haqqi_stone_p049_02",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "haqqi_stone_p015_01",
+  "class": "construction",
+  "title": "Granite sample",
+  "description": "Photo of a coarse-grained igneous stone sample (appears to be granite).",
+  "caption_verbatim": "",
+  "place": "",
+  "region": "GB – general",
+  "building_type": "n/a",
+  "structural_system": "stone (material)",
+  "materials": [
+   "stone (granite)"
+  ],
+  "period": "modern",
+  "image_type": "photo_colour",
+  "confidence": "medium",
+  "notes": ""
+ },
+ {
+  "candidate_id": "haqqi_stone_p015_02",
+  "class": "construction",
+  "title": "Marble block sample",
+  "description": "Photo of a pale veined stone block (appears to be marble).",
+  "caption_verbatim": "",
+  "place": "",
+  "region": "GB – general",
+  "building_type": "n/a",
+  "structural_system": "stone (material)",
+  "materials": [
+   "stone (marble)"
+  ],
+  "period": "modern",
+  "image_type": "photo_colour",
+  "confidence": "medium",
+  "notes": ""
+ },
+ {
+  "candidate_id": "haqqi_stone_p015_03",
+  "class": "construction",
+  "title": "Slate slabs",
+  "description": "Photo of stacked thin split stone slabs (appears to be slate).",
+  "caption_verbatim": "",
+  "place": "",
+  "region": "GB – general",
+  "building_type": "n/a",
+  "structural_system": "stone (material)",
+  "materials": [
+   "stone (slate)"
+  ],
+  "period": "modern",
+  "image_type": "photo_colour",
+  "confidence": "medium",
+  "notes": ""
+ },
+ {
+  "candidate_id": "haqqi_stone_p016_01",
+  "class": "construction",
+  "title": "Granitic stone sample",
+  "description": "Photo of a speckled stone sample.",
+  "caption_verbatim": "",
+  "place": "",
+  "region": "GB – general",
+  "building_type": "n/a",
+  "structural_system": "stone (material)",
+  "materials": [
+   "stone"
+  ],
+  "period": "modern",
+  "image_type": "photo_colour",
+  "confidence": "medium",
+  "notes": ""
+ },
+ {
+  "candidate_id": "haqqi_stone_p016_02",
+  "class": "construction",
+  "title": "Limestone pieces",
+  "description": "Photo of grey angular stone pieces (caption page mentions limestone).",
+  "caption_verbatim": "",
+  "place": "",
+  "region": "GB – general",
+  "building_type": "n/a",
+  "structural_system": "stone (material)",
+  "materials": [
+   "stone (limestone)"
+  ],
+  "period": "modern",
+  "image_type": "photo_colour",
+  "confidence": "medium",
+  "notes": ""
+ },
+ {
+  "candidate_id": "haqqi_stone_p017_01",
+  "class": "construction",
+  "title": "Laterite/sandstone sample",
+  "description": "Photo of reddish porous stone (appears to be laterite or sandstone).",
+  "caption_verbatim": "",
+  "place": "",
+  "region": "GB – general",
+  "building_type": "n/a",
+  "structural_system": "stone (material)",
+  "materials": [
+   "stone"
+  ],
+  "period": "modern",
+  "image_type": "photo_colour",
+  "confidence": "medium",
+  "notes": ""
+ },
+ {
+  "candidate_id": "haqqi_stone_p018_01",
+  "class": "construction",
+  "title": "Stone dressing: pitched-faced",
+  "description": "Pencil sketch of a dressed stone block.",
+  "caption_verbatim": "",
+  "place": "",
+  "region": "GB – general",
+  "building_type": "n/a",
+  "structural_system": "stone dressing",
+  "materials": [
+   "stone"
+  ],
+  "period": "modern",
+  "image_type": "drawing",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "haqqi_stone_p018_02",
+  "class": "construction",
+  "title": "Stone dressing: hammer-faced",
+  "description": "Pencil sketch of a hammer-dressed stone block.",
+  "caption_verbatim": "Hammer Faced Dressing",
+  "place": "",
+  "region": "GB – general",
+  "building_type": "n/a",
+  "structural_system": "stone dressing",
+  "materials": [
+   "stone"
+  ],
+  "period": "modern",
+  "image_type": "drawing",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "haqqi_stone_p019_01",
+  "class": "construction",
+  "title": "Stone dressing: closed picked",
+  "description": "Pencil sketch of a stone block with stippled picked face.",
+  "caption_verbatim": "Closed Picked Dressing",
+  "place": "",
+  "region": "GB – general",
+  "building_type": "n/a",
+  "structural_system": "stone dressing",
+  "materials": [
+   "stone"
+  ],
+  "period": "modern",
+  "image_type": "drawing",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "haqqi_stone_p019_02",
+  "class": "construction",
+  "title": "Stone dressing: rough tooled",
+  "description": "Pencil sketch of a stone block with tooled diagonal lines.",
+  "caption_verbatim": "",
+  "place": "",
+  "region": "GB – general",
+  "building_type": "n/a",
+  "structural_system": "stone dressing",
+  "materials": [
+   "stone"
+  ],
+  "period": "modern",
+  "image_type": "drawing",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "haqqi_stone_p021_01",
+  "class": "data_figure",
+  "title": "Types of stone masonry (typology chart)",
+  "description": "Chart dividing stone masonry into rubble (random, dry, squared) and ashlar (fine, chamfered, facing) types.",
+  "caption_verbatim": "Types of stone Masonry",
+  "place": "",
+  "region": "GB – general",
+  "building_type": "n/a",
+  "structural_system": "stone masonry",
+  "materials": [
+   "stone"
+  ],
+  "period": "modern",
+  "image_type": "chart",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "haqqi_stone_p022_01",
+  "class": "construction",
+  "title": "Random rubble masonry (elevation)",
+  "description": "Line drawing of uncoursed random rubble wall face.",
+  "caption_verbatim": "",
+  "place": "",
+  "region": "GB – general",
+  "building_type": "house",
+  "structural_system": "random rubble masonry",
+  "materials": [
+   "stone"
+  ],
+  "period": "modern",
+  "image_type": "elevation",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "haqqi_stone_p022_02",
+  "class": "construction",
+  "title": "Coursed rubble masonry (elevation)",
+  "description": "Line drawing of rubble masonry brought to courses.",
+  "caption_verbatim": "",
+  "place": "",
+  "region": "GB – general",
+  "building_type": "house",
+  "structural_system": "coursed rubble masonry",
+  "materials": [
+   "stone"
+  ],
+  "period": "modern",
+  "image_type": "elevation",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "haqqi_stone_p023_01",
+  "class": "construction",
+  "title": "Squared rubble masonry wall (photo)",
+  "description": "Photo of a wall of roughly squared stones with recessed joints.",
+  "caption_verbatim": "",
+  "place": "",
+  "region": "GB – general",
+  "building_type": "house",
+  "structural_system": "squared rubble masonry",
+  "materials": [
+   "stone",
+   "mortar"
+  ],
+  "period": "modern",
+  "image_type": "photo_colour",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "haqqi_stone_p023_02",
+  "class": "construction",
+  "title": "Dry rubble masonry wall (photo)",
+  "description": "Photo of a dry-laid rubble stone wall.",
+  "caption_verbatim": "",
+  "place": "",
+  "region": "GB – general",
+  "building_type": "house",
+  "structural_system": "dry rubble masonry",
+  "materials": [
+   "stone"
+  ],
+  "period": "modern",
+  "image_type": "photo_colour",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "haqqi_stone_p024_01",
+  "class": "construction",
+  "title": "Ashlar masonry (elevation)",
+  "description": "Line drawing of regular coursed ashlar blocks.",
+  "caption_verbatim": "",
+  "place": "",
+  "region": "GB – general",
+  "building_type": "house",
+  "structural_system": "ashlar masonry",
+  "materials": [
+   "stone"
+  ],
+  "period": "modern",
+  "image_type": "elevation",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "haqqi_stone_p025_01",
+  "class": "construction",
+  "title": "Ashlar masonry corner (photo)",
+  "description": "Photo of a building corner in dressed ashlar blocks.",
+  "caption_verbatim": "",
+  "place": "",
+  "region": "GB – general",
+  "building_type": "house",
+  "structural_system": "ashlar masonry",
+  "materials": [
+   "stone"
+  ],
+  "period": "modern",
+  "image_type": "photo_colour",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "haqqi_stone_p026_01",
+  "class": "construction",
+  "title": "Mason's try square",
+  "description": "Photo of a steel try square.",
+  "caption_verbatim": "",
+  "place": "",
+  "region": "GB – general",
+  "building_type": "n/a",
+  "structural_system": "masonry tools",
+  "materials": [
+   "steel"
+  ],
+  "period": "modern",
+  "image_type": "photo_colour",
+  "confidence": "medium",
+  "notes": ""
+ },
+ {
+  "candidate_id": "haqqi_stone_p027_01",
+  "class": "construction",
+  "title": "Mason's hammer and chisel",
+  "description": "Photo of a hammer and a chisel.",
+  "caption_verbatim": "",
+  "place": "",
+  "region": "GB – general",
+  "building_type": "n/a",
+  "structural_system": "masonry tools",
+  "materials": [
+   "steel"
+  ],
+  "period": "modern",
+  "image_type": "photo_colour",
+  "confidence": "medium",
+  "notes": ""
+ },
+ {
+  "candidate_id": "haqqi_stone_p029_01",
+  "class": "construction",
+  "title": "Through-stone across wall thickness",
+  "description": "Diagram of a wall section with a long through-stone.",
+  "caption_verbatim": "15\" to 18\" Wall thickness range",
+  "place": "",
+  "region": "GB – general",
+  "building_type": "house",
+  "structural_system": "rubble masonry",
+  "materials": [
+   "stone"
+  ],
+  "period": "modern",
+  "image_type": "diagram",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "haqqi_stone_p029_02",
+  "class": "construction",
+  "title": "Mason placing stones in wall",
+  "description": "Photo of a mason laying flat stones in a wall course.",
+  "caption_verbatim": "",
+  "place": "",
+  "region": "GB – general",
+  "building_type": "house",
+  "structural_system": "rubble masonry",
+  "materials": [
+   "stone"
+  ],
+  "period": "modern",
+  "image_type": "photo_colour",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "haqqi_stone_p029_03",
+  "class": "construction",
+  "title": "Through-stone in rubble wall (arrow)",
+  "description": "Photo of a rubble wall course with an arrow pointing to a through-stone.",
+  "caption_verbatim": "",
+  "place": "",
+  "region": "GB – general",
+  "building_type": "house",
+  "structural_system": "rubble masonry",
+  "materials": [
+   "stone"
+  ],
+  "period": "modern",
+  "image_type": "photo_colour",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "haqqi_stone_p029_04",
+  "class": "construction",
+  "title": "Through-stone spacing: max 2 ft vertical, 3 ft horizontal",
+  "description": "Photo and drawing pointing to through-stones in a wall.",
+  "caption_verbatim": "One throughstone at Maximum 2 feet vertically and 3 feet in horiontal direction",
+  "place": "",
+  "region": "GB – general",
+  "building_type": "house",
+  "structural_system": "rubble masonry",
+  "materials": [
+   "stone"
+  ],
+  "period": "modern",
+  "image_type": "diagram",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "haqqi_stone_p031_01",
+  "class": "construction",
+  "title": "Corner bonding of stone courses",
+  "description": "Axonometric of a wall corner with alternating bonded quoins.",
+  "caption_verbatim": "",
+  "place": "",
+  "region": "GB – general",
+  "building_type": "house",
+  "structural_system": "rubble masonry",
+  "materials": [
+   "stone"
+  ],
+  "period": "modern",
+  "image_type": "diagram",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "haqqi_stone_p032_01",
+  "class": "construction",
+  "title": "Earthquake damage: collapsed masonry house",
+  "description": "Photo of a collapsed building with heavy roof slab and masonry debris.",
+  "caption_verbatim": "",
+  "place": "",
+  "region": "unspecified (earthquake damage photo)",
+  "building_type": "house",
+  "structural_system": "",
+  "materials": [
+   "stone",
+   "concrete"
+  ],
+  "period": "modern",
+  "image_type": "photo_colour",
+  "confidence": "medium",
+  "notes": ""
+ },
+ {
+  "candidate_id": "haqqi_stone_p032_02",
+  "class": "construction",
+  "title": "Earthquake damage: collapsed multi-storey buildings",
+  "description": "Photo of collapsed reinforced concrete and masonry buildings.",
+  "caption_verbatim": "",
+  "place": "",
+  "region": "unspecified (earthquake damage photo)",
+  "building_type": "house",
+  "structural_system": "RCC frame",
+  "materials": [
+   "concrete",
+   "masonry"
+  ],
+  "period": "modern",
+  "image_type": "photo_colour",
+  "confidence": "medium",
+  "notes": ""
+ },
+ {
+  "candidate_id": "haqqi_stone_p034_01",
+  "class": "data_figure",
+  "title": "Seismic zones of Pakistan (GB and Chitral)",
+  "description": "Diagram listing seismic zones 1-4; notes Gilgit-Baltistan and Chitral lie in particular zones.",
+  "caption_verbatim": "Seismic Zones",
+  "place": "",
+  "region": "GB – general",
+  "building_type": "n/a",
+  "structural_system": "",
+  "materials": [],
+  "period": "modern",
+  "image_type": "chart",
+  "confidence": "medium",
+  "notes": ""
+ },
+ {
+  "candidate_id": "haqqi_stone_p036_01",
+  "class": "construction",
+  "title": "Plan layout with box-shaped rooms",
+  "description": "Plan and isometric of a house with interconnected rooms.",
+  "caption_verbatim": "",
+  "place": "",
+  "region": "GB – general",
+  "building_type": "house",
+  "structural_system": "rubble masonry",
+  "materials": [
+   "stone"
+  ],
+  "period": "modern",
+  "image_type": "diagram",
+  "confidence": "medium",
+  "notes": ""
+ },
+ {
+  "candidate_id": "haqqi_stone_p036_02",
+  "class": "construction",
+  "title": "Model house plan (room, kitchen, bath)",
+  "description": "Plan of a small house with room, kitchen and bath and wall thicknesses.",
+  "caption_verbatim": "",
+  "place": "",
+  "region": "GB – general",
+  "building_type": "house",
+  "structural_system": "rubble masonry",
+  "materials": [],
+  "period": "modern",
+  "image_type": "plan",
+  "confidence": "medium",
+  "notes": ""
+ },
+ {
+  "candidate_id": "haqqi_stone_p037_01",
+  "class": "construction",
+  "title": "Buttress walls at long wall",
+  "description": "Axonometric of a masonry box with buttresses.",
+  "caption_verbatim": "Buttress wall 5.3",
+  "place": "",
+  "region": "GB – general",
+  "building_type": "house",
+  "structural_system": "rubble masonry",
+  "materials": [
+   "stone"
+  ],
+  "period": "modern",
+  "image_type": "diagram",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "haqqi_stone_p038_01",
+  "class": "construction",
+  "title": "Openings in stone wall (spacing)",
+  "description": "Drawing of rubble wall elevation with openings marked.",
+  "caption_verbatim": "",
+  "place": "",
+  "region": "GB – general",
+  "building_type": "house",
+  "structural_system": "rubble masonry",
+  "materials": [
+   "stone"
+  ],
+  "period": "modern",
+  "image_type": "elevation",
+  "confidence": "medium",
+  "notes": ""
+ },
+ {
+  "candidate_id": "haqqi_stone_p039_02",
+  "class": "construction",
+  "title": "Retaining wall behind house on slope",
+  "description": "Sketch of a house on a slope with retaining wall.",
+  "caption_verbatim": "(Retaining Wall)",
+  "place": "",
+  "region": "GB – general",
+  "building_type": "house",
+  "structural_system": "stone retaining wall",
+  "materials": [
+   "stone"
+  ],
+  "period": "modern",
+  "image_type": "drawing",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "haqqi_stone_p040_01",
+  "class": "construction",
+  "title": "Setting out layout with profiles",
+  "description": "Plan diagram of setting-out lines and profile points A-G.",
+  "caption_verbatim": "",
+  "place": "",
+  "region": "GB – general",
+  "building_type": "house",
+  "structural_system": "setting out",
+  "materials": [],
+  "period": "modern",
+  "image_type": "plan",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "haqqi_stone_p041_01",
+  "class": "construction",
+  "title": "Stone wall foundation with plinth band",
+  "description": "Section of stepped stone foundation on PCC with plinth band and vertical bar.",
+  "caption_verbatim": "",
+  "place": "",
+  "region": "GB – general",
+  "building_type": "house",
+  "structural_system": "stone masonry with RCC bands",
+  "materials": [
+   "stone",
+   "concrete",
+   "steel rebar"
+  ],
+  "period": "modern",
+  "image_type": "section",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "haqqi_stone_p043_01",
+  "class": "construction",
+  "title": "Band reinforcement cage on wall",
+  "description": "Photo of a rebar cage laid along the top of a wall.",
+  "caption_verbatim": "",
+  "place": "",
+  "region": "GB – general",
+  "building_type": "house",
+  "structural_system": "stone masonry with RCC bands",
+  "materials": [
+   "steel rebar",
+   "stone"
+  ],
+  "period": "modern",
+  "image_type": "photo_colour",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "haqqi_stone_p043_02",
+  "class": "construction",
+  "title": "RCC band section (2 nos 1/2 in bars, 1/4 in stirrups)",
+  "description": "Section drawing of a horizontal band with reinforcement.",
+  "caption_verbatim": "",
+  "place": "",
+  "region": "GB – general",
+  "building_type": "house",
+  "structural_system": "stone masonry with RCC bands",
+  "materials": [
+   "reinforced concrete"
+  ],
+  "period": "modern",
+  "image_type": "section",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "haqqi_stone_p044_01",
+  "class": "construction",
+  "title": "Timber-laced stone masonry house",
+  "description": "Photo of a two-storey stone house with horizontal timber bands and timber balcony.",
+  "caption_verbatim": "",
+  "place": "",
+  "region": "GB – general",
+  "building_type": "house",
+  "structural_system": "timber-laced stone masonry",
+  "materials": [
+   "stone",
+   "timber"
+  ],
+  "period": "modern",
+  "image_type": "photo_colour",
+  "confidence": "medium",
+  "notes": "Location not captioned; likely GB given publisher."
+ },
+ {
+  "candidate_id": "haqqi_stone_p044_02",
+  "class": "construction",
+  "title": "Wooden bands, pegs and connectors",
+  "description": "Diagram of timber bands at a wall junction with connectors and pegs.",
+  "caption_verbatim": "Wooden pegs Wooden Bands Wooden connectors",
+  "place": "",
+  "region": "GB – general",
+  "building_type": "house",
+  "structural_system": "timber-laced stone masonry",
+  "materials": [
+   "timber"
+  ],
+  "period": "modern",
+  "image_type": "diagram",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "haqqi_stone_p044_03",
+  "class": "construction",
+  "title": "Lintel, stitch, sill and plinth bands on house",
+  "description": "Photo of a stone house with labelled concrete bands.",
+  "caption_verbatim": "",
+  "place": "",
+  "region": "GB – general",
+  "building_type": "house",
+  "structural_system": "stone masonry with RCC bands",
+  "materials": [
+   "stone",
+   "reinforced concrete",
+   "CGI sheet"
+  ],
+  "period": "modern",
+  "image_type": "photo_colour",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "haqqi_stone_p045_01",
+  "class": "construction",
+  "title": "Stitch band on wall junction",
+  "description": "Photos of a masonry wall junction with a concrete stitch band.",
+  "caption_verbatim": "Stitch band on wall junction",
+  "place": "",
+  "region": "GB – general",
+  "building_type": "house",
+  "structural_system": "stone masonry with RCC bands",
+  "materials": [
+   "stone",
+   "concrete"
+  ],
+  "period": "modern",
+  "image_type": "photo_colour",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "haqqi_stone_p045_02",
+  "class": "construction",
+  "title": "Vertical steel bars in stone wall",
+  "description": "Photo of a stone wall under construction with vertical steel bars.",
+  "caption_verbatim": "Vertical steel bars",
+  "place": "",
+  "region": "GB – general",
+  "building_type": "house",
+  "structural_system": "stone masonry with vertical reinforcement",
+  "materials": [
+   "stone",
+   "steel rebar"
+  ],
+  "period": "modern",
+  "image_type": "photo_colour",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "haqqi_stone_p048_01",
+  "class": "construction",
+  "title": "Sloped (mono-pitch) roof form",
+  "description": "Line drawing of a house with a mono-pitch roof.",
+  "caption_verbatim": "",
+  "place": "",
+  "region": "GB – general",
+  "building_type": "house",
+  "structural_system": "roof form",
+  "materials": [],
+  "period": "modern",
+  "image_type": "diagram",
+  "confidence": "medium",
+  "notes": ""
+ },
+ {
+  "candidate_id": "haqqi_stone_p048_02",
+  "class": "construction",
+  "title": "Flat roof form",
+  "description": "Drawing of a box house with flat roof.",
+  "caption_verbatim": "",
+  "place": "",
+  "region": "GB – general",
+  "building_type": "house",
+  "structural_system": "roof form",
+  "materials": [],
+  "period": "modern",
+  "image_type": "diagram",
+  "confidence": "medium",
+  "notes": ""
+ },
+ {
+  "candidate_id": "haqqi_stone_p049_01",
+  "class": "construction",
+  "title": "Hip roof form",
+  "description": "Drawing of a hip roof.",
+  "caption_verbatim": "Hip Roofs",
+  "place": "",
+  "region": "GB – general",
+  "building_type": "house",
+  "structural_system": "roof form",
+  "materials": [],
+  "period": "modern",
+  "image_type": "diagram",
+  "confidence": "medium",
+  "notes": ""
+ },
+ {
+  "candidate_id": "haqqi_stone_p050_01",
+  "class": "construction",
+  "title": "Timber scarf joint",
+  "description": "Photo of a timber beam with a halved scarf joint.",
+  "caption_verbatim": "",
+  "place": "",
+  "region": "GB – general",
+  "building_type": "house",
+  "structural_system": "timber joinery",
+  "materials": [
+   "timber"
+  ],
+  "period": "modern",
+  "image_type": "photo_colour",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "haqqi_stone_p050_02",
+  "class": "construction",
+  "title": "Timber king-post roof truss on RCC band",
+  "description": "Labelled section of a timber truss with CGI roofing and RCC seismic band.",
+  "caption_verbatim": "",
+  "place": "",
+  "region": "GB – general",
+  "building_type": "house",
+  "structural_system": "timber roof truss on stone masonry",
+  "materials": [
+   "timber",
+   "CGI sheet",
+   "reinforced concrete"
+  ],
+  "period": "modern",
+  "image_type": "section",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "haqqi_stone_p051_01",
+  "class": "construction",
+  "title": "Wire mesh for plaster",
+  "description": "Photo of chicken wire mesh over a wall surface.",
+  "caption_verbatim": "",
+  "place": "",
+  "region": "GB – general",
+  "building_type": "house",
+  "structural_system": "",
+  "materials": [
+   "wire mesh",
+   "plaster"
+  ],
+  "period": "modern",
+  "image_type": "photo_colour",
+  "confidence": "medium",
+  "notes": ""
+ },
+ {
+  "candidate_id": "haqqi_stone_p057_01",
+  "class": "construction",
+  "title": "Expansion joint between slab and wall",
+  "description": "Section of an expansion joint between RCC slab/beam and masonry wall.",
+  "caption_verbatim": "",
+  "place": "",
+  "region": "GB – general",
+  "building_type": "house",
+  "structural_system": "hybrid (RCC + stone)",
+  "materials": [
+   "reinforced concrete",
+   "stone",
+   "aluminium"
+  ],
+  "period": "modern",
+  "image_type": "section",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "haqqi_stone_p058_01",
+  "class": "construction",
+  "title": "Construction joint with shear key",
+  "description": "Section of old/new concrete joint with shear key and steel bar.",
+  "caption_verbatim": "Construction Joints",
+  "place": "",
+  "region": "GB – general",
+  "building_type": "house",
+  "structural_system": "RCC",
+  "materials": [
+   "concrete",
+   "steel rebar"
+  ],
+  "period": "modern",
+  "image_type": "section",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "haqqi_stone_p059_01",
+  "class": "construction",
+  "title": "RCC frame with block masonry under construction",
+  "description": "Photo of a building with concrete columns and block infill under construction.",
+  "caption_verbatim": "",
+  "place": "",
+  "region": "GB – general",
+  "building_type": "house",
+  "structural_system": "RCC frame with block infill",
+  "materials": [
+   "concrete block",
+   "reinforced concrete"
+  ],
+  "period": "modern",
+  "image_type": "photo_colour",
+  "confidence": "medium",
+  "notes": ""
+ }
+]

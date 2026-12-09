@@ -1,0 +1,2816 @@
+[
+ {
+  "candidate_id": "dpc1579_p001_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "dpc1579_p002_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "dpc1579_p004_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "dpc1579_p013_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "dpc1579_p014_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "dpc1579_p014_02",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "dpc1579_p015_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "dpc1579_p015_02",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "dpc1579_p016_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "dpc1579_p017_01",
+  "class": "architecture",
+  "title": "Fort on cliff above valley",
+  "description": "A multi-storey fort or tower building perched on a rocky cliff above a valley.",
+  "caption_verbatim": "",
+  "place": "",
+  "region": "GB – Hunza",
+  "building_type": "fort/palace",
+  "structural_system": "rubble masonry",
+  "materials": [],
+  "period": "traditional",
+  "image_type": "photo_bw",
+  "confidence": "low",
+  "notes": "No caption; likely Altit or Baltit fort, historic b/w photo."
+ },
+ {
+  "candidate_id": "dpc1579_p017_02",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "dpc1579_p018_01",
+  "class": "architecture",
+  "title": "Pathway under hanging mosque, Baltit",
+  "description": "Stepped stone path passing through a covered passage beneath a building, with rubble stone walls on either side.",
+  "caption_verbatim": "Figs. , . The last stretch of the steep pathway leading to Baltit fort and passing under a ‘hanging’ mosque, from above and from below (D. Lorimer, ).",
+  "place": "Baltit (Karimabad), Hunza",
+  "region": "GB – Hunza",
+  "building_type": "mosque/khanqah",
+  "structural_system": "rubble masonry",
+  "materials": [
+   "stone",
+   "timber"
+  ],
+  "period": "historic",
+  "image_type": "photo_bw",
+  "confidence": "high",
+  "notes": "D. Lorimer photo, 1930s"
+ },
+ {
+  "candidate_id": "dpc1579_p018_02",
+  "class": "architecture",
+  "title": "Hanging mosque gateway, Baltit",
+  "description": "Lane leading to a gateway passage under a building with stone walls and timber framing; people and a donkey in the lane.",
+  "caption_verbatim": "Figs. , . The last stretch of the steep pathway leading to Baltit fort and passing under a ‘hanging’ mosque, from above and from below (D. Lorimer, ).",
+  "place": "Baltit (Karimabad), Hunza",
+  "region": "GB – Hunza",
+  "building_type": "mosque/khanqah",
+  "structural_system": "rubble masonry",
+  "materials": [
+   "stone",
+   "timber"
+  ],
+  "period": "historic",
+  "image_type": "photo_bw",
+  "confidence": "high",
+  "notes": "D. Lorimer photo, 1930s"
+ },
+ {
+  "candidate_id": "dpc1579_p020_01",
+  "class": "architecture",
+  "title": "Carved door frame, Altit fort tower",
+  "description": "Doorway with a richly carved timber frame set in a stone wall.",
+  "caption_verbatim": "Figs. -. Samples of architectural heritage in Hunza. Above, a small neighbourhood mosque in Baltit; below left, a mosque and watchtower (shikari) in the village of Thol (Nager valley); below right, the carved timber frame of a door at Altit fort tower (all D. Lorimer, ).",
+  "place": "Altit fort, Hunza",
+  "region": "GB – Hunza",
+  "building_type": "fort/palace",
+  "structural_system": "timber-laced stone masonry",
+  "materials": [
+   "timber",
+   "stone"
+  ],
+  "period": "historic",
+  "image_type": "photo_bw",
+  "confidence": "high",
+  "notes": "D. Lorimer photo, 1930s"
+ },
+ {
+  "candidate_id": "dpc1579_p020_02",
+  "class": "architecture",
+  "title": "Mosque and shikari tower, Thol",
+  "description": "A tall watchtower behind a low walled enclosure and trees, with a mosque building.",
+  "caption_verbatim": "Figs. -. Samples of architectural heritage in Hunza. Above, a small neighbourhood mosque in Baltit; below left, a mosque and watchtower (shikari) in the village of Thol (Nager valley); below right, the carved timber frame of a door at Altit fort tower (all D. Lorimer, ).",
+  "place": "Thol, Nager valley",
+  "region": "GB – Nager",
+  "building_type": "tower",
+  "structural_system": "rubble masonry",
+  "materials": [
+   "stone",
+   "timber"
+  ],
+  "period": "historic",
+  "image_type": "photo_bw",
+  "confidence": "high",
+  "notes": "D. Lorimer photo, 1930s"
+ },
+ {
+  "candidate_id": "dpc1579_p020_03",
+  "class": "architecture",
+  "title": "Neighbourhood mosque, Baltit",
+  "description": "Open timber veranda with carved posts and a flat roof, people seated beneath.",
+  "caption_verbatim": "Figs. -. Samples of architectural heritage in Hunza. Above, a small neighbourhood mosque in Baltit; below left, a mosque and watchtower (shikari) in the village of Thol (Nager valley); below right, the carved timber frame of a door at Altit fort tower (all D. Lorimer, ).",
+  "place": "Baltit, Hunza",
+  "region": "GB – Hunza",
+  "building_type": "mosque/khanqah",
+  "structural_system": "timber post-and-beam",
+  "materials": [
+   "timber",
+   "stone"
+  ],
+  "period": "historic",
+  "image_type": "photo_bw",
+  "confidence": "high",
+  "notes": "D. Lorimer photo, 1930s"
+ },
+ {
+  "candidate_id": "dpc1579_p023_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "dpc1579_p025_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "dpc1579_p026_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "dpc1579_p027_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "dpc1579_p028_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "dpc1579_p028_02",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "dpc1579_p030_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "dpc1579_p030_02",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "dpc1579_p031_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "dpc1579_p032_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "dpc1579_p033_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "dpc1579_p034_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "dpc1579_p034_02",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "dpc1579_p035_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "dpc1579_p035_02",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "dpc1579_p036_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "dpc1579_p037_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "dpc1579_p041_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "dpc1579_p044_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "dpc1579_p044_02",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "dpc1579_p045_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "dpc1579_p045_02",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "dpc1579_p046_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "dpc1579_p048_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "dpc1579_p048_02",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "dpc1579_p050_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "dpc1579_p051_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "dpc1579_p051_02",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "dpc1579_p051_03",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "dpc1579_p051_04",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "dpc1579_p051_05",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "dpc1579_p052_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "dpc1579_p052_02",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "dpc1579_p052_03",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "dpc1579_p053_01",
+  "class": "architecture",
+  "title": "Altit village plateau",
+  "description": "Colour aerial view of a dense village of flat-roofed houses among trees with mountains behind.",
+  "caption_verbatim": "",
+  "place": "Altit, Hunza",
+  "region": "GB – Hunza",
+  "building_type": "settlement",
+  "structural_system": "",
+  "materials": [],
+  "period": "traditional",
+  "image_type": "photo_colour",
+  "confidence": "medium",
+  "notes": "Plate; identified from plate caption list on facing page (Altit plateau view)."
+ },
+ {
+  "candidate_id": "dpc1579_p054_01",
+  "class": "architecture",
+  "title": "Rooftops of old Altit village",
+  "description": "Densely packed flat roofs of houses seen from above, with produce drying on roofs.",
+  "caption_verbatim": "",
+  "place": "Altit, Hunza",
+  "region": "GB – Hunza",
+  "building_type": "settlement",
+  "structural_system": "",
+  "materials": [],
+  "period": "traditional",
+  "image_type": "photo_colour",
+  "confidence": "medium",
+  "notes": "Plate list mentions drying apricots on rooftops over old Altit village."
+ },
+ {
+  "candidate_id": "dpc1579_p054_02",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "dpc1579_p055_01",
+  "class": "architecture",
+  "title": "Tower house with villagers",
+  "description": "Rubble stone house with a tower-like upper part; two people seated in front.",
+  "caption_verbatim": "",
+  "place": "Ganish, Hunza (probable)",
+  "region": "GB – Hunza",
+  "building_type": "house",
+  "structural_system": "rubble masonry",
+  "materials": [
+   "stone",
+   "timber"
+  ],
+  "period": "traditional",
+  "image_type": "photo_colour",
+  "confidence": "medium",
+  "notes": "Plate; place inferred from plate list (fortified village of Ganish)."
+ },
+ {
+  "candidate_id": "dpc1579_p055_02",
+  "class": "architecture",
+  "title": "Tower among fields",
+  "description": "A tower-like building rising among trees and fields with mountains behind.",
+  "caption_verbatim": "",
+  "place": "",
+  "region": "GB – Hunza",
+  "building_type": "tower",
+  "structural_system": "",
+  "materials": [],
+  "period": "traditional",
+  "image_type": "photo_colour",
+  "confidence": "low",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dpc1579_p056_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "dpc1579_p057_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "dpc1579_p057_02",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "dpc1579_p058_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "dpc1579_p058_02",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "dpc1579_p059_01",
+  "class": "architecture",
+  "title": "Hunza village rooftops",
+  "description": "Colour view over clustered flat-roofed houses of a valley village with snow peaks behind.",
+  "caption_verbatim": "",
+  "place": "",
+  "region": "GB – Hunza",
+  "building_type": "settlement",
+  "structural_system": "",
+  "materials": [],
+  "period": "traditional",
+  "image_type": "photo_colour",
+  "confidence": "medium",
+  "notes": "Plate, no caption on page."
+ },
+ {
+  "candidate_id": "dpc1579_p060_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "dpc1579_p060_02",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "dpc1579_p060_03",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "dpc1579_p061_01",
+  "class": "architecture",
+  "title": "Plate composite with fort",
+  "description": "Composite plate crop of several photos, one showing a multi-storey fort on rocks.",
+  "caption_verbatim": "",
+  "place": "",
+  "region": "GB – Hunza",
+  "building_type": "fort/palace",
+  "structural_system": "",
+  "materials": [],
+  "period": "traditional",
+  "image_type": "photo_colour",
+  "confidence": "low",
+  "notes": "Composite of 4 plates; crop not cleanly separated."
+ },
+ {
+  "candidate_id": "dpc1579_p062_01",
+  "class": "architecture",
+  "title": "Terraced houses below Baltit fort",
+  "description": "Flat rooftops of terraced houses on a steep slope, village and mountains beyond.",
+  "caption_verbatim": "28. Traditional settlement structure with terraced houses below Baltit fort.",
+  "place": "Baltit (Karimabad), Hunza",
+  "region": "GB – Hunza",
+  "building_type": "settlement",
+  "structural_system": "",
+  "materials": [
+   "stone"
+  ],
+  "period": "traditional",
+  "image_type": "photo_colour",
+  "confidence": "medium",
+  "notes": "Caption matched from plate list; pl. 28 likely."
+ },
+ {
+  "candidate_id": "dpc1579_p063_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "dpc1579_p063_02",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "dpc1579_p064_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "dpc1579_p064_02",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "dpc1579_p065_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "dpc1579_p065_02",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "dpc1579_p066_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "dpc1579_p066_02",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "dpc1579_p068_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "dpc1579_p069_01",
+  "class": "architecture",
+  "title": "Village among blossoming trees",
+  "description": "B/w view of houses at the foot of a slope covered by flowering trees.",
+  "caption_verbatim": "",
+  "place": "",
+  "region": "GB – Hunza",
+  "building_type": "settlement",
+  "structural_system": "",
+  "materials": [],
+  "period": "unknown",
+  "image_type": "photo_bw",
+  "confidence": "low",
+  "notes": "No caption; chapter on Hunza village growth."
+ },
+ {
+  "candidate_id": "dpc1579_p070_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "dpc1579_p071_01",
+  "class": "construction",
+  "title": "Building the Aliabad irrigation channel",
+  "description": "Workers on a rocky slope cutting a channel track; rubble and rock face visible.",
+  "caption_verbatim": "Fig. . The recent construction of the Aliabad irrigation channel which links the Hassanabad glacier with the fertile oasis of Central Hunza. The same rock-blowing and retaining wall construction techniques are used for building road tracks.",
+  "place": "Aliabad, Hunza",
+  "region": "GB – Hunza",
+  "building_type": "n/a",
+  "structural_system": "retaining walls",
+  "materials": [
+   "stone"
+  ],
+  "period": "modern",
+  "image_type": "photo_bw",
+  "confidence": "medium",
+  "notes": "Infrastructure, not building."
+ },
+ {
+  "candidate_id": "dpc1579_p073_01",
+  "class": "architecture",
+  "title": "Karimabad bazaar",
+  "description": "Street lined with single-storey shops and small hotels with stone walls and flat roofs.",
+  "caption_verbatim": "Fig. . The rapidly developing Karimabad bazaar with shops and small hotels – a focal point for tourists.",
+  "place": "Karimabad, Hunza",
+  "region": "GB – Hunza",
+  "building_type": "public building",
+  "structural_system": "",
+  "materials": [
+   "stone"
+  ],
+  "period": "modern",
+  "image_type": "photo_bw",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dpc1579_p074_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "dpc1579_p075_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "dpc1579_p079_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "dpc1579_p079_02",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "dpc1579_p080_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "dpc1579_p081_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "dpc1579_p081_02",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "dpc1579_p081_03",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "dpc1579_p082_01",
+  "class": "construction",
+  "title": "Building a link road, Bargo Bala",
+  "description": "Men with tools working on a rocky road cut.",
+  "caption_verbatim": "Fig. . Building a link road to the KKH at Bargo Bala, Gilgit province.",
+  "place": "Bargo Bala, Gilgit",
+  "region": "GB – Gilgit",
+  "building_type": "n/a",
+  "structural_system": "",
+  "materials": [
+   "stone"
+  ],
+  "period": "modern",
+  "image_type": "photo_bw",
+  "confidence": "low",
+  "notes": "Road infrastructure, not building; kept as construction work in progress."
+ },
+ {
+  "candidate_id": "dpc1579_p084_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "dpc1579_p084_02",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "dpc1579_p085_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "dpc1579_p085_02",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "dpc1579_p086_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "dpc1579_p087_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "dpc1579_p088_01",
+  "class": "architecture",
+  "title": "Hunza village below fort",
+  "description": "B/w view of flat-roofed village houses among trees with a fort on the ridge above.",
+  "caption_verbatim": "",
+  "place": "",
+  "region": "GB – Hunza",
+  "building_type": "settlement",
+  "structural_system": "",
+  "materials": [],
+  "period": "historic",
+  "image_type": "photo_bw",
+  "confidence": "medium",
+  "notes": "Flowerday chapter comparing Lorimer 1930s and later photos."
+ },
+ {
+  "candidate_id": "dpc1579_p088_02",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "dpc1579_p089_01",
+  "class": "architecture",
+  "title": "Baltit fort and village",
+  "description": "Baltit fort on the hill above stepped stone houses of the village.",
+  "caption_verbatim": "",
+  "place": "Baltit, Hunza",
+  "region": "GB – Hunza",
+  "building_type": "fort/palace",
+  "structural_system": "rubble masonry",
+  "materials": [
+   "stone",
+   "timber"
+  ],
+  "period": "historic",
+  "image_type": "photo_bw",
+  "confidence": "medium",
+  "notes": "Then/now photo pair (Flowerday chapter)."
+ },
+ {
+  "candidate_id": "dpc1579_p089_02",
+  "class": "architecture",
+  "title": "Baltit fort above old village",
+  "description": "Baltit fort above dense stone houses and terraces of the old village.",
+  "caption_verbatim": "",
+  "place": "Baltit, Hunza",
+  "region": "GB – Hunza",
+  "building_type": "fort/palace",
+  "structural_system": "rubble masonry",
+  "materials": [
+   "stone",
+   "timber"
+  ],
+  "period": "historic",
+  "image_type": "photo_bw",
+  "confidence": "medium",
+  "notes": "Then/now photo pair (Flowerday chapter)."
+ },
+ {
+  "candidate_id": "dpc1579_p090_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "dpc1579_p091_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "dpc1579_p091_02",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "dpc1579_p092_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "dpc1579_p092_02",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "dpc1579_p092_03",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "dpc1579_p092_04",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "dpc1579_p093_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "dpc1579_p093_02",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "dpc1579_p093_03",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "dpc1579_p094_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "dpc1579_p094_02",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "dpc1579_p095_01",
+  "class": "architecture",
+  "title": "Stone houses with flat roofs",
+  "description": "Low single-storey rubble-stone houses with flat earth roofs and a timber door.",
+  "caption_verbatim": "",
+  "place": "",
+  "region": "GB – Hunza",
+  "building_type": "house",
+  "structural_system": "rubble masonry",
+  "materials": [
+   "stone",
+   "earth",
+   "timber"
+  ],
+  "period": "traditional",
+  "image_type": "photo_bw",
+  "confidence": "medium",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dpc1579_p096_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "dpc1579_p096_02",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "dpc1579_p098_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "dpc1579_p101_01",
+  "class": "architecture",
+  "title": "Baltit fort from the rear",
+  "description": "Fort towering on top of a steep rocky ravine.",
+  "caption_verbatim": "Fig. . Baltit fort from the rear, towering above the ravine of the Ultar nullah (courtesy Royal Geographic Society).",
+  "place": "Baltit, Hunza",
+  "region": "GB – Hunza",
+  "building_type": "fort/palace",
+  "structural_system": "",
+  "materials": [],
+  "period": "historic",
+  "image_type": "photo_bw",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dpc1579_p101_02",
+  "class": "architecture",
+  "title": "Baltit fort and village",
+  "description": "Baltit fort with stepped houses of the village below.",
+  "caption_verbatim": "",
+  "place": "Baltit, Hunza",
+  "region": "GB – Hunza",
+  "building_type": "fort/palace",
+  "structural_system": "rubble masonry",
+  "materials": [
+   "stone",
+   "timber"
+  ],
+  "period": "historic",
+  "image_type": "photo_bw",
+  "confidence": "medium",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dpc1579_p102_01",
+  "class": "architecture",
+  "title": "Aerial view of dense village",
+  "description": "High view over a tightly clustered village of flat-roofed houses beside a river.",
+  "caption_verbatim": "",
+  "place": "",
+  "region": "GB – Hunza",
+  "building_type": "settlement",
+  "structural_system": "",
+  "materials": [],
+  "period": "traditional",
+  "image_type": "photo_bw",
+  "confidence": "medium",
+  "notes": "Chapter on traditional buildings; probably Hunza."
+ },
+ {
+  "candidate_id": "dpc1579_p104_01",
+  "class": "construction",
+  "title": "Lantern roof opening of the ha",
+  "description": "Looking up at a roof opening formed by diagonally superimposed, narrowing layers of timber beams.",
+  "caption_verbatim": "Figs. 80-85. Traditional house construction (all by D. Lorimer, 1935). Top left, the wazir’s house located in the highest section of Baltit village, just beneath the fort. Top right, a small lane and adjacent houses on the steep slope of the old Baltit village. Centre and below left, stages of traditional house construction with rubble stone and timber beams. Below right, the central roof opening of the ha resulting from an overlay of three narrowing, diagonally superimposed layers of beams",
+  "place": "Baltit, Hunza",
+  "region": "GB – Hunza",
+  "building_type": "house",
+  "structural_system": "timber post-and-beam (lantern roof)",
+  "materials": [
+   "timber"
+  ],
+  "period": "traditional",
+  "image_type": "photo_bw",
+  "confidence": "high",
+  "notes": "D. Lorimer photo, 1930s"
+ },
+ {
+  "candidate_id": "dpc1579_p104_02",
+  "class": "construction",
+  "title": "House construction: timber frame",
+  "description": "Men setting timber posts and beams within a low rubble-stone wall under construction.",
+  "caption_verbatim": "Figs. 80-85. Traditional house construction (all by D. Lorimer, 1935). Top left, the wazir’s house located in the highest section of Baltit village, just beneath the fort. Top right, a small lane and adjacent houses on the steep slope of the old Baltit village. Centre and below left, stages of traditional house construction with rubble stone and timber beams. Below right, the central roof opening of the ha resulting from an overlay of three narrowing, diagonally superimposed layers of beams",
+  "place": "Baltit, Hunza",
+  "region": "GB – Hunza",
+  "building_type": "house",
+  "structural_system": "rubble masonry with timber beams",
+  "materials": [
+   "stone",
+   "timber"
+  ],
+  "period": "traditional",
+  "image_type": "photo_bw",
+  "confidence": "high",
+  "notes": "D. Lorimer photo, 1930s"
+ },
+ {
+  "candidate_id": "dpc1579_p104_03",
+  "class": "construction",
+  "title": "House construction: walls and doorframe",
+  "description": "Rubble stone and mud walls rising around a timber doorframe; worker on a ladder.",
+  "caption_verbatim": "Figs. 80-85. Traditional house construction (all by D. Lorimer, 1935). Top left, the wazir’s house located in the highest section of Baltit village, just beneath the fort. Top right, a small lane and adjacent houses on the steep slope of the old Baltit village. Centre and below left, stages of traditional house construction with rubble stone and timber beams. Below right, the central roof opening of the ha resulting from an overlay of three narrowing, diagonally superimposed layers of beams",
+  "place": "Baltit, Hunza",
+  "region": "GB – Hunza",
+  "building_type": "house",
+  "structural_system": "rubble masonry with timber beams",
+  "materials": [
+   "stone",
+   "timber",
+   "earth"
+  ],
+  "period": "traditional",
+  "image_type": "photo_bw",
+  "confidence": "high",
+  "notes": "D. Lorimer photo, 1930s"
+ },
+ {
+  "candidate_id": "dpc1579_p104_04",
+  "class": "construction",
+  "title": "House construction: foundation stage",
+  "description": "Rectangular footprint of a house laid out in rubble stone on cleared ground.",
+  "caption_verbatim": "Figs. 80-85. Traditional house construction (all by D. Lorimer, 1935). Top left, the wazir’s house located in the highest section of Baltit village, just beneath the fort. Top right, a small lane and adjacent houses on the steep slope of the old Baltit village. Centre and below left, stages of traditional house construction with rubble stone and timber beams. Below right, the central roof opening of the ha resulting from an overlay of three narrowing, diagonally superimposed layers of beams",
+  "place": "Baltit, Hunza",
+  "region": "GB – Hunza",
+  "building_type": "house",
+  "structural_system": "rubble masonry",
+  "materials": [
+   "stone"
+  ],
+  "period": "traditional",
+  "image_type": "photo_bw",
+  "confidence": "high",
+  "notes": "D. Lorimer photo, 1930s"
+ },
+ {
+  "candidate_id": "dpc1579_p104_05",
+  "class": "construction",
+  "title": "House construction with workers",
+  "description": "Group of workers on a house under construction with stone walls and a timber frame.",
+  "caption_verbatim": "Figs. 80-85. Traditional house construction (all by D. Lorimer, 1935). Top left, the wazir’s house located in the highest section of Baltit village, just beneath the fort. Top right, a small lane and adjacent houses on the steep slope of the old Baltit village. Centre and below left, stages of traditional house construction with rubble stone and timber beams. Below right, the central roof opening of the ha resulting from an overlay of three narrowing, diagonally superimposed layers of beams",
+  "place": "Baltit, Hunza",
+  "region": "GB – Hunza",
+  "building_type": "house",
+  "structural_system": "rubble masonry with timber beams",
+  "materials": [
+   "stone",
+   "timber"
+  ],
+  "period": "traditional",
+  "image_type": "photo_bw",
+  "confidence": "high",
+  "notes": "D. Lorimer photo, 1930s"
+ },
+ {
+  "candidate_id": "dpc1579_p104_06",
+  "class": "architecture",
+  "title": "Wazir's house, Baltit",
+  "description": "Multi-storey house with timber balconies above stone walls on a slope.",
+  "caption_verbatim": "Figs. 80-85. Traditional house construction (all by D. Lorimer, 1935). Top left, the wazir’s house located in the highest section of Baltit village, just beneath the fort. Top right, a small lane and adjacent houses on the steep slope of the old Baltit village. Centre and below left, stages of traditional house construction with rubble stone and timber beams. Below right, the central roof opening of the ha resulting from an overlay of three narrowing, diagonally superimposed layers of beams",
+  "place": "Baltit, Hunza",
+  "region": "GB – Hunza",
+  "building_type": "house",
+  "structural_system": "timber-laced stone masonry",
+  "materials": [
+   "stone",
+   "timber"
+  ],
+  "period": "historic",
+  "image_type": "photo_bw",
+  "confidence": "medium",
+  "notes": "D. Lorimer photo, 1930s; matched to \"top left, wazir’s house\"."
+ },
+ {
+  "candidate_id": "dpc1579_p105_01",
+  "class": "architecture",
+  "title": "Axonometric of stepped houses",
+  "description": "Line drawing of houses stepped down a steep slope, with roof openings shown.",
+  "caption_verbatim": "",
+  "place": "",
+  "region": "GB – Hunza",
+  "building_type": "settlement",
+  "structural_system": "",
+  "materials": [],
+  "period": "traditional",
+  "image_type": "drawing",
+  "confidence": "medium",
+  "notes": "No caption found; chapter on Hunza house types."
+ },
+ {
+  "candidate_id": "dpc1579_p106_01",
+  "class": "architecture",
+  "title": "Baltit fort development stages (1)",
+  "description": "Sketches of the fort growing from tower(s) on a rock.",
+  "caption_verbatim": "Fig. 87. Hypothetic reconstruction of various stages of the development of Baltit fort, from a single to multiple watchtowers, and eventually (after the collapse of the upper parts of the towers) to the consolidated predecessor of the present fort shown in fig. 89, pl. 34.",
+  "place": "Baltit fort, Hunza",
+  "region": "GB – Hunza",
+  "building_type": "fort/palace",
+  "structural_system": "",
+  "materials": [],
+  "period": "historic",
+  "image_type": "drawing",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dpc1579_p106_02",
+  "class": "architecture",
+  "title": "Baltit fort development stages (2)",
+  "description": "Sketches of later stages of the fort as a consolidated multi-tower block.",
+  "caption_verbatim": "Fig. 87. Hypothetic reconstruction of various stages of the development of Baltit fort, from a single to multiple watchtowers, and eventually (after the collapse of the upper parts of the towers) to the consolidated predecessor of the present fort shown in fig. 89, pl. 34.",
+  "place": "Baltit fort, Hunza",
+  "region": "GB – Hunza",
+  "building_type": "fort/palace",
+  "structural_system": "",
+  "materials": [],
+  "period": "historic",
+  "image_type": "drawing",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dpc1579_p107_01",
+  "class": "architecture",
+  "title": "Baltit fort above rubble walls",
+  "description": "Fort with timber balconies seen above tall rubble stone walls.",
+  "caption_verbatim": "",
+  "place": "Baltit fort, Hunza",
+  "region": "GB – Hunza",
+  "building_type": "fort/palace",
+  "structural_system": "rubble masonry",
+  "materials": [
+   "stone",
+   "timber"
+  ],
+  "period": "historic",
+  "image_type": "photo_bw",
+  "confidence": "medium",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dpc1579_p107_02",
+  "class": "architecture",
+  "title": "Tower on rock",
+  "description": "Tall tower with timber framing on top of a rocky outcrop.",
+  "caption_verbatim": "",
+  "place": "",
+  "region": "GB – Hunza",
+  "building_type": "tower",
+  "structural_system": "timber-laced stone masonry",
+  "materials": [
+   "stone",
+   "timber"
+  ],
+  "period": "historic",
+  "image_type": "photo_bw",
+  "confidence": "medium",
+  "notes": "Probably Altit fort tower."
+ },
+ {
+  "candidate_id": "dpc1579_p108_01",
+  "class": "architecture",
+  "title": "Fortified palaces, Baltistan",
+  "description": "Two historic photos of fortified palaces with timber-framed upper storeys.",
+  "caption_verbatim": "",
+  "place": "Rondu, Baltistan",
+  "region": "GB – Baltistan",
+  "building_type": "fort/palace",
+  "structural_system": "",
+  "materials": [],
+  "period": "historic",
+  "image_type": "photo_bw",
+  "confidence": "medium",
+  "notes": "Caption printed in crop (partly legible): figs. 90, 91, left a fortified palace (from De Filippi), right the fortified palace of Rondu."
+ },
+ {
+  "candidate_id": "dpc1579_p110_01",
+  "class": "architecture",
+  "title": "Khaplu fort",
+  "description": "Multi-storey fortified palace with timber balconies and stone walls.",
+  "caption_verbatim": "Fig. . Khaplu fort, the most impressive example of a ‘Type ’ fortified palace in Baltistan (see also pls. , , ).",
+  "place": "Khaplu, Baltistan",
+  "region": "GB – Baltistan",
+  "building_type": "fort/palace",
+  "structural_system": "timber-laced stone masonry",
+  "materials": [
+   "stone",
+   "timber"
+  ],
+  "period": "historic",
+  "image_type": "photo_bw",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dpc1579_p112_01",
+  "class": "architecture",
+  "title": "Restored Shigar fort/palace",
+  "description": "Shigar fort/palace seen across the river with timber-framed upper storeys.",
+  "caption_verbatim": "Fig. . The restored Shigar fort/palace as it is seen today, from the riverside (see also pls. , ).",
+  "place": "Shigar, Baltistan",
+  "region": "GB – Baltistan",
+  "building_type": "fort/palace",
+  "structural_system": "timber-laced stone masonry",
+  "materials": [
+   "stone",
+   "timber"
+  ],
+  "period": "conservation_works",
+  "image_type": "photo_bw",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dpc1579_p113_01",
+  "class": "construction",
+  "title": "Roof maintenance",
+  "description": "Worker on a flat earth roof with a roof hatch opening; stones piled.",
+  "caption_verbatim": "Fig. . Roof maintenance and repair is essential to avoid damage to traditional houses.",
+  "place": "",
+  "region": "GB – Hunza",
+  "building_type": "house",
+  "structural_system": "flat earth roof on timber",
+  "materials": [
+   "earth",
+   "timber",
+   "stone"
+  ],
+  "period": "traditional",
+  "image_type": "photo_bw",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dpc1579_p114_01",
+  "class": "architecture",
+  "title": "Baltit fort from Ghulwating mosque veranda",
+  "description": "Baltit fort framed between carved timber posts of a mosque veranda.",
+  "caption_verbatim": "Previous page 34. View of the restored Baltit fort towering above the village, from the veranda of the restored Ghulwating mosque (fig. 105).",
+  "place": "Baltit, Hunza",
+  "region": "GB – Hunza",
+  "building_type": "fort/palace",
+  "structural_system": "timber post-and-beam",
+  "materials": [
+   "timber"
+  ],
+  "period": "conservation_works",
+  "image_type": "photo_colour",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dpc1579_p115_01",
+  "class": "architecture",
+  "title": "Royal dais, Baltit fort",
+  "description": "Semicircular carved timber pavilion on a roof terrace.",
+  "caption_verbatim": "36. The royal dais on the second floor terrace of Baltit fort (see also fig. 300).",
+  "place": "Baltit fort, Hunza",
+  "region": "GB – Hunza",
+  "building_type": "fort/palace",
+  "structural_system": "timber post-and-beam",
+  "materials": [
+   "timber"
+  ],
+  "period": "conservation_works",
+  "image_type": "photo_colour",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dpc1579_p115_02",
+  "class": "architecture",
+  "title": "Baltit fort on terraced hill",
+  "description": "Whitewashed fort on a hilltop surrounded by mountains.",
+  "caption_verbatim": "35. Baltit fort sitting on a steep terraced hill, and surrounded by mountain peaks.",
+  "place": "Baltit fort, Hunza",
+  "region": "GB – Hunza",
+  "building_type": "fort/palace",
+  "structural_system": "",
+  "materials": [],
+  "period": "conservation_works",
+  "image_type": "photo_colour",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dpc1579_p116_01",
+  "class": "architecture",
+  "title": "View from the dais, Baltit fort",
+  "description": "Carved timber arcade framing the Hunza valley, carpets on the floor.",
+  "caption_verbatim": "37. View from the dais into the Hunza valley.",
+  "place": "Baltit fort, Hunza",
+  "region": "GB – Hunza",
+  "building_type": "fort/palace",
+  "structural_system": "timber post-and-beam",
+  "materials": [
+   "timber"
+  ],
+  "period": "conservation_works",
+  "image_type": "photo_colour",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dpc1579_p116_02",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "dpc1579_p117_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "dpc1579_p117_02",
+  "class": "architecture",
+  "title": "Main tower of Altit fort",
+  "description": "Tall tower above stone walls and a timber ladder.",
+  "caption_verbatim": "39. The main tower of Altit fort, as accessed from the west.",
+  "place": "Altit fort, Hunza",
+  "region": "GB – Hunza",
+  "building_type": "fort/palace",
+  "structural_system": "timber-laced stone masonry",
+  "materials": [
+   "stone",
+   "timber"
+  ],
+  "period": "historic",
+  "image_type": "photo_colour",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dpc1579_p117_03",
+  "class": "architecture",
+  "title": "Corner tower of Altit fort",
+  "description": "Small tower with carved window frame above village rooftops.",
+  "caption_verbatim": "38. The small corner tower of Altit fort, above the village, with delicate woodcarvings on the window frame.",
+  "place": "Altit fort, Hunza",
+  "region": "GB – Hunza",
+  "building_type": "fort/palace",
+  "structural_system": "timber-laced stone masonry",
+  "materials": [
+   "stone",
+   "timber"
+  ],
+  "period": "historic",
+  "image_type": "photo_colour",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dpc1579_p118_01",
+  "class": "architecture",
+  "title": "Altit fort cliff and village",
+  "description": "Altit fort on a cliff with the village spread over the plateau.",
+  "caption_verbatim": "40. The vertical cliff of Altit fort seen from the riverside, with the village on the high plateau (see also pls. 10, 15).",
+  "place": "Altit, Hunza",
+  "region": "GB – Hunza",
+  "building_type": "fort/palace",
+  "structural_system": "",
+  "materials": [],
+  "period": "historic",
+  "image_type": "photo_colour",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dpc1579_p119_01",
+  "class": "architecture",
+  "title": "Amburiq mosque lantern",
+  "description": "Timber lantern with spire on the mosque roof.",
+  "caption_verbatim": "41-43. The restored Amburiq mosque near Shigar (see also fig. 293), with its small prayer hall and the Tibetan-type lantern and spire.",
+  "place": "Amburiq, Shigar",
+  "region": "GB – Baltistan",
+  "building_type": "mosque/khanqah",
+  "structural_system": "timber",
+  "materials": [
+   "timber"
+  ],
+  "period": "conservation_works",
+  "image_type": "photo_colour",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dpc1579_p119_02",
+  "class": "architecture",
+  "title": "Amburiq mosque prayer hall",
+  "description": "Interior with a single wrapped central column, timber ceiling and mihrab.",
+  "caption_verbatim": "41-43. The restored Amburiq mosque near Shigar (see also fig. 293), with its small prayer hall and the Tibetan-type lantern and spire.",
+  "place": "Amburiq, Shigar",
+  "region": "GB – Baltistan",
+  "building_type": "mosque/khanqah",
+  "structural_system": "timber post-and-beam",
+  "materials": [
+   "timber",
+   "plaster"
+  ],
+  "period": "conservation_works",
+  "image_type": "photo_colour",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dpc1579_p119_03",
+  "class": "architecture",
+  "title": "Amburiq mosque exterior",
+  "description": "Small mosque with timber walls, veranda and spired lantern.",
+  "caption_verbatim": "41-43. The restored Amburiq mosque near Shigar (see also fig. 293), with its small prayer hall and the Tibetan-type lantern and spire.",
+  "place": "Amburiq, Shigar",
+  "region": "GB – Baltistan",
+  "building_type": "mosque/khanqah",
+  "structural_system": "timber-laced stone masonry",
+  "materials": [
+   "timber",
+   "stone"
+  ],
+  "period": "conservation_works",
+  "image_type": "photo_colour",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dpc1579_p120_01",
+  "class": "architecture",
+  "title": "Khaplu fort front",
+  "description": "Front façade of the palace with timber balconies above whitewashed walls.",
+  "caption_verbatim": "44-46. The representative front side of Khaplu fort (see also pl. 96) in its present unrestored condition. Below, one of the elaborately carved lateral balconies (left), and the interior of the projecting room in the centre of the top floor, with typical ornamental ceiling.",
+  "place": "Khaplu, Baltistan",
+  "region": "GB – Baltistan",
+  "building_type": "fort/palace",
+  "structural_system": "timber-laced stone masonry",
+  "materials": [
+   "stone",
+   "timber"
+  ],
+  "period": "historic",
+  "image_type": "photo_colour",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dpc1579_p120_02",
+  "class": "architecture",
+  "title": "Khaplu fort top-floor room",
+  "description": "Interior of projecting room with lattice windows and ornamental ceiling.",
+  "caption_verbatim": "44-46. The representative front side of Khaplu fort (see also pl. 96) in its present unrestored condition. Below, one of the elaborately carved lateral balconies (left), and the interior of the projecting room in the centre of the top floor, with typical ornamental ceiling.",
+  "place": "Khaplu, Baltistan",
+  "region": "GB – Baltistan",
+  "building_type": "fort/palace",
+  "structural_system": "",
+  "materials": [
+   "timber"
+  ],
+  "period": "historic",
+  "image_type": "photo_colour",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dpc1579_p120_03",
+  "class": "architecture",
+  "title": "Khaplu fort carved balcony",
+  "description": "Carved timber balcony with arched openings.",
+  "caption_verbatim": "44-46. The representative front side of Khaplu fort (see also pl. 96) in its present unrestored condition. Below, one of the elaborately carved lateral balconies (left), and the interior of the projecting room in the centre of the top floor, with typical ornamental ceiling.",
+  "place": "Khaplu, Baltistan",
+  "region": "GB – Baltistan",
+  "building_type": "fort/palace",
+  "structural_system": "",
+  "materials": [
+   "timber"
+  ],
+  "period": "historic",
+  "image_type": "photo_colour",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dpc1579_p121_01",
+  "class": "architecture",
+  "title": "Chakchan mosque exterior and interior",
+  "description": "Plate crop of two photos: mosque exterior and a timber-columned interior.",
+  "caption_verbatim": "47, 48. Exterior and interior view of Chakchan mosque in Khaplu (see also fig. 148).",
+  "place": "Khaplu, Baltistan",
+  "region": "GB – Baltistan",
+  "building_type": "mosque/khanqah",
+  "structural_system": "",
+  "materials": [
+   "timber"
+  ],
+  "period": "historic",
+  "image_type": "photo_colour",
+  "confidence": "high",
+  "notes": "Crop contains two plates plus caption text."
+ },
+ {
+  "candidate_id": "dpc1579_p122_01",
+  "class": "architecture",
+  "title": "Tomb and shrine of Mir Aref, Tagas",
+  "description": "Timber shrine with spired lanterns, another shrine behind.",
+  "caption_verbatim": "49. Tomb and shrine of Mir Aref in Tagas (Baltistan), close to the khanqah of the same saint (fig. 133). In the background, the tomb and shrine of Mir Ishaq (fig. 132).",
+  "place": "Tagas, Baltistan",
+  "region": "GB – Baltistan",
+  "building_type": "mosque/khanqah",
+  "structural_system": "timber",
+  "materials": [
+   "timber",
+   "stone"
+  ],
+  "period": "historic",
+  "image_type": "photo_colour",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dpc1579_p123_01",
+  "class": "architecture",
+  "title": "Khanqah front, Sefarkhur",
+  "description": "Front side of a khanqah with timber-framed walls and veranda.",
+  "caption_verbatim": "50-52. Courtyard of the khanqah in Sefarkhur, Churga (near Shigar), with its large maple tree. Below, the ornamented entrance door and the front side.",
+  "place": "Sefarkhur, Churga (near Shigar)",
+  "region": "GB – Baltistan",
+  "building_type": "mosque/khanqah",
+  "structural_system": "timber-laced stone masonry",
+  "materials": [
+   "timber",
+   "stone"
+  ],
+  "period": "historic",
+  "image_type": "photo_colour",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dpc1579_p123_02",
+  "class": "architecture",
+  "title": "Khanqah entrance door, Sefarkhur",
+  "description": "Ornamented timber doorframe set in a stone wall.",
+  "caption_verbatim": "50-52. Courtyard of the khanqah in Sefarkhur, Churga (near Shigar), with its large maple tree. Below, the ornamented entrance door and the front side.",
+  "place": "Sefarkhur, Churga (near Shigar)",
+  "region": "GB – Baltistan",
+  "building_type": "mosque/khanqah",
+  "structural_system": "",
+  "materials": [
+   "timber",
+   "stone"
+  ],
+  "period": "historic",
+  "image_type": "photo_colour",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dpc1579_p123_03",
+  "class": "architecture",
+  "title": "Khanqah courtyard, Sefarkhur",
+  "description": "Courtyard veranda with timber posts and a large tree.",
+  "caption_verbatim": "50-52. Courtyard of the khanqah in Sefarkhur, Churga (near Shigar), with its large maple tree. Below, the ornamented entrance door and the front side.",
+  "place": "Sefarkhur, Churga (near Shigar)",
+  "region": "GB – Baltistan",
+  "building_type": "mosque/khanqah",
+  "structural_system": "timber post-and-beam",
+  "materials": [
+   "timber"
+  ],
+  "period": "historic",
+  "image_type": "photo_colour",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dpc1579_p124_01",
+  "class": "architecture",
+  "title": "Sayyed Mohammad astana interior, Khaplu",
+  "description": "Richly carved timber interior with lattice screens and doors.",
+  "caption_verbatim": "53. Interior of the Sayyed Mohammad astana in Khaplu.",
+  "place": "Khaplu, Baltistan",
+  "region": "GB – Baltistan",
+  "building_type": "mosque/khanqah",
+  "structural_system": "",
+  "materials": [
+   "timber"
+  ],
+  "period": "historic",
+  "image_type": "photo_colour",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dpc1579_p124_02",
+  "class": "architecture",
+  "title": "Khanqah interior, Kiris",
+  "description": "Hypostyle hall with many timber columns and beamed ceiling.",
+  "caption_verbatim": "54. Interior of the khanqah in Kiris (Baltisan).",
+  "place": "Kiris, Baltistan",
+  "region": "GB – Baltistan",
+  "building_type": "mosque/khanqah",
+  "structural_system": "timber post-and-beam",
+  "materials": [
+   "timber"
+  ],
+  "period": "historic",
+  "image_type": "photo_colour",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dpc1579_p125_01",
+  "class": "architecture",
+  "title": "Shigar fort entrance",
+  "description": "Restored entrance with carved projecting beam and timber upper floor.",
+  "caption_verbatim": "55. The restored entrance to the Shigar fort/palace with an ornamental frieze along the projecting beam of the upper floor.",
+  "place": "Shigar, Baltistan",
+  "region": "GB – Baltistan",
+  "building_type": "fort/palace",
+  "structural_system": "timber-laced stone masonry",
+  "materials": [
+   "timber",
+   "stone"
+  ],
+  "period": "conservation_works",
+  "image_type": "photo_colour",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dpc1579_p125_02",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "dpc1579_p126_01",
+  "class": "architecture",
+  "title": "Shigar fort frieze detail (1)",
+  "description": "Carved floral panel on a timber beam.",
+  "caption_verbatim": "57, 58. Details of the ornamental frieze on the projecting beam in pl. 55.",
+  "place": "Shigar, Baltistan",
+  "region": "GB – Baltistan",
+  "building_type": "fort/palace",
+  "structural_system": "",
+  "materials": [
+   "timber"
+  ],
+  "period": "historic",
+  "image_type": "photo_colour",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dpc1579_p126_02",
+  "class": "architecture",
+  "title": "Shigar fort frieze detail (2)",
+  "description": "Carved floral motif on a timber beam with remnant paint.",
+  "caption_verbatim": "57, 58. Details of the ornamental frieze on the projecting beam in pl. 55.",
+  "place": "Shigar, Baltistan",
+  "region": "GB – Baltistan",
+  "building_type": "fort/palace",
+  "structural_system": "",
+  "materials": [
+   "timber"
+  ],
+  "period": "historic",
+  "image_type": "photo_colour",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dpc1579_p126_03",
+  "class": "architecture",
+  "title": "Shigar fort/palace from river",
+  "description": "Restored palace and Old House beyond a river.",
+  "caption_verbatim": "56. The restored Shigar fort/palace and the Old House as seen from the river.",
+  "place": "Shigar, Baltistan",
+  "region": "GB – Baltistan",
+  "building_type": "fort/palace",
+  "structural_system": "",
+  "materials": [],
+  "period": "conservation_works",
+  "image_type": "photo_colour",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dpc1579_p127_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "dpc1579_p128_01",
+  "class": "architecture",
+  "title": "Shigar settlement from the cliff",
+  "description": "View down onto houses among trees around the restored fort complex.",
+  "caption_verbatim": "59. View from the cliff of the restored Shigar fort/palace complex and the surrounding settlement.",
+  "place": "Shigar, Baltistan",
+  "region": "GB – Baltistan",
+  "building_type": "settlement",
+  "structural_system": "",
+  "materials": [],
+  "period": "conservation_works",
+  "image_type": "photo_colour",
+  "confidence": "medium",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dpc1579_p129_01",
+  "class": "architecture",
+  "title": "Khaplu palace door carving",
+  "description": "Close-up of a carved circular rosette on a timber door.",
+  "caption_verbatim": "61. Woodcarving detail from a door in Khaplu palace.",
+  "place": "Khaplu, Baltistan",
+  "region": "GB – Baltistan",
+  "building_type": "fort/palace",
+  "structural_system": "",
+  "materials": [
+   "timber"
+  ],
+  "period": "historic",
+  "image_type": "photo_colour",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dpc1579_p129_02",
+  "class": "architecture",
+  "title": "Khilingrong mosque door frame",
+  "description": "Carved timber doorframe around a plain door.",
+  "caption_verbatim": "62. The carved door frame of Khilingrong mosque.",
+  "place": "Shigar, Baltistan",
+  "region": "GB – Baltistan",
+  "building_type": "mosque/khanqah",
+  "structural_system": "",
+  "materials": [
+   "timber"
+  ],
+  "period": "historic",
+  "image_type": "photo_colour",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dpc1579_p129_03",
+  "class": "architecture",
+  "title": "Khilingrong mosque",
+  "description": "Restored two-storey mosque with veranda and spired lantern.",
+  "caption_verbatim": "60. The restored double-storey Khilingrong mosque near Shigar fort.",
+  "place": "Shigar, Baltistan",
+  "region": "GB – Baltistan",
+  "building_type": "mosque/khanqah",
+  "structural_system": "timber-laced stone masonry",
+  "materials": [
+   "timber",
+   "stone"
+  ],
+  "period": "conservation_works",
+  "image_type": "photo_colour",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dpc1579_p131_01",
+  "class": "construction",
+  "title": "Elevation of timber-laced wall",
+  "description": "Line drawing of a two-storey wall showing stone courses with horizontal timbers and corner cribbage.",
+  "caption_verbatim": "",
+  "place": "",
+  "region": "GB – Baltistan",
+  "building_type": "n/a",
+  "structural_system": "timber-laced stone masonry",
+  "materials": [
+   "stone",
+   "timber"
+  ],
+  "period": "traditional",
+  "image_type": "elevation",
+  "confidence": "medium",
+  "notes": "No caption in manifest; structural chapter."
+ },
+ {
+  "candidate_id": "dpc1579_p132_01",
+  "class": "construction",
+  "title": "Cribbage corner cage",
+  "description": "Axonometric of timber cribbage at a wall corner with horizontal cators.",
+  "caption_verbatim": "Fig. . Schematic drawing of the ‘cribbage’ cage in the wall corners, as well as the horizontal ‘cators’ to be filled with rubble stone and mud, and plastered on the elevations.",
+  "place": "",
+  "region": "GB – general",
+  "building_type": "n/a",
+  "structural_system": "timber-laced stone masonry",
+  "materials": [
+   "timber",
+   "stone",
+   "mud"
+  ],
+  "period": "traditional",
+  "image_type": "diagram",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dpc1579_p134_01",
+  "class": "architecture",
+  "title": "Carved post, Altit fort",
+  "description": "Interior with a carved timber post supporting roof beams.",
+  "caption_verbatim": "Fig. . Elaborately carved post in Altit fort (see also figs. , ).",
+  "place": "Altit fort, Hunza",
+  "region": "GB – Hunza",
+  "building_type": "fort/palace",
+  "structural_system": "timber post-and-beam",
+  "materials": [
+   "timber"
+  ],
+  "period": "historic",
+  "image_type": "photo_bw",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dpc1579_p135_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "dpc1579_p136_01",
+  "class": "architecture",
+  "title": "Carved balcony, Baltit fort (1)",
+  "description": "Carved timber balcony with latticework windows.",
+  "caption_verbatim": "Fig. . Ornamental woodcarving on a balcony in Baltit fort (Hunza).",
+  "place": "Baltit fort, Hunza",
+  "region": "GB – Hunza",
+  "building_type": "fort/palace",
+  "structural_system": "",
+  "materials": [
+   "timber"
+  ],
+  "period": "historic",
+  "image_type": "photo_bw",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dpc1579_p136_02",
+  "class": "architecture",
+  "title": "Carved balcony, Baltit fort (2)",
+  "description": "Projecting timber balcony with open latticework.",
+  "caption_verbatim": "Fig. . Ornamental woodcarving on a balcony in Baltit fort (Hunza).",
+  "place": "Baltit fort, Hunza",
+  "region": "GB – Hunza",
+  "building_type": "fort/palace",
+  "structural_system": "",
+  "materials": [
+   "timber"
+  ],
+  "period": "historic",
+  "image_type": "photo_bw",
+  "confidence": "medium",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dpc1579_p137_01",
+  "class": "architecture",
+  "title": "Royal reception hall, Uyum Nager (1)",
+  "description": "Carved timber portico with lattice screens; a man stands at the entrance.",
+  "caption_verbatim": "Fig. . Royal reception hall in Uyum Nager (late th century).",
+  "place": "Uyum Nager",
+  "region": "GB – Nager",
+  "building_type": "fort/palace",
+  "structural_system": "timber post-and-beam",
+  "materials": [
+   "timber"
+  ],
+  "period": "historic",
+  "image_type": "photo_bw",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dpc1579_p137_02",
+  "class": "architecture",
+  "title": "Royal reception hall, Uyum Nager (2)",
+  "description": "Timber arcade with carved arches.",
+  "caption_verbatim": "Fig. . Royal reception hall in Uyum Nager (late th century).",
+  "place": "Uyum Nager",
+  "region": "GB – Nager",
+  "building_type": "fort/palace",
+  "structural_system": "timber post-and-beam",
+  "materials": [
+   "timber"
+  ],
+  "period": "historic",
+  "image_type": "photo_bw",
+  "confidence": "medium",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dpc1579_p138_01",
+  "class": "architecture",
+  "title": "Ghulwating mosque, Baltit",
+  "description": "Mosque with carved timber arcades on two sides under a flat roof.",
+  "caption_verbatim": "Fig. .Ghulwating mosque in Baltit (Hunza) with two arcades.",
+  "place": "Baltit, Hunza",
+  "region": "GB – Hunza",
+  "building_type": "mosque/khanqah",
+  "structural_system": "timber post-and-beam",
+  "materials": [
+   "timber",
+   "stone"
+  ],
+  "period": "historic",
+  "image_type": "photo_bw",
+  "confidence": "medium",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dpc1579_p138_02",
+  "class": "architecture",
+  "title": "Carved timber wall panels",
+  "description": "Façade of carved timber panels around an opening.",
+  "caption_verbatim": "",
+  "place": "",
+  "region": "GB – Hunza",
+  "building_type": "n/a",
+  "structural_system": "",
+  "materials": [
+   "timber"
+  ],
+  "period": "historic",
+  "image_type": "photo_bw",
+  "confidence": "low",
+  "notes": "Woodcarving chapter, Hunza/Nager."
+ },
+ {
+  "candidate_id": "dpc1579_p138_03",
+  "class": "architecture",
+  "title": "Voluted capital",
+  "description": "Carved timber capital with volutes on a post.",
+  "caption_verbatim": "",
+  "place": "",
+  "region": "GB – Hunza",
+  "building_type": "n/a",
+  "structural_system": "timber post-and-beam",
+  "materials": [
+   "timber"
+  ],
+  "period": "historic",
+  "image_type": "photo_bw",
+  "confidence": "low",
+  "notes": "Probably the voluted capitals in Baltit fort mentioned on p.144."
+ },
+ {
+  "candidate_id": "dpc1579_p139_01",
+  "class": "architecture",
+  "title": "Shah Ghazanfar mosque (1)",
+  "description": "Small timber-framed mosque on a stone plinth with veranda.",
+  "caption_verbatim": "Fig. . Shah Ghazanfar mosque in Baltit (Hunza).",
+  "place": "Baltit, Hunza",
+  "region": "GB – Hunza",
+  "building_type": "mosque/khanqah",
+  "structural_system": "timber-laced stone masonry",
+  "materials": [
+   "timber",
+   "stone"
+  ],
+  "period": "historic",
+  "image_type": "photo_bw",
+  "confidence": "medium",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dpc1579_p139_02",
+  "class": "architecture",
+  "title": "Shah Ghazanfar mosque (2)",
+  "description": "Mosque with timber veranda among trees.",
+  "caption_verbatim": "Fig. . Shah Ghazanfar mosque in Baltit (Hunza).",
+  "place": "Baltit, Hunza",
+  "region": "GB – Hunza",
+  "building_type": "mosque/khanqah",
+  "structural_system": "",
+  "materials": [
+   "timber"
+  ],
+  "period": "historic",
+  "image_type": "photo_bw",
+  "confidence": "low",
+  "notes": "May be a different mosque."
+ },
+ {
+  "candidate_id": "dpc1579_p140_01",
+  "class": "architecture",
+  "title": "Imambarha lantern ceiling",
+  "description": "Octagonal lantern ceiling with painted and carved geometric patterns.",
+  "caption_verbatim": "",
+  "place": "",
+  "region": "GB – Nager",
+  "building_type": "mosque/khanqah",
+  "structural_system": "",
+  "materials": [
+   "timber"
+  ],
+  "period": "historic",
+  "image_type": "photo_bw",
+  "confidence": "medium",
+  "notes": "Text on imambarhas in Nager."
+ },
+ {
+  "candidate_id": "dpc1579_p140_02",
+  "class": "architecture",
+  "title": "Imambarha front, Nager",
+  "description": "Building with arched openings and a central lantern.",
+  "caption_verbatim": "",
+  "place": "",
+  "region": "GB – Nager",
+  "building_type": "mosque/khanqah",
+  "structural_system": "",
+  "materials": [],
+  "period": "modern",
+  "image_type": "photo_bw",
+  "confidence": "medium",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dpc1579_p141_01",
+  "class": "architecture",
+  "title": "Carved portal, Nager",
+  "description": "Ornately carved timber door with panelled leaves.",
+  "caption_verbatim": "",
+  "place": "",
+  "region": "GB – Nager",
+  "building_type": "mosque/khanqah",
+  "structural_system": "",
+  "materials": [
+   "timber"
+  ],
+  "period": "historic",
+  "image_type": "photo_bw",
+  "confidence": "medium",
+  "notes": "Text on imambarha doors in Nager (incl. Sumaiyar-Raisman)."
+ },
+ {
+  "candidate_id": "dpc1579_p141_02",
+  "class": "architecture",
+  "title": "Carved imambarha door, Nager",
+  "description": "Ornately carved timber door with panelled leaves.",
+  "caption_verbatim": "",
+  "place": "",
+  "region": "GB – Nager",
+  "building_type": "mosque/khanqah",
+  "structural_system": "",
+  "materials": [
+   "timber"
+  ],
+  "period": "historic",
+  "image_type": "photo_bw",
+  "confidence": "medium",
+  "notes": "Text on imambarha doors in Nager (incl. Sumaiyar-Raisman)."
+ },
+ {
+  "candidate_id": "dpc1579_p141_03",
+  "class": "architecture",
+  "title": "Carved assembly-hall door, Nager",
+  "description": "Ornately carved timber door with panelled leaves.",
+  "caption_verbatim": "",
+  "place": "",
+  "region": "GB – Nager",
+  "building_type": "mosque/khanqah",
+  "structural_system": "",
+  "materials": [
+   "timber"
+  ],
+  "period": "historic",
+  "image_type": "photo_bw",
+  "confidence": "medium",
+  "notes": "Text on imambarha doors in Nager (incl. Sumaiyar-Raisman)."
+ },
+ {
+  "candidate_id": "dpc1579_p142_01",
+  "class": "architecture",
+  "title": "Astana window frames, Khanabad",
+  "description": "Carved timber window frames and lattice on a shrine.",
+  "caption_verbatim": "Fig. . Carved door frame in the astana of Sayyed Shah Wali in Khanabad (Hunza).",
+  "place": "Khanabad, Hunza",
+  "region": "GB – Hunza",
+  "building_type": "mosque/khanqah",
+  "structural_system": "",
+  "materials": [
+   "timber"
+  ],
+  "period": "historic",
+  "image_type": "photo_bw",
+  "confidence": "medium",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dpc1579_p142_02",
+  "class": "architecture",
+  "title": "Voluted capitals",
+  "description": "Carved timber capitals with volute scrolls under beams.",
+  "caption_verbatim": "",
+  "place": "",
+  "region": "GB – Hunza",
+  "building_type": "n/a",
+  "structural_system": "timber post-and-beam",
+  "materials": [
+   "timber"
+  ],
+  "period": "historic",
+  "image_type": "photo_bw",
+  "confidence": "low",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dpc1579_p142_03",
+  "class": "architecture",
+  "title": "Carved door frame, Khanabad astana",
+  "description": "Carved timber door frame set in rubble stone wall.",
+  "caption_verbatim": "Fig. . Carved door frame in the astana of Sayyed Shah Wali in Khanabad (Hunza).",
+  "place": "Khanabad, Hunza",
+  "region": "GB – Hunza",
+  "building_type": "mosque/khanqah",
+  "structural_system": "timber-laced stone masonry",
+  "materials": [
+   "timber",
+   "stone"
+  ],
+  "period": "historic",
+  "image_type": "photo_bw",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dpc1579_p143_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "dpc1579_p143_02",
+  "class": "architecture",
+  "title": "Carved interlace band",
+  "description": "Carved timber band of interlaced circles.",
+  "caption_verbatim": "",
+  "place": "",
+  "region": "GB – Hunza",
+  "building_type": "n/a",
+  "structural_system": "",
+  "materials": [
+   "timber"
+  ],
+  "period": "historic",
+  "image_type": "photo_bw",
+  "confidence": "low",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dpc1579_p144_01",
+  "class": "architecture",
+  "title": "Carved balustrade",
+  "description": "Carved timber balustrade or rail.",
+  "caption_verbatim": "Fig. . Paisley-motifs in Altit fort. Fig. . Voluted capitals in Baltit fort. Fig. .Balustrade with floral ornamentation in a private home in Baltit. Fig. . Seven-petalled rosettes in a mosque in Ganish. Fig. . Woodcarvings showing the turiangkishe phiti motif (lower right panel) and niches in Rupikuts mosque in Ganish.",
+  "place": "Hunza (Altit, Baltit, Ganish)",
+  "region": "GB – Hunza",
+  "building_type": "n/a",
+  "structural_system": "",
+  "materials": [
+   "timber"
+  ],
+  "period": "historic",
+  "image_type": "photo_bw",
+  "confidence": "medium",
+  "notes": "Caption block covers five figures; individual matching uncertain."
+ },
+ {
+  "candidate_id": "dpc1579_p144_02",
+  "class": "architecture",
+  "title": "Voluted capitals",
+  "description": "Carved bracket/capital with volute scrolls.",
+  "caption_verbatim": "Fig. . Paisley-motifs in Altit fort. Fig. . Voluted capitals in Baltit fort. Fig. .Balustrade with floral ornamentation in a private home in Baltit. Fig. . Seven-petalled rosettes in a mosque in Ganish. Fig. . Woodcarvings showing the turiangkishe phiti motif (lower right panel) and niches in Rupikuts mosque in Ganish.",
+  "place": "Hunza (Altit, Baltit, Ganish)",
+  "region": "GB – Hunza",
+  "building_type": "n/a",
+  "structural_system": "",
+  "materials": [
+   "timber"
+  ],
+  "period": "historic",
+  "image_type": "photo_bw",
+  "confidence": "medium",
+  "notes": "Caption block covers five figures; individual matching uncertain."
+ },
+ {
+  "candidate_id": "dpc1579_p144_03",
+  "class": "architecture",
+  "title": "Carved panels with niches",
+  "description": "Carved panelled woodwork with arched niches and rosettes.",
+  "caption_verbatim": "Fig. . Paisley-motifs in Altit fort. Fig. . Voluted capitals in Baltit fort. Fig. .Balustrade with floral ornamentation in a private home in Baltit. Fig. . Seven-petalled rosettes in a mosque in Ganish. Fig. . Woodcarvings showing the turiangkishe phiti motif (lower right panel) and niches in Rupikuts mosque in Ganish.",
+  "place": "Hunza (Altit, Baltit, Ganish)",
+  "region": "GB – Hunza",
+  "building_type": "n/a",
+  "structural_system": "",
+  "materials": [
+   "timber"
+  ],
+  "period": "historic",
+  "image_type": "photo_bw",
+  "confidence": "medium",
+  "notes": "Caption block covers five figures; individual matching uncertain."
+ },
+ {
+  "candidate_id": "dpc1579_p144_04",
+  "class": "architecture",
+  "title": "Seven-petalled rosettes",
+  "description": "Carved panels of rosettes.",
+  "caption_verbatim": "Fig. . Paisley-motifs in Altit fort. Fig. . Voluted capitals in Baltit fort. Fig. .Balustrade with floral ornamentation in a private home in Baltit. Fig. . Seven-petalled rosettes in a mosque in Ganish. Fig. . Woodcarvings showing the turiangkishe phiti motif (lower right panel) and niches in Rupikuts mosque in Ganish.",
+  "place": "Hunza (Altit, Baltit, Ganish)",
+  "region": "GB – Hunza",
+  "building_type": "n/a",
+  "structural_system": "",
+  "materials": [
+   "timber"
+  ],
+  "period": "historic",
+  "image_type": "photo_bw",
+  "confidence": "medium",
+  "notes": "Caption block covers five figures; individual matching uncertain."
+ },
+ {
+  "candidate_id": "dpc1579_p144_05",
+  "class": "architecture",
+  "title": "Paisley motifs",
+  "description": "Densely carved paisley and geometric ornament.",
+  "caption_verbatim": "Fig. . Paisley-motifs in Altit fort. Fig. . Voluted capitals in Baltit fort. Fig. .Balustrade with floral ornamentation in a private home in Baltit. Fig. . Seven-petalled rosettes in a mosque in Ganish. Fig. . Woodcarvings showing the turiangkishe phiti motif (lower right panel) and niches in Rupikuts mosque in Ganish.",
+  "place": "Hunza (Altit, Baltit, Ganish)",
+  "region": "GB – Hunza",
+  "building_type": "n/a",
+  "structural_system": "",
+  "materials": [
+   "timber"
+  ],
+  "period": "historic",
+  "image_type": "photo_bw",
+  "confidence": "medium",
+  "notes": "Caption block covers five figures; individual matching uncertain."
+ },
+ {
+  "candidate_id": "dpc1579_p145_01",
+  "class": "architecture",
+  "title": "Geometric patterns, Ghulwating mosque",
+  "description": "Carved timber bands with geometric patterns.",
+  "caption_verbatim": "Fig. 123. Geometric patterns on the façade of Ghulwating mosque in Baltit (fig. 105).",
+  "place": "Baltit, Hunza",
+  "region": "GB – Hunza",
+  "building_type": "mosque/khanqah",
+  "structural_system": "",
+  "materials": [
+   "timber"
+  ],
+  "period": "historic",
+  "image_type": "photo_bw",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dpc1579_p146_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "dpc1579_p146_02",
+  "class": "architecture",
+  "title": "Geometric carving",
+  "description": "Carved timber panel with star and triangle pattern.",
+  "caption_verbatim": "",
+  "place": "",
+  "region": "GB – Hunza",
+  "building_type": "n/a",
+  "structural_system": "",
+  "materials": [
+   "timber"
+  ],
+  "period": "historic",
+  "image_type": "photo_bw",
+  "confidence": "low",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dpc1579_p146_03",
+  "class": "architecture",
+  "title": "Mosque façade with arcade",
+  "description": "Mosque front with carved arched openings and posts.",
+  "caption_verbatim": "",
+  "place": "",
+  "region": "GB – Hunza",
+  "building_type": "mosque/khanqah",
+  "structural_system": "timber post-and-beam",
+  "materials": [
+   "timber"
+  ],
+  "period": "historic",
+  "image_type": "photo_bw",
+  "confidence": "medium",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dpc1579_p146_04",
+  "class": "architecture",
+  "title": "Meander carving",
+  "description": "Carved timber band with meander/swastika-like pattern.",
+  "caption_verbatim": "",
+  "place": "",
+  "region": "GB – Hunza",
+  "building_type": "n/a",
+  "structural_system": "",
+  "materials": [
+   "timber"
+  ],
+  "period": "historic",
+  "image_type": "photo_bw",
+  "confidence": "low",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dpc1579_p147_01",
+  "class": "architecture",
+  "title": "Bow and arrow motif, Ganish",
+  "description": "Carved timber band with openwork bow-and-arrow motif.",
+  "caption_verbatim": "Fig. 129. Bow and arrow motif on Mamurokuts mosque in Ganish.",
+  "place": "Ganish, Hunza",
+  "region": "GB – Hunza",
+  "building_type": "mosque/khanqah",
+  "structural_system": "",
+  "materials": [
+   "timber"
+  ],
+  "period": "historic",
+  "image_type": "photo_bw",
+  "confidence": "medium",
+  "notes": "Thumbnail-caption pairing with p147_02 may be swapped."
+ },
+ {
+  "candidate_id": "dpc1579_p147_02",
+  "class": "architecture",
+  "title": "Affronted fishes motif",
+  "description": "Carved timber board with stylised fish motif.",
+  "caption_verbatim": "Fig. 128. Carved motif of affronted fishes with snakes in Ghulwating mosque in Baltit-Diramishal.",
+  "place": "Baltit, Hunza",
+  "region": "GB – Hunza",
+  "building_type": "mosque/khanqah",
+  "structural_system": "",
+  "materials": [
+   "timber"
+  ],
+  "period": "historic",
+  "image_type": "photo_bw",
+  "confidence": "medium",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dpc1579_p148_01",
+  "class": "architecture",
+  "title": "Pyramidal spire, Baltit fort",
+  "description": "Roof pavilion with pyramidal spire.",
+  "caption_verbatim": "Fig. 130. Pyramidal spire on the roof of Baltit fort showing eastern influence (see also figs. 185, 201).",
+  "place": "Baltit fort, Hunza",
+  "region": "GB – Hunza",
+  "building_type": "fort/palace",
+  "structural_system": "",
+  "materials": [
+   "timber"
+  ],
+  "period": "conservation_works",
+  "image_type": "photo_bw",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dpc1579_p150_01",
+  "class": "reject_offregion"
+ },
+ {
+  "candidate_id": "dpc1579_p151_01",
+  "class": "architecture",
+  "title": "Shrine of Mir Ishaq, Tagas",
+  "description": "Two-storey timber shrine with spired lantern and carved panels.",
+  "caption_verbatim": "",
+  "place": "Tagas, Baltistan",
+  "region": "GB – Baltistan",
+  "building_type": "mosque/khanqah",
+  "structural_system": "timber-laced stone masonry",
+  "materials": [
+   "timber",
+   "stone"
+  ],
+  "period": "historic",
+  "image_type": "photo_bw",
+  "confidence": "medium",
+  "notes": "Fig. 132 per cross-reference in pl. 49 caption."
+ },
+ {
+  "candidate_id": "dpc1579_p152_01",
+  "class": "architecture",
+  "title": "Khanqah and tombs, Tagas",
+  "description": "Khanqah and two spired tomb structures.",
+  "caption_verbatim": "Fig. 133. The khanqah and two tombs of saints in Tagas (pl. 49).",
+  "place": "Tagas, Baltistan",
+  "region": "GB – Baltistan",
+  "building_type": "mosque/khanqah",
+  "structural_system": "",
+  "materials": [
+   "timber",
+   "stone"
+  ],
+  "period": "historic",
+  "image_type": "photo_bw",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dpc1579_p152_02",
+  "class": "architecture",
+  "title": "Plan of khanqah",
+  "description": "Ground plan of a khanqah hall with a column grid and adjacent tombs.",
+  "caption_verbatim": "",
+  "place": "Tagas, Baltistan (probable)",
+  "region": "GB – Baltistan",
+  "building_type": "mosque/khanqah",
+  "structural_system": "",
+  "materials": [],
+  "period": "historic",
+  "image_type": "plan",
+  "confidence": "medium",
+  "notes": "Fig. 134 uncaptioned in manifest; likely plan of Tagas khanqah complex."
+ },
+ {
+  "candidate_id": "dpc1579_p153_01",
+  "class": "architecture",
+  "title": "Winged bells, Mir Ishaq shrine",
+  "description": "Carved timber pendant \"bells\" at the eaves.",
+  "caption_verbatim": "Fig. 136. The winged wooden ‘bells’ on the shrine of Mir Ishaq in Tagas.",
+  "place": "Tagas, Baltistan",
+  "region": "GB – Baltistan",
+  "building_type": "mosque/khanqah",
+  "structural_system": "",
+  "materials": [
+   "timber"
+  ],
+  "period": "historic",
+  "image_type": "photo_bw",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dpc1579_p153_02",
+  "class": "architecture",
+  "title": "Spire and qubbah, Mir Ishaq shrine",
+  "description": "Spire with projecting arms on the shrine roof.",
+  "caption_verbatim": "Fig. 135. The spire and qubbah of the shrine of Mir Ishaq in Tagas.",
+  "place": "Tagas, Baltistan",
+  "region": "GB – Baltistan",
+  "building_type": "mosque/khanqah",
+  "structural_system": "",
+  "materials": [
+   "timber"
+  ],
+  "period": "historic",
+  "image_type": "photo_bw",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dpc1579_p154_01",
+  "class": "architecture",
+  "title": "Khanqah hall interior, Khaplu",
+  "description": "Hypostyle hall with timber columns.",
+  "caption_verbatim": "Fig. 137. Interior hall of the khanqah in Khaplu.",
+  "place": "Khaplu, Baltistan",
+  "region": "GB – Baltistan",
+  "building_type": "mosque/khanqah",
+  "structural_system": "timber post-and-beam",
+  "materials": [
+   "timber"
+  ],
+  "period": "historic",
+  "image_type": "photo_bw",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dpc1579_p155_01",
+  "class": "architecture",
+  "title": "Khanqah of Shigar",
+  "description": "Timber-framed khanqah with veranda.",
+  "caption_verbatim": "Fig. 138. The khanqah of Shigar.",
+  "place": "Shigar, Baltistan",
+  "region": "GB – Baltistan",
+  "building_type": "mosque/khanqah",
+  "structural_system": "",
+  "materials": [
+   "timber"
+  ],
+  "period": "historic",
+  "image_type": "photo_bw",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dpc1579_p156_01",
+  "class": "architecture",
+  "title": "Mosque in Paroa, 1914",
+  "description": "Historic photo of a timber mosque with surrounding veranda.",
+  "caption_verbatim": "Fig. 140. The mosque in Paroa in 1914 (from Dainelli 1924, pl. LIV).",
+  "place": "Paroa, near Tagas",
+  "region": "GB – Baltistan",
+  "building_type": "mosque/khanqah",
+  "structural_system": "",
+  "materials": [
+   "timber"
+  ],
+  "period": "historic",
+  "image_type": "photo_bw",
+  "confidence": "high",
+  "notes": "Caption read from crop."
+ },
+ {
+  "candidate_id": "dpc1579_p156_02",
+  "class": "architecture",
+  "title": "Timber mosque with veranda",
+  "description": "Mosque with surrounding veranda and lantern above a stone base, in snow.",
+  "caption_verbatim": "",
+  "place": "",
+  "region": "GB – Baltistan",
+  "building_type": "mosque/khanqah",
+  "structural_system": "",
+  "materials": [
+   "timber",
+   "stone"
+  ],
+  "period": "historic",
+  "image_type": "photo_bw",
+  "confidence": "low",
+  "notes": "Possibly fig. 139, mosque in Skardu fort."
+ },
+ {
+  "candidate_id": "dpc1579_p156_03",
+  "class": "architecture",
+  "title": "Dilapidated timber-laced mosque",
+  "description": "Ruined mosque with timber frame and stone-and-timber banded walls.",
+  "caption_verbatim": "",
+  "place": "",
+  "region": "GB – Baltistan",
+  "building_type": "mosque/khanqah",
+  "structural_system": "timber-laced stone masonry",
+  "materials": [
+   "timber",
+   "stone"
+  ],
+  "period": "historic",
+  "image_type": "photo_bw",
+  "confidence": "low",
+  "notes": "Uncaptioned; Baltistan chapter."
+ },
+ {
+  "candidate_id": "dpc1579_p157_01",
+  "class": "reject_offregion"
+ },
+ {
+  "candidate_id": "dpc1579_p158_01",
+  "class": "architecture",
+  "title": "Dilapidated mosque among trees",
+  "description": "Mosque with collapsing roof and lantern behind trees.",
+  "caption_verbatim": "",
+  "place": "",
+  "region": "GB – Baltistan",
+  "building_type": "mosque/khanqah",
+  "structural_system": "",
+  "materials": [
+   "timber"
+  ],
+  "period": "historic",
+  "image_type": "photo_bw",
+  "confidence": "low",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dpc1579_p158_02",
+  "class": "architecture",
+  "title": "Astana of Mir Mukhtar, Kiris",
+  "description": "Dilapidated shrine with tall lantern drum.",
+  "caption_verbatim": "Fig. 144. The dilapidated astana of Mir Mukhtar in Kiris before its restoration (from Dani 1989b, pl. XXIX a).",
+  "place": "Kiris, Baltistan",
+  "region": "GB – Baltistan",
+  "building_type": "mosque/khanqah",
+  "structural_system": "",
+  "materials": [
+   "timber"
+  ],
+  "period": "historic",
+  "image_type": "photo_bw",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dpc1579_p158_03",
+  "class": "architecture",
+  "title": "Astana in Khaplu before restoration",
+  "description": "Dilapidated shrine with veranda and chaman drum.",
+  "caption_verbatim": "Fig. 145. The dilapidated astana in Khaplu before restoration.",
+  "place": "Khaplu, Baltistan",
+  "region": "GB – Baltistan",
+  "building_type": "mosque/khanqah",
+  "structural_system": "",
+  "materials": [
+   "timber",
+   "stone"
+  ],
+  "period": "historic",
+  "image_type": "photo_bw",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dpc1579_p159_01",
+  "class": "architecture",
+  "title": "Frieze inside Chakchan mosque",
+  "description": "Carved timber frieze bands.",
+  "caption_verbatim": "Fig. 148. The frieze inside Chakchan mosque (pl. 48).",
+  "place": "Khaplu, Baltistan",
+  "region": "GB – Baltistan",
+  "building_type": "mosque/khanqah",
+  "structural_system": "",
+  "materials": [
+   "timber"
+  ],
+  "period": "historic",
+  "image_type": "photo_bw",
+  "confidence": "medium",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dpc1579_p159_02",
+  "class": "architecture",
+  "title": "Frieze on front of Chakchan mosque",
+  "description": "Carved timber frieze around a window.",
+  "caption_verbatim": "Fig. 147. The frieze on the front of Chakchan mosque in Khaplu.",
+  "place": "Khaplu, Baltistan",
+  "region": "GB – Baltistan",
+  "building_type": "mosque/khanqah",
+  "structural_system": "",
+  "materials": [
+   "timber"
+  ],
+  "period": "historic",
+  "image_type": "photo_bw",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dpc1579_p159_03",
+  "class": "architecture",
+  "title": "Window of Khilingrong mosque",
+  "description": "Carved timber window frame.",
+  "caption_verbatim": "",
+  "place": "Shigar, Baltistan",
+  "region": "GB – Baltistan",
+  "building_type": "mosque/khanqah",
+  "structural_system": "",
+  "materials": [
+   "timber"
+  ],
+  "period": "historic",
+  "image_type": "photo_bw",
+  "confidence": "medium",
+  "notes": "Fig. 146 \"A window of Khilingrong mosque\" printed on adjacent crop."
+ },
+ {
+  "candidate_id": "dpc1579_p160_01",
+  "class": "architecture",
+  "title": "Shigar palace entrance door frame",
+  "description": "Carved door frame with people standing in it.",
+  "caption_verbatim": "Fig. 149. The old frame of the entrance door (now moved back to its original position on the ground floor), and the corbelled cornice on the upper east elevation of Shigar palace (see also figs. 150-152, 219).",
+  "place": "Shigar, Baltistan",
+  "region": "GB – Baltistan",
+  "building_type": "fort/palace",
+  "structural_system": "",
+  "materials": [
+   "timber"
+  ],
+  "period": "historic",
+  "image_type": "photo_bw",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dpc1579_p161_01",
+  "class": "architecture",
+  "title": "Shigar palace carving detail",
+  "description": "Close-up of carved timber ornament.",
+  "caption_verbatim": "",
+  "place": "Shigar, Baltistan",
+  "region": "GB – Baltistan",
+  "building_type": "fort/palace",
+  "structural_system": "",
+  "materials": [
+   "timber"
+  ],
+  "period": "historic",
+  "image_type": "photo_bw",
+  "confidence": "medium",
+  "notes": "Likely figs. 150-152 (Shigar palace)."
+ },
+ {
+  "candidate_id": "dpc1579_p161_02",
+  "class": "architecture",
+  "title": "Shigar palace carving detail",
+  "description": "Close-up of carved timber ornament.",
+  "caption_verbatim": "",
+  "place": "Shigar, Baltistan",
+  "region": "GB – Baltistan",
+  "building_type": "fort/palace",
+  "structural_system": "",
+  "materials": [
+   "timber"
+  ],
+  "period": "historic",
+  "image_type": "photo_bw",
+  "confidence": "medium",
+  "notes": "Likely figs. 150-152 (Shigar palace)."
+ },
+ {
+  "candidate_id": "dpc1579_p161_03",
+  "class": "architecture",
+  "title": "Shigar palace carving detail",
+  "description": "Close-up of carved timber ornament.",
+  "caption_verbatim": "",
+  "place": "Shigar, Baltistan",
+  "region": "GB – Baltistan",
+  "building_type": "fort/palace",
+  "structural_system": "",
+  "materials": [
+   "timber"
+  ],
+  "period": "historic",
+  "image_type": "photo_bw",
+  "confidence": "medium",
+  "notes": "Likely figs. 150-152 (Shigar palace)."
+ },
+ {
+  "candidate_id": "dpc1579_p162_01",
+  "class": "architecture",
+  "title": "Khilingrong mosque carved niche",
+  "description": "Carved arched niche / mihrab cornice.",
+  "caption_verbatim": "",
+  "place": "Shigar, Baltistan",
+  "region": "GB – Baltistan",
+  "building_type": "mosque/khanqah",
+  "structural_system": "",
+  "materials": [
+   "timber"
+  ],
+  "period": "historic",
+  "image_type": "photo_bw",
+  "confidence": "medium",
+  "notes": "Figs. 153-154 per text."
+ },
+ {
+  "candidate_id": "dpc1579_p162_02",
+  "class": "architecture",
+  "title": "Khilingrong mosque carved window",
+  "description": "Carved window frame with cornices.",
+  "caption_verbatim": "",
+  "place": "Shigar, Baltistan",
+  "region": "GB – Baltistan",
+  "building_type": "mosque/khanqah",
+  "structural_system": "",
+  "materials": [
+   "timber"
+  ],
+  "period": "historic",
+  "image_type": "photo_bw",
+  "confidence": "medium",
+  "notes": "Figs. 153-154 per text."
+ },
+ {
+  "candidate_id": "dpc1579_p163_01",
+  "class": "architecture",
+  "title": "Khaplu palace door (1)",
+  "description": "Carved single-leaf timber door.",
+  "caption_verbatim": "",
+  "place": "Khaplu, Baltistan",
+  "region": "GB – Baltistan",
+  "building_type": "fort/palace",
+  "structural_system": "",
+  "materials": [
+   "timber"
+  ],
+  "period": "historic",
+  "image_type": "photo_bw",
+  "confidence": "medium",
+  "notes": "Figs. 155-156 per text."
+ },
+ {
+  "candidate_id": "dpc1579_p163_02",
+  "class": "architecture",
+  "title": "Khaplu palace door (2)",
+  "description": "Carved double timber door with disk motifs.",
+  "caption_verbatim": "",
+  "place": "Khaplu, Baltistan",
+  "region": "GB – Baltistan",
+  "building_type": "fort/palace",
+  "structural_system": "",
+  "materials": [
+   "timber"
+  ],
+  "period": "historic",
+  "image_type": "photo_bw",
+  "confidence": "medium",
+  "notes": "Figs. 155-156 per text."
+ },
+ {
+  "candidate_id": "dpc1579_p164_01",
+  "class": "architecture",
+  "title": "Central column, Shigar palace audience hall",
+  "description": "Carved timber column with bracket capital.",
+  "caption_verbatim": "Fig. 157. Central column in the audience hall of Shigar palace. For more details of the restored audience hall, see the series of illustrations on pp. 228, 229.",
+  "place": "Shigar, Baltistan",
+  "region": "GB – Baltistan",
+  "building_type": "fort/palace",
+  "structural_system": "timber post-and-beam",
+  "materials": [
+   "timber"
+  ],
+  "period": "conservation_works",
+  "image_type": "photo_bw",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dpc1579_p164_02",
+  "class": "architecture",
+  "title": "Carved timber wall panel",
+  "description": "Carved panelled timber wall around a window opening.",
+  "caption_verbatim": "",
+  "place": "Shigar, Baltistan (probable)",
+  "region": "GB – Baltistan",
+  "building_type": "fort/palace",
+  "structural_system": "",
+  "materials": [
+   "timber"
+  ],
+  "period": "historic",
+  "image_type": "photo_bw",
+  "confidence": "low",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dpc1579_p168_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "dpc1579_p169_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "dpc1579_p169_02",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "dpc1579_p169_03",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "dpc1579_p170_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "dpc1579_p171_01",
+  "class": "architecture",
+  "title": "Composite of Nager village views",
+  "description": "Four small photos of village houses and lanes.",
+  "caption_verbatim": "",
+  "place": "",
+  "region": "GB – Nager",
+  "building_type": "settlement",
+  "structural_system": "",
+  "materials": [],
+  "period": "traditional",
+  "image_type": "photo_bw",
+  "confidence": "low",
+  "notes": "Composite crop; chapter on Nager heritage."
+ },
+ {
+  "candidate_id": "dpc1579_p173_01",
+  "class": "architecture",
+  "title": "Nager village settlement",
+  "description": "Aerial view of a clustered village of flat-roofed houses among fields and trees.",
+  "caption_verbatim": "",
+  "place": "",
+  "region": "GB – Nager",
+  "building_type": "settlement",
+  "structural_system": "",
+  "materials": [],
+  "period": "traditional",
+  "image_type": "photo_bw",
+  "confidence": "medium",
+  "notes": "Chapter on Nager valley settlements (Hopar etc.)."
+ },
+ {
+  "candidate_id": "dpc1579_p173_02",
+  "class": "architecture",
+  "title": "Nager village settlement",
+  "description": "Aerial view of a clustered village of flat-roofed houses among fields and trees.",
+  "caption_verbatim": "",
+  "place": "",
+  "region": "GB – Nager",
+  "building_type": "settlement",
+  "structural_system": "",
+  "materials": [],
+  "period": "traditional",
+  "image_type": "photo_bw",
+  "confidence": "medium",
+  "notes": "Chapter on Nager valley settlements (Hopar etc.)."
+ },
+ {
+  "candidate_id": "dpc1579_p173_03",
+  "class": "architecture",
+  "title": "Nager village settlement",
+  "description": "Aerial view of a clustered village of flat-roofed houses among fields and trees.",
+  "caption_verbatim": "",
+  "place": "",
+  "region": "GB – Nager",
+  "building_type": "settlement",
+  "structural_system": "",
+  "materials": [],
+  "period": "traditional",
+  "image_type": "photo_bw",
+  "confidence": "medium",
+  "notes": "Chapter on Nager valley settlements (Hopar etc.)."
+ },
+ {
+  "candidate_id": "dpc1579_p175_01",
+  "class": "architecture",
+  "title": "Survey plan of Broshal village",
+  "description": "Survey plan of village lanes and house plots beside a river/channel.",
+  "caption_verbatim": "Fig. . Survey plan of Broshal village in the Nager valley.",
+  "place": "Broshal, Nager",
+  "region": "GB – Nager",
+  "building_type": "settlement",
+  "structural_system": "",
+  "materials": [],
+  "period": "traditional",
+  "image_type": "plan",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "dpc1579_p176_01",
+  "class": "architecture",
+  "title": "Stepped village with lanes",
+  "description": "Houses with flat roofs and roof openings on terraces along a lane.",
+  "caption_verbatim": "",
+  "place": "",
+  "region": "GB – Nager",
+  "building_type": "settlement",
+  "structural_system": "",
+  "materials": [
+   "stone",
+   "timber"
+  ],
+  "period": "traditional",
+  "image_type": "photo_bw",
+  "confidence": "medium",
+  "notes": "Text describes stepped villages in Nager."
+ },
+ {
+  "candidate_id": "dpc1579_p176_02",
+  "class": "architecture",
+  "title": "Nager village rooftops",
+  "description": "View over clustered flat-roofed houses among trees.",
+  "caption_verbatim": "",
+  "place": "",
+  "region": "GB – Nager",
+  "building_type": "settlement",
+  "structural_system": "",
+  "materials": [],
+  "period": "traditional",
+  "image_type": "photo_bw",
+  "confidence": "medium",
+  "notes": ""
+ }
+]

@@ -1,0 +1,11 @@
+Embedded images in "Post disaster Reconstruction in GB.docx" (extracted from word/media/).
+The document has no heading styles; sections are identified by their title paragraphs. P# = body paragraph index
+(counting all body paragraphs, including empty ones). Images were not viewed or assessed.
+
+file          paragraph  section
+image1.jpeg   P4         §1 "Building Climate-Resilient Infrastructure in Gilgit-Baltistan: Indigenous Solutions for Mountain Communities" (Eng. Muhammad Darjat) - after title/byline (P2-P3), before intro paragraph P5
+image2.jpeg   P12        §1 same article - between P11 (no government irrigation department; cement and pipes) and P13 (2025 FCDO-funded rehabilitation figures)
+image3.jpeg   P61        §2 "From ruin to recovery: G-B communities rebuild lives after devastating floods" (news item, "From AKRSP") - between P60 (41 deaths, 1,253 homes, bridges/roads) and P62 (Chief Minister statement)
+image4.jpeg   P69        §2 same news item - between P68 (AKRSP official on channels, roads, bridges) and P70 (BRAVE programme)
+
+File sizes (bytes): image1.jpeg 735443; image2.jpeg 591892; image3.jpeg 259595; image4.jpeg 214340

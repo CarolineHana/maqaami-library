@@ -1,0 +1,2206 @@
+[
+ {
+  "candidate_id": "rafi2017_p001_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "rafi2017_p002_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "rafi2017_p002_02",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "rafi2017_p003_01",
+  "class": "construction",
+  "title": "Hunza Ha cut-away showing wooden roof structure",
+  "description": "3D exploded/cut-away rendering of a two-storey Hunza house showing wooden posts and roof/floor timber structure above stone walls.",
+  "caption_verbatim": "Figure 4. View of wooden roof structure of Hunza Ha (courtesy: Arch Wajahat Ali)",
+  "place": "Hunza",
+  "region": "GB – Hunza",
+  "building_type": "house",
+  "structural_system": "timber post-and-beam roof on rubble stone masonry walls",
+  "materials": [
+   "stone",
+   "timber"
+  ],
+  "period": "traditional",
+  "image_type": "diagram",
+  "confidence": "high",
+  "notes": "Caption order ambiguous: crop may be Fig. 3/4 composite; visually a 3D exploded drawing."
+ },
+ {
+  "candidate_id": "rafi2017_p003_02",
+  "class": "architecture",
+  "title": "Plans of prototype Hunza Ha",
+  "description": "First and second storey plans of a traditional Hunza house (Ha), with wooden posts and central opening marked.",
+  "caption_verbatim": "Figure 3. Plans of prototype of Hunza Ha: (a) first storey plan and (b) second storey plan",
+  "place": "Hunza",
+  "region": "GB – Hunza",
+  "building_type": "house",
+  "structural_system": "rubble stone masonry with timber posts",
+  "materials": [
+   "stone",
+   "timber"
+  ],
+  "period": "traditional",
+  "image_type": "plan",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "rafi2017_p004_01",
+  "class": "construction",
+  "title": "Plans of scaled shake-table model of Hunza Ha",
+  "description": "Dimensioned first and second storey plans of the reduced-scale laboratory model of the Hunza house, with wall labels and shaking direction.",
+  "caption_verbatim": "Figure 5. Plans of scaled model Hunza Ha: (a) first storey plan and (b) second storey plan",
+  "place": "",
+  "region": "laboratory (scaled model of GB – Hunza house)",
+  "building_type": "house",
+  "structural_system": "rubble stone masonry",
+  "materials": [
+   "stone",
+   "timber"
+  ],
+  "period": "traditional",
+  "image_type": "plan",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "rafi2017_p005_01",
+  "class": "construction",
+  "title": "Scaled Hunza Ha model on shake table",
+  "description": "Plastered reduced-scale masonry house model on a shake table, with annotated out-of-plane walls and zone of plaster peeling.",
+  "caption_verbatim": "",
+  "place": "",
+  "region": "laboratory (scaled model of GB – Hunza house)",
+  "building_type": "house",
+  "structural_system": "rubble stone masonry",
+  "materials": [
+   "stone",
+   "mud plaster"
+  ],
+  "period": "traditional",
+  "image_type": "photo_colour",
+  "confidence": "high",
+  "notes": "Shake-table test model of Hunza Ha."
+ },
+ {
+  "candidate_id": "rafi2017_p006_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "rafi2017_p006_02",
+  "class": "construction",
+  "title": "Typical building types in surveyed areas",
+  "description": "Two photos: (a) a cribbage building appearing to have stone walls with timber bands, (b) a stone masonry building with pitched roof, both with mountains behind.",
+  "caption_verbatim": "Figure 7. Typical buildings in surveyed areas: (a) cribbage buildings and (b) stone masonry",
+  "place": "",
+  "region": "Northern Pakistan (GB/KP survey area, exact location not stated)",
+  "building_type": "house",
+  "structural_system": "cribbage (timber-laced) / stone masonry",
+  "materials": [
+   "stone",
+   "timber"
+  ],
+  "period": "traditional",
+  "image_type": "photo_colour",
+  "confidence": "medium",
+  "notes": "Survey covered GB and KP; specific site not captioned. Kept as construction typology."
+ },
+ {
+  "candidate_id": "rafi2017_p007_01",
+  "class": "data_figure",
+  "title": "Proportions of building types in surveyed areas",
+  "description": "Pie chart of building types: block masonry 38%, stone masonry 32%, confined masonry 20%, RC 6%, others <1%.",
+  "caption_verbatim": "Figure 10. Proportions of different building types",
+  "place": "",
+  "region": "Northern Pakistan (GB/KP survey area, exact location not stated)",
+  "building_type": "n/a",
+  "structural_system": "",
+  "materials": [],
+  "period": "unknown",
+  "image_type": "chart",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "rafi2017_p007_02",
+  "class": "data_figure",
+  "title": "Distribution of dry stone masonry buildings",
+  "description": "Choropleth map of districts in northern Pakistan shaded by number of dry stone masonry buildings.",
+  "caption_verbatim": "Figure 9. Distribution of dry stone masonry buildings in visited areas",
+  "place": "",
+  "region": "GB/KP – northern Pakistan",
+  "building_type": "n/a",
+  "structural_system": "dry stone masonry",
+  "materials": [],
+  "period": "unknown",
+  "image_type": "map",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "rafi2017_p008_01",
+  "class": "construction",
+  "title": "Shake-table damage to scaled Hunza Ha model",
+  "description": "Reduced-scale stone masonry house model on shake table after testing, showing cracking, plaster peeling and wall damage with annotated zones.",
+  "caption_verbatim": "Figure 11. Damage of wall B of the model after R150 test",
+  "place": "",
+  "region": "laboratory (scaled model of GB – Hunza house)",
+  "building_type": "house",
+  "structural_system": "rubble stone masonry",
+  "materials": [
+   "stone",
+   "mud plaster"
+  ],
+  "period": "traditional",
+  "image_type": "photo_colour",
+  "confidence": "medium",
+  "notes": "Caption-to-crop assignment by page order."
+ },
+ {
+  "candidate_id": "rafi2017_p008_02",
+  "class": "construction",
+  "title": "Shake-table damage to scaled Hunza Ha model",
+  "description": "Reduced-scale stone masonry house model on shake table after testing, showing cracking, plaster peeling and wall damage with annotated zones.",
+  "caption_verbatim": "Figure 12. Damaged structure at the end of R150 test",
+  "place": "",
+  "region": "laboratory (scaled model of GB – Hunza house)",
+  "building_type": "house",
+  "structural_system": "rubble stone masonry",
+  "materials": [
+   "stone",
+   "mud plaster"
+  ],
+  "period": "traditional",
+  "image_type": "photo_colour",
+  "confidence": "medium",
+  "notes": "Caption-to-crop assignment by page order."
+ },
+ {
+  "candidate_id": "rafi2017_p010_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "inventory_np_p001_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "inventory_np_p004_01",
+  "class": "data_figure",
+  "title": "Seismo-tectonic setting of Pakistan",
+  "description": "Map of Pakistan with tectonic plates (Indian, Eurasian, Arabian) and fault types.",
+  "caption_verbatim": "Figure 1. Seismo-tectonic settings of Pakistan",
+  "place": "",
+  "region": "Pakistan – national",
+  "building_type": "n/a",
+  "structural_system": "",
+  "materials": [],
+  "period": "unknown",
+  "image_type": "map",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "inventory_np_p006_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "inventory_np_p006_02",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "inventory_np_p007_01",
+  "class": "data_figure",
+  "title": "Faults and recorded earthquakes around Gilgit-Baltistan",
+  "description": "Map of GB and surroundings showing faults and earthquake epicentres by magnitude.",
+  "caption_verbatim": "Figure 4. Faults and recorded earthquakes around Gilgit-Baltistan",
+  "place": "",
+  "region": "GB – general",
+  "building_type": "n/a",
+  "structural_system": "",
+  "materials": [],
+  "period": "unknown",
+  "image_type": "map",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "inventory_np_p010_01",
+  "class": "construction",
+  "title": "Block masonry buildings",
+  "description": "Two photos: (a) block masonry building with flat GI sheet roof, (b) block masonry building with sloping corrugated GI sheet roof.",
+  "caption_verbatim": "Figure 5. Block masonry",
+  "place": "",
+  "region": "Northern Pakistan (GB/KP survey area, exact location not stated)",
+  "building_type": "house",
+  "structural_system": "block masonry",
+  "materials": [
+   "concrete block",
+   "GI sheet"
+  ],
+  "period": "modern",
+  "image_type": "photo_colour",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "inventory_np_p011_01",
+  "class": "construction",
+  "title": "Stone masonry buildings",
+  "description": "Two photos: (a) stone masonry building with sloping corrugated GI roof, (b) multi-storey stone masonry building with RC roof.",
+  "caption_verbatim": "Figure 6. Stone masonry building",
+  "place": "",
+  "region": "Northern Pakistan (GB/KP survey area, exact location not stated)",
+  "building_type": "house",
+  "structural_system": "stone masonry",
+  "materials": [
+   "stone",
+   "GI sheet",
+   "reinforced concrete"
+  ],
+  "period": "modern",
+  "image_type": "photo_colour",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "inventory_np_p012_01",
+  "class": "construction",
+  "title": "Stone buildings with thatched roofs",
+  "description": "Two photos of stone buildings with flat (thatched/earth) roofs: (a) cement-sand mortar in walls, (b) mud mortar in walls.",
+  "caption_verbatim": "Figure 7. Thatched roof stone",
+  "place": "",
+  "region": "Northern Pakistan (GB/KP survey area, exact location not stated)",
+  "building_type": "house",
+  "structural_system": "stone masonry",
+  "materials": [
+   "stone",
+   "cement mortar",
+   "mud mortar",
+   "timber"
+  ],
+  "period": "traditional",
+  "image_type": "photo_colour",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "inventory_np_p013_01",
+  "class": "construction",
+  "title": "Dry stone masonry building with thatched roof",
+  "description": "Low building with dry-laid stone walls and flat roof on a rocky slope.",
+  "caption_verbatim": "Figure 9. Dry stone masonry building with thatched roof",
+  "place": "",
+  "region": "Northern Pakistan (GB/KP survey area, exact location not stated)",
+  "building_type": "house",
+  "structural_system": "dry stone masonry",
+  "materials": [
+   "stone",
+   "timber"
+  ],
+  "period": "traditional",
+  "image_type": "photo_colour",
+  "confidence": "medium",
+  "notes": "Assigned to Fig. 9 by visual content."
+ },
+ {
+  "candidate_id": "inventory_np_p013_02",
+  "class": "construction",
+  "title": "Confined masonry building",
+  "description": "Two-storey concrete block building with visible concrete bands/columns, appears to be confined masonry.",
+  "caption_verbatim": "Figure 8. CM building",
+  "place": "",
+  "region": "Northern Pakistan (GB/KP survey area, exact location not stated)",
+  "building_type": "house",
+  "structural_system": "confined masonry",
+  "materials": [
+   "concrete block",
+   "reinforced concrete"
+  ],
+  "period": "modern",
+  "image_type": "photo_colour",
+  "confidence": "medium",
+  "notes": "Assigned to Fig. 8 by visual content."
+ },
+ {
+  "candidate_id": "inventory_np_p014_01",
+  "class": "construction",
+  "title": "Building with wooden cribbage",
+  "description": "Stone building with horizontal timber bands (cribbage/timber lacing) and timber-edged flat roof on a slope.",
+  "caption_verbatim": "Figure 11. Building with wooden cribbage",
+  "place": "",
+  "region": "Northern Pakistan (GB/KP survey area, exact location not stated)",
+  "building_type": "house",
+  "structural_system": "timber-laced stone masonry (cribbage)",
+  "materials": [
+   "stone",
+   "timber"
+  ],
+  "period": "traditional",
+  "image_type": "photo_colour",
+  "confidence": "medium",
+  "notes": ""
+ },
+ {
+  "candidate_id": "inventory_np_p014_02",
+  "class": "construction",
+  "title": "Multi-storey block/RC building",
+  "description": "Unfinished multi-storey building, appears to be RC frame with block infill.",
+  "caption_verbatim": "Figure 10. Typical example of",
+  "place": "",
+  "region": "Northern Pakistan (GB/KP survey area, exact location not stated)",
+  "building_type": "public building",
+  "structural_system": "appears to be RCC frame with block infill",
+  "materials": [
+   "concrete block",
+   "reinforced concrete"
+  ],
+  "period": "modern",
+  "image_type": "photo_colour",
+  "confidence": "low",
+  "notes": "Caption truncated (\"Typical example of\"); typology not certain."
+ },
+ {
+  "candidate_id": "inventory_np_p015_01",
+  "class": "construction",
+  "title": "Brick masonry building with thatched roof",
+  "description": "Single-storey building with arched verandah and flat roof.",
+  "caption_verbatim": "Figure 12. Brick masonry building with thatched roof",
+  "place": "",
+  "region": "Northern Pakistan (GB/KP survey area, exact location not stated)",
+  "building_type": "house",
+  "structural_system": "brick masonry",
+  "materials": [
+   "brick",
+   "timber"
+  ],
+  "period": "unknown",
+  "image_type": "photo_colour",
+  "confidence": "medium",
+  "notes": ""
+ },
+ {
+  "candidate_id": "inventory_np_p018_01",
+  "class": "data_figure",
+  "title": "Overall proportion of building types",
+  "description": "Pie chart of 14 building typology designations (M8GI, CM, M1T, RC etc.) with percentages.",
+  "caption_verbatim": "Figure 13. Overall proportion of",
+  "place": "",
+  "region": "Northern Pakistan (GB/KP survey area, exact location not stated)",
+  "building_type": "n/a",
+  "structural_system": "",
+  "materials": [],
+  "period": "unknown",
+  "image_type": "chart",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "par_gb_dma_p001_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "par_gb_dma_p015_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "par_gb_dma_p027_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "par_gb_dma_p027_02",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "par_gb_dma_p028_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "par_gb_dma_p043_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "par_gb_dma_p044_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "par_gb_dma_p052_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "par_gb_dma_p053_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "par_gb_dma_p054_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "par_gb_dma_p055_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "par_gb_dma_p056_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "par_gb_dma_p057_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "par_gb_dma_p058_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "par_gb_dma_p058_02",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "par_gb_dma_p058_03",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "par_gb_dma_p058_04",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "par_gb_dma_p058_05",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "par_gb_dma_p058_06",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "par_gb_dma_p058_07",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "par_gb_dma_p058_08",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "par_gb_dma_p059_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "par_gb_dma_p059_02",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "par_gb_dma_p059_03",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "par_gb_dma_p059_04",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "par_gb_dma_p059_05",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "par_gb_dma_p059_06",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "par_gb_dma_p059_07",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "par_gb_dma_p059_08",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "par_gb_dma_p060_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "par_gb_dma_p062_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "par_gb_dma_p062_02",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "par_gb_dma_p063_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "par_gb_dma_p063_02",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "par_gb_dma_p063_03",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "par_gb_dma_p063_04",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "par_gb_dma_p063_05",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "par_gb_dma_p064_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "par_gb_dma_p064_02",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "par_gb_dma_p064_03",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "par_gb_dma_p064_04",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "par_gb_dma_p064_05",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "par_gb_dma_p065_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "par_gb_dma_p065_02",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "par_gb_dma_p065_03",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "par_gb_dma_p065_04",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "par_gb_dma_p065_05",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "par_gb_dma_p065_06",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "par_gb_dma_p065_07",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "par_gb_dma_p065_08",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "par_gb_dma_p066_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "par_gb_dma_p066_02",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "par_gb_dma_p066_03",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "par_gb_dma_p066_04",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "par_gb_dma_p066_05",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "par_gb_dma_p066_06",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "par_gb_dma_p066_07",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "par_gb_dma_p066_08",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "par_gb_dma_p067_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "par_gb_dma_p067_02",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "par_gb_dma_p067_03",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "par_gb_dma_p067_04",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "par_gb_dma_p067_05",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "par_gb_dma_p067_06",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "par_gb_dma_p067_07",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "par_gb_dma_p068_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "par_gb_dma_p068_02",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "par_gb_dma_p071_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "par_gb_dma_p072_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "par_gb_dma_p073_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "fahim_thesis_p001_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "fahim_thesis_p002_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "fahim_thesis_p003_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "fahim_thesis_p013_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "fahim_thesis_p014_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "fahim_thesis_p015_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "fahim_thesis_p016_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "fahim_thesis_p016_02",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "fahim_thesis_p017_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "fahim_thesis_p018_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "fahim_thesis_p020_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "fahim_thesis_p034_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "fahim_thesis_p040_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "fahim_thesis_p041_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "fahim_thesis_p042_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "fahim_thesis_p044_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "fahim_thesis_p045_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "fahim_thesis_p053_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "fahim_thesis_p054_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "fahim_thesis_p058_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "fahim_thesis_p058_02",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "fahim_thesis_p059_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "fahim_thesis_p060_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "fahim_thesis_p060_02",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "fahim_thesis_p061_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "fahim_thesis_p061_02",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "fahim_thesis_p062_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "fahim_thesis_p064_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "fahim_thesis_p091_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "fahim_thesis_p092_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "fahim_thesis_p093_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "fahim_thesis_p096_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "postflood_gb_p001_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "gb_drr_roadmap_p001_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "gb_drr_roadmap_p001_02",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "gb_drr_roadmap_p004_01",
+  "class": "construction",
+  "title": "House damaged by flood/debris flow",
+  "description": "Single-storey block-masonry house with debris and boulders deposited around and against it.",
+  "caption_verbatim": "",
+  "place": "",
+  "region": "GB – general",
+  "building_type": "house",
+  "structural_system": "appears to be concrete block masonry",
+  "materials": [
+   "concrete block",
+   "GI sheet"
+  ],
+  "period": "modern",
+  "image_type": "photo_colour",
+  "confidence": "low",
+  "notes": "Disaster-damage photo in GB DRR policy article; no caption naming place."
+ },
+ {
+  "candidate_id": "pip_gb_dm_p001_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "thesis_pervin2015_p001_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "thesis_pervin2015_p002_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "thesis_pervin2015_p010_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "thesis_pervin2015_p025_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "thesis_pervin2015_p028_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "thesis_pervin2015_p029_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "thesis_pervin2015_p030_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "thesis_pervin2015_p031_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "thesis_pervin2015_p032_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "thesis_pervin2015_p033_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "thesis_pervin2015_p035_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "thesis_pervin2015_p036_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "thesis_pervin2015_p037_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "thesis_pervin2015_p038_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "thesis_pervin2015_p038_02",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "thesis_pervin2015_p039_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "thesis_pervin2015_p039_02",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "thesis_pervin2015_p040_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "thesis_pervin2015_p041_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "thesis_pervin2015_p041_02",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "thesis_pervin2015_p042_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "thesis_pervin2015_p043_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "thesis_pervin2015_p043_02",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "thesis_pervin2015_p044_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "thesis_pervin2015_p044_02",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "thesis_pervin2015_p045_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "thesis_pervin2015_p047_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "thesis_pervin2015_p059_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "thesis_pervin2015_p061_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "thesis_pervin2015_p062_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "thesis_pervin2015_p063_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "thesis_deedar2018_p001_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "thesis_deedar2018_p002_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "thesis_deedar2018_p003_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "himalayan_stone_p002_01",
+  "class": "construction",
+  "title": "Two-wythe stone masonry wall",
+  "description": "Stone masonry wall under construction showing two wythes with small stone fill between them.",
+  "caption_verbatim": "Figure 1. (a) Typical stone masonry building with two wythes, (b) two-wythe coursed random rubble-stone masonry with half dressed stones, (c) two-wythe random rubble-stone masonry wall.",
+  "place": "",
+  "region": "Himalayan belt (northern Pakistan, exact location not stated)",
+  "building_type": "house",
+  "structural_system": "rubble masonry (two-wythe)",
+  "materials": [
+   "stone"
+  ],
+  "period": "traditional",
+  "image_type": "photo_colour",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "himalayan_stone_p003_01",
+  "class": "construction",
+  "title": "Timber elements in stone masonry building",
+  "description": "Stone masonry building with horizontal and vertical timber elements around openings.",
+  "caption_verbatim": "Figure 2. Use of horizontal and vertical timber elements in stone masonry building.",
+  "place": "",
+  "region": "Himalayan belt (northern Pakistan, exact location not stated)",
+  "building_type": "house",
+  "structural_system": "timber-laced stone masonry",
+  "materials": [
+   "stone",
+   "timber"
+  ],
+  "period": "traditional",
+  "image_type": "photo_colour",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "himalayan_stone_p005_01",
+  "class": "construction",
+  "title": "Shake-table model SM1",
+  "description": "Reduced-scale rubble stone masonry room model SM1 on shake table before testing.",
+  "caption_verbatim": "Figure 3. Reduced-scale model SM1 and its instrumentation detail for shake table test.",
+  "place": "",
+  "region": "laboratory (shake-table model of Himalayan-belt stone masonry)",
+  "building_type": "house",
+  "structural_system": "rubble masonry",
+  "materials": [
+   "stone",
+   "mud mortar"
+  ],
+  "period": "traditional",
+  "image_type": "photo_colour",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "himalayan_stone_p005_02",
+  "class": "construction",
+  "title": "Elevations of model SM1 walls",
+  "description": "Elevation drawings of walls W1 and W3 of model SM1 with door and window openings.",
+  "caption_verbatim": "Figure 3. Reduced-scale model SM1 and its instrumentation detail for shake table test.",
+  "place": "",
+  "region": "laboratory (shake-table model of Himalayan-belt stone masonry)",
+  "building_type": "house",
+  "structural_system": "rubble masonry",
+  "materials": [
+   "stone",
+   "mud mortar"
+  ],
+  "period": "traditional",
+  "image_type": "elevation",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "himalayan_stone_p005_03",
+  "class": "construction",
+  "title": "Plan and instrumentation of model SM1",
+  "description": "Dimensioned plan of model SM1 with accelerometer and displacement transducer positions.",
+  "caption_verbatim": "Figure 3. Reduced-scale model SM1 and its instrumentation detail for shake table test.",
+  "place": "",
+  "region": "laboratory (shake-table model of Himalayan-belt stone masonry)",
+  "building_type": "house",
+  "structural_system": "rubble masonry",
+  "materials": [
+   "stone",
+   "mud mortar"
+  ],
+  "period": "traditional",
+  "image_type": "plan",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "himalayan_stone_p007_01",
+  "class": "construction",
+  "title": "Shake-table model SM2",
+  "description": "Reduced-scale stone masonry model SM2 with concrete corner columns and bands on shake table.",
+  "caption_verbatim": "Figure 4. Reduced-scale model SM2 and its instrumentation detail for shake table test.",
+  "place": "",
+  "region": "laboratory (shake-table model of Himalayan-belt stone masonry)",
+  "building_type": "house",
+  "structural_system": "confined stone masonry",
+  "materials": [
+   "stone",
+   "concrete"
+  ],
+  "period": "traditional",
+  "image_type": "photo_colour",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "himalayan_stone_p007_02",
+  "class": "construction",
+  "title": "Elevation W1 of model SM2",
+  "description": "Elevation of wall W1 of SM2 showing lintel beam, door and window and confining columns.",
+  "caption_verbatim": "Figure 4. Reduced-scale model SM2 and its instrumentation detail for shake table test.",
+  "place": "",
+  "region": "laboratory (shake-table model of Himalayan-belt stone masonry)",
+  "building_type": "house",
+  "structural_system": "confined stone masonry",
+  "materials": [
+   "stone",
+   "concrete"
+  ],
+  "period": "traditional",
+  "image_type": "elevation",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "himalayan_stone_p007_03",
+  "class": "construction",
+  "title": "Elevation W3 of model SM2",
+  "description": "Elevation of wall W3 of SM2 with window, lintel beam and confining columns.",
+  "caption_verbatim": "Figure 4. Reduced-scale model SM2 and its instrumentation detail for shake table test.",
+  "place": "",
+  "region": "laboratory (shake-table model of Himalayan-belt stone masonry)",
+  "building_type": "house",
+  "structural_system": "confined stone masonry",
+  "materials": [
+   "stone",
+   "concrete"
+  ],
+  "period": "traditional",
+  "image_type": "elevation",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "himalayan_stone_p007_04",
+  "class": "construction",
+  "title": "Plan and instrumentation of model SM2",
+  "description": "Plan of SM2 rotated relative to shaking direction, with confining elements and instruments.",
+  "caption_verbatim": "Figure 4. Reduced-scale model SM2 and its instrumentation detail for shake table test.",
+  "place": "",
+  "region": "laboratory (shake-table model of Himalayan-belt stone masonry)",
+  "building_type": "house",
+  "structural_system": "confined stone masonry",
+  "materials": [
+   "stone",
+   "concrete"
+  ],
+  "period": "traditional",
+  "image_type": "plan",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "himalayan_stone_p009_01",
+  "class": "construction",
+  "title": "Shake-table model SM3",
+  "description": "Reduced-scale stone masonry model SM3 with horizontal bands on shake table.",
+  "caption_verbatim": "Figure 5. Reduced-scale model SM3 and its instrumentation detail for shake.",
+  "place": "",
+  "region": "laboratory (shake-table model of Himalayan-belt stone masonry)",
+  "building_type": "house",
+  "structural_system": "stone masonry with horizontal bands",
+  "materials": [
+   "stone",
+   "concrete"
+  ],
+  "period": "traditional",
+  "image_type": "photo_colour",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "himalayan_stone_p009_02",
+  "class": "construction",
+  "title": "Elevations of model SM3 walls",
+  "description": "Elevations of walls W1 and W3 of SM3 with horizontal bands at sill, lintel and roof levels.",
+  "caption_verbatim": "Figure 5. Reduced-scale model SM3 and its instrumentation detail for shake.",
+  "place": "",
+  "region": "laboratory (shake-table model of Himalayan-belt stone masonry)",
+  "building_type": "house",
+  "structural_system": "stone masonry with horizontal bands",
+  "materials": [
+   "stone",
+   "concrete"
+  ],
+  "period": "traditional",
+  "image_type": "elevation",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "himalayan_stone_p009_03",
+  "class": "construction",
+  "title": "Plan and instrumentation of model SM3",
+  "description": "Plan of SM3 showing confining elements type 1/2 and instrumentation.",
+  "caption_verbatim": "Figure 5. Reduced-scale model SM3 and its instrumentation detail for shake.",
+  "place": "",
+  "region": "laboratory (shake-table model of Himalayan-belt stone masonry)",
+  "building_type": "house",
+  "structural_system": "stone masonry with horizontal bands",
+  "materials": [
+   "stone",
+   "concrete"
+  ],
+  "period": "traditional",
+  "image_type": "plan",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "himalayan_stone_p011_01",
+  "class": "construction",
+  "title": "Damage to model SM1",
+  "description": "Collapse of model SM1 on shake table.",
+  "caption_verbatim": "Figure 6. Damages observed in model SM1.",
+  "place": "",
+  "region": "laboratory (shake-table model of Himalayan-belt stone masonry)",
+  "building_type": "house",
+  "structural_system": "rubble masonry",
+  "materials": [
+   "stone",
+   "mud mortar"
+  ],
+  "period": "traditional",
+  "image_type": "photo_colour",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "himalayan_stone_p011_02",
+  "class": "construction",
+  "title": "Damage to model SM1",
+  "description": "Diagonal and longitudinal cracking in walls W1 and W4 of SM1.",
+  "caption_verbatim": "Figure 6. Damages observed in model SM1.",
+  "place": "",
+  "region": "laboratory (shake-table model of Himalayan-belt stone masonry)",
+  "building_type": "house",
+  "structural_system": "rubble masonry",
+  "materials": [
+   "stone",
+   "mud mortar"
+  ],
+  "period": "traditional",
+  "image_type": "photo_colour",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "himalayan_stone_p011_03",
+  "class": "construction",
+  "title": "Damage to model SM1",
+  "description": "Widened diagonal cracks in SM1 walls W1 and W4.",
+  "caption_verbatim": "Figure 6. Damages observed in model SM1.",
+  "place": "",
+  "region": "laboratory (shake-table model of Himalayan-belt stone masonry)",
+  "building_type": "house",
+  "structural_system": "rubble masonry",
+  "materials": [
+   "stone",
+   "mud mortar"
+  ],
+  "period": "traditional",
+  "image_type": "photo_colour",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "himalayan_stone_p011_04",
+  "class": "construction",
+  "title": "Damage to model SM1",
+  "description": "Cracking in SM1 walls W1 and W4 during shaking.",
+  "caption_verbatim": "Figure 6. Damages observed in model SM1.",
+  "place": "",
+  "region": "laboratory (shake-table model of Himalayan-belt stone masonry)",
+  "building_type": "house",
+  "structural_system": "rubble masonry",
+  "materials": [
+   "stone",
+   "mud mortar"
+  ],
+  "period": "traditional",
+  "image_type": "photo_colour",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "himalayan_stone_p012_01",
+  "class": "construction",
+  "title": "Damage to model SM2",
+  "description": "Stone masonry model SM2 during shake-table testing showing crack progression and out-of-plane wall collapse.",
+  "caption_verbatim": "Figure 7. Damages observed in model SM2.",
+  "place": "",
+  "region": "laboratory (shake-table model of Himalayan-belt stone masonry)",
+  "building_type": "house",
+  "structural_system": "confined stone masonry",
+  "materials": [
+   "stone",
+   "concrete"
+  ],
+  "period": "traditional",
+  "image_type": "photo_colour",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "himalayan_stone_p012_02",
+  "class": "construction",
+  "title": "Damage to model SM2",
+  "description": "Stone masonry model SM2 during shake-table testing showing crack progression and out-of-plane wall collapse.",
+  "caption_verbatim": "Figure 7. Damages observed in model SM2.",
+  "place": "",
+  "region": "laboratory (shake-table model of Himalayan-belt stone masonry)",
+  "building_type": "house",
+  "structural_system": "confined stone masonry",
+  "materials": [
+   "stone",
+   "concrete"
+  ],
+  "period": "traditional",
+  "image_type": "photo_colour",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "himalayan_stone_p012_03",
+  "class": "construction",
+  "title": "Damage to model SM2",
+  "description": "Stone masonry model SM2 during shake-table testing showing crack progression and out-of-plane wall collapse.",
+  "caption_verbatim": "Figure 7. Damages observed in model SM2.",
+  "place": "",
+  "region": "laboratory (shake-table model of Himalayan-belt stone masonry)",
+  "building_type": "house",
+  "structural_system": "confined stone masonry",
+  "materials": [
+   "stone",
+   "concrete"
+  ],
+  "period": "traditional",
+  "image_type": "photo_colour",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "himalayan_stone_p012_04",
+  "class": "construction",
+  "title": "Damage to model SM2",
+  "description": "Stone masonry model SM2 during shake-table testing showing crack progression and out-of-plane wall collapse.",
+  "caption_verbatim": "Figure 7. Damages observed in model SM2.",
+  "place": "",
+  "region": "laboratory (shake-table model of Himalayan-belt stone masonry)",
+  "building_type": "house",
+  "structural_system": "confined stone masonry",
+  "materials": [
+   "stone",
+   "concrete"
+  ],
+  "period": "traditional",
+  "image_type": "photo_colour",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "himalayan_stone_p012_05",
+  "class": "construction",
+  "title": "Damage to model SM2",
+  "description": "Stone masonry model SM2 during shake-table testing showing crack progression and out-of-plane wall collapse.",
+  "caption_verbatim": "Figure 7. Damages observed in model SM2.",
+  "place": "",
+  "region": "laboratory (shake-table model of Himalayan-belt stone masonry)",
+  "building_type": "house",
+  "structural_system": "confined stone masonry",
+  "materials": [
+   "stone",
+   "concrete"
+  ],
+  "period": "traditional",
+  "image_type": "photo_colour",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "himalayan_stone_p012_06",
+  "class": "construction",
+  "title": "Damage to model SM2",
+  "description": "Stone masonry model SM2 during shake-table testing showing crack progression and out-of-plane wall collapse.",
+  "caption_verbatim": "Figure 7. Damages observed in model SM2.",
+  "place": "",
+  "region": "laboratory (shake-table model of Himalayan-belt stone masonry)",
+  "building_type": "house",
+  "structural_system": "confined stone masonry",
+  "materials": [
+   "stone",
+   "concrete"
+  ],
+  "period": "traditional",
+  "image_type": "photo_colour",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "himalayan_stone_p012_07",
+  "class": "construction",
+  "title": "Damage to model SM2",
+  "description": "Stone masonry model SM2 during shake-table testing showing crack progression and out-of-plane wall collapse.",
+  "caption_verbatim": "Figure 7. Damages observed in model SM2.",
+  "place": "",
+  "region": "laboratory (shake-table model of Himalayan-belt stone masonry)",
+  "building_type": "house",
+  "structural_system": "confined stone masonry",
+  "materials": [
+   "stone",
+   "concrete"
+  ],
+  "period": "traditional",
+  "image_type": "photo_colour",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "himalayan_stone_p012_08",
+  "class": "construction",
+  "title": "Damage to model SM2",
+  "description": "Stone masonry model SM2 during shake-table testing showing crack progression and out-of-plane wall collapse.",
+  "caption_verbatim": "Figure 7. Damages observed in model SM2.",
+  "place": "",
+  "region": "laboratory (shake-table model of Himalayan-belt stone masonry)",
+  "building_type": "house",
+  "structural_system": "confined stone masonry",
+  "materials": [
+   "stone",
+   "concrete"
+  ],
+  "period": "traditional",
+  "image_type": "photo_colour",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "himalayan_stone_p013_01",
+  "class": "construction",
+  "title": "Damage to model SM3",
+  "description": "Stone masonry model SM3 during shake-table testing showing diagonal/sliding cracks and stone falling.",
+  "caption_verbatim": "Figure 8. Damages observed in model SM3.",
+  "place": "",
+  "region": "laboratory (shake-table model of Himalayan-belt stone masonry)",
+  "building_type": "house",
+  "structural_system": "stone masonry with horizontal bands",
+  "materials": [
+   "stone",
+   "concrete"
+  ],
+  "period": "traditional",
+  "image_type": "photo_colour",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "himalayan_stone_p013_02",
+  "class": "construction",
+  "title": "Damage to model SM3",
+  "description": "Stone masonry model SM3 during shake-table testing showing diagonal/sliding cracks and stone falling.",
+  "caption_verbatim": "Figure 8. Damages observed in model SM3.",
+  "place": "",
+  "region": "laboratory (shake-table model of Himalayan-belt stone masonry)",
+  "building_type": "house",
+  "structural_system": "stone masonry with horizontal bands",
+  "materials": [
+   "stone",
+   "concrete"
+  ],
+  "period": "traditional",
+  "image_type": "photo_colour",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "himalayan_stone_p013_03",
+  "class": "construction",
+  "title": "Damage to model SM3",
+  "description": "Stone masonry model SM3 during shake-table testing showing diagonal/sliding cracks and stone falling.",
+  "caption_verbatim": "Figure 8. Damages observed in model SM3.",
+  "place": "",
+  "region": "laboratory (shake-table model of Himalayan-belt stone masonry)",
+  "building_type": "house",
+  "structural_system": "stone masonry with horizontal bands",
+  "materials": [
+   "stone",
+   "concrete"
+  ],
+  "period": "traditional",
+  "image_type": "photo_colour",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "himalayan_stone_p013_04",
+  "class": "construction",
+  "title": "Damage to model SM3",
+  "description": "Stone masonry model SM3 during shake-table testing showing diagonal/sliding cracks and stone falling.",
+  "caption_verbatim": "Figure 8. Damages observed in model SM3.",
+  "place": "",
+  "region": "laboratory (shake-table model of Himalayan-belt stone masonry)",
+  "building_type": "house",
+  "structural_system": "stone masonry with horizontal bands",
+  "materials": [
+   "stone",
+   "concrete"
+  ],
+  "period": "traditional",
+  "image_type": "photo_colour",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "himalayan_stone_p013_05",
+  "class": "construction",
+  "title": "Damage to model SM3",
+  "description": "Stone masonry model SM3 during shake-table testing showing diagonal/sliding cracks and stone falling.",
+  "caption_verbatim": "Figure 8. Damages observed in model SM3.",
+  "place": "",
+  "region": "laboratory (shake-table model of Himalayan-belt stone masonry)",
+  "building_type": "house",
+  "structural_system": "stone masonry with horizontal bands",
+  "materials": [
+   "stone",
+   "concrete"
+  ],
+  "period": "traditional",
+  "image_type": "photo_colour",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "himalayan_stone_p013_06",
+  "class": "construction",
+  "title": "Damage to model SM3",
+  "description": "Stone masonry model SM3 during shake-table testing showing diagonal/sliding cracks and stone falling.",
+  "caption_verbatim": "Figure 8. Damages observed in model SM3.",
+  "place": "",
+  "region": "laboratory (shake-table model of Himalayan-belt stone masonry)",
+  "building_type": "house",
+  "structural_system": "stone masonry with horizontal bands",
+  "materials": [
+   "stone",
+   "concrete"
+  ],
+  "period": "traditional",
+  "image_type": "photo_colour",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "himalayan_stone_p014_01",
+  "class": "data_figure",
+  "title": "Base shear coefficient vs drift ratio",
+  "description": "Curves of base shear coefficient against drift ratio for prototypes of SM1-SM3.",
+  "caption_verbatim": "Figure 9. BSC vs. Drift ratio (%) curves of the prototype of each model.",
+  "place": "",
+  "region": "laboratory (shake-table model of Himalayan-belt stone masonry)",
+  "building_type": "n/a",
+  "structural_system": "stone masonry",
+  "materials": [],
+  "period": "traditional",
+  "image_type": "chart",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "himalayan_stone_p016_01",
+  "class": "data_figure",
+  "title": "Amplification factor vs drift ratio",
+  "description": "Plot of amplification factor against drift ratio for SM1-SM3 with average line.",
+  "caption_verbatim": "",
+  "place": "",
+  "region": "laboratory (shake-table model of Himalayan-belt stone masonry)",
+  "building_type": "n/a",
+  "structural_system": "stone masonry",
+  "materials": [],
+  "period": "traditional",
+  "image_type": "chart",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "himalayan_stone_p018_01",
+  "class": "data_figure",
+  "title": "Idealized elasto-plastic curves",
+  "description": "Bilinear elasto-plastic idealized base shear vs drift curves for SM1-SM3.",
+  "caption_verbatim": "Figure 11. Idealized elasto-plastic curves.",
+  "place": "",
+  "region": "laboratory (shake-table model of Himalayan-belt stone masonry)",
+  "building_type": "n/a",
+  "structural_system": "stone masonry",
+  "materials": [],
+  "period": "traditional",
+  "image_type": "chart",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "himalayan_stone_p019_01",
+  "class": "data_figure",
+  "title": "IDA drift demand",
+  "description": "Incremental dynamic analysis: drift demand vs target PGA with mean and ±1β curves.",
+  "caption_verbatim": "Figure 12. Drift demand on stone masonry structures through IDA (a) SM1, (b) SM2, and (c) SM3.",
+  "place": "",
+  "region": "laboratory (shake-table model of Himalayan-belt stone masonry)",
+  "building_type": "n/a",
+  "structural_system": "stone masonry",
+  "materials": [],
+  "period": "traditional",
+  "image_type": "chart",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "himalayan_stone_p019_02",
+  "class": "data_figure",
+  "title": "IDA drift demand",
+  "description": "Incremental dynamic analysis: drift demand vs target PGA with mean and ±1β curves.",
+  "caption_verbatim": "Figure 12. Drift demand on stone masonry structures through IDA (a) SM1, (b) SM2, and (c) SM3.",
+  "place": "",
+  "region": "laboratory (shake-table model of Himalayan-belt stone masonry)",
+  "building_type": "n/a",
+  "structural_system": "stone masonry",
+  "materials": [],
+  "period": "traditional",
+  "image_type": "chart",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "himalayan_stone_p019_03",
+  "class": "data_figure",
+  "title": "IDA drift demand",
+  "description": "Incremental dynamic analysis: drift demand vs target PGA with mean and ±1β curves.",
+  "caption_verbatim": "Figure 12. Drift demand on stone masonry structures through IDA (a) SM1, (b) SM2, and (c) SM3.",
+  "place": "",
+  "region": "laboratory (shake-table model of Himalayan-belt stone masonry)",
+  "building_type": "n/a",
+  "structural_system": "stone masonry",
+  "materials": [],
+  "period": "traditional",
+  "image_type": "chart",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "timberlaced_p002_01",
+  "class": "reject_offregion",
+  "notes": "Typical timber reinforced buildings in Greece"
+ },
+ {
+  "candidate_id": "timberlaced_p003_01",
+  "class": "construction",
+  "title": "Timber lacing connections and splices",
+  "description": "Photos and sketch of longitudinal/transverse timber elements in masonry walls, corner connections and splice types.",
+  "caption_verbatim": "Fig. 2 a, b Typical connections of longitudinal timber elements at the corner of the building, c sketch of longitudinal and transverse timber elements, d transverse timber elements are visible on the façade of the building, e–h alternative splices of longitudinal timber elements",
+  "place": "",
+  "region": "Greece",
+  "building_type": "house",
+  "structural_system": "timber-laced masonry",
+  "materials": [
+   "stone",
+   "timber"
+  ],
+  "period": "traditional",
+  "image_type": "photo_colour",
+  "confidence": "high",
+  "notes": "Greek buildings, not Pakistan."
+ },
+ {
+  "candidate_id": "timberlaced_p004_01",
+  "class": "construction",
+  "title": "Plan and section of timber-laced masonry building model",
+  "description": "Plan and section of the test model showing timber ties, floor joists and wall sections.",
+  "caption_verbatim": "Fig. 3 a Typical plan and b section of TLMBM",
+  "place": "",
+  "region": "laboratory (shake-table model of Greek timber-laced masonry)",
+  "building_type": "house",
+  "structural_system": "timber-laced masonry",
+  "materials": [
+   "stone",
+   "brick",
+   "timber"
+  ],
+  "period": "traditional",
+  "image_type": "drawing",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "timberlaced_p005_01",
+  "class": "construction",
+  "title": "In-thickness layout of timber ties",
+  "description": "Photos and section drawings of longitudinal and transverse timber elements within wall thickness and joist ties.",
+  "caption_verbatim": "Fig. 4 a In-thickness layout of longitudinal and transverse timber elements, b in-thickness layout of longitudinal and transverse timber elements and timber joist-to-longitudinal timber ties connection",
+  "place": "",
+  "region": "laboratory (shake-table model of Greek timber-laced masonry)",
+  "building_type": "house",
+  "structural_system": "timber-laced masonry",
+  "materials": [
+   "stone",
+   "brick",
+   "timber"
+  ],
+  "period": "traditional",
+  "image_type": "photo_colour",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "timberlaced_p006_01",
+  "class": "construction",
+  "title": "Construction of the masonry model",
+  "description": "Photos of the laboratory model under construction with masonry walls and timber ties.",
+  "caption_verbatim": "",
+  "place": "",
+  "region": "laboratory (shake-table model of Greek timber-laced masonry)",
+  "building_type": "house",
+  "structural_system": "timber-laced masonry",
+  "materials": [
+   "stone",
+   "brick",
+   "timber"
+  ],
+  "period": "traditional",
+  "image_type": "photo_colour",
+  "confidence": "medium",
+  "notes": ""
+ },
+ {
+  "candidate_id": "timberlaced_p007_01",
+  "class": "construction",
+  "title": "Wooden floor structural details",
+  "description": "Photos of timber floor joists, boards and connections in the test model.",
+  "caption_verbatim": "Fig. 6 Structural details of the wooden floor",
+  "place": "",
+  "region": "laboratory (shake-table model of Greek timber-laced masonry)",
+  "building_type": "house",
+  "structural_system": "timber-laced masonry",
+  "materials": [
+   "stone",
+   "brick",
+   "timber"
+  ],
+  "period": "traditional",
+  "image_type": "photo_colour",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "timberlaced_p008_01",
+  "class": "construction",
+  "title": "Strengthened model TLMBM-AS",
+  "description": "Top view and general view of strengthened model, plus wall-to-timber floor connection detail drawing.",
+  "caption_verbatim": "Fig. 7 TLMBM-AS a top view, b general view and c wall-to-timber floor connection (detail)",
+  "place": "",
+  "region": "laboratory (shake-table model of Greek timber-laced masonry)",
+  "building_type": "house",
+  "structural_system": "timber-laced masonry",
+  "materials": [
+   "stone",
+   "brick",
+   "timber"
+  ],
+  "period": "traditional",
+  "image_type": "photo_colour",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "timberlaced_p009_01",
+  "class": "construction",
+  "title": "Instrumentation set-up",
+  "description": "Axonometric drawings of accelerometer and transducer layouts and photo of additional masses.",
+  "caption_verbatim": "Fig. 8 Instrumentation set-up a accelerometers and b transducers, c arrangement of additional masses; SW short wall and LW long wall",
+  "place": "",
+  "region": "laboratory (shake-table model of Greek timber-laced masonry)",
+  "building_type": "house",
+  "structural_system": "timber-laced masonry",
+  "materials": [
+   "stone",
+   "brick",
+   "timber"
+  ],
+  "period": "traditional",
+  "image_type": "diagram",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "timberlaced_p012_01",
+  "class": "data_figure",
+  "title": "Response spectra of input motions",
+  "description": "Acceleration response spectra (5% damping) of Kalamata and Irpinia records in X and Y.",
+  "caption_verbatim": "Fig. 9 Kalamata and Irpinia earthquakes. Response spectra (5% damping) in a X direction and b Y direction",
+  "place": "",
+  "region": "laboratory (shake-table model of Greek timber-laced masonry)",
+  "building_type": "n/a",
+  "structural_system": "timber-laced masonry",
+  "materials": [],
+  "period": "traditional",
+  "image_type": "chart",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "timberlaced_p013_01",
+  "class": "data_figure",
+  "title": "Resonance frequencies and damping",
+  "description": "Plan diagrams giving resonance frequencies and damping along X and Y for model states.",
+  "caption_verbatim": "Fig. 10 TLMBM. Resonance frequencies and damping along X and Y axes. a TLMBM-BS, b TLMBM- AS1 and c TLMBM-AS2",
+  "place": "",
+  "region": "laboratory (shake-table model of Greek timber-laced masonry)",
+  "building_type": "n/a",
+  "structural_system": "timber-laced masonry",
+  "materials": [],
+  "period": "traditional",
+  "image_type": "diagram",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "timberlaced_p014_01",
+  "class": "data_figure",
+  "title": "Normal mode shapes",
+  "description": "Axonometric wireframe mode shapes of the model before and after strengthening.",
+  "caption_verbatim": "Fig. 11 TLMBM. Normal mode shapes of the building model before and after strengthening. a TLMBM- BS. Test 3BS. b TLMBM-AS1. Test 3AS. c TLMBM-AS1. Test 11AS. d TLMBM-AS2. Test 16AS",
+  "place": "",
+  "region": "laboratory (shake-table model of Greek timber-laced masonry)",
+  "building_type": "n/a",
+  "structural_system": "timber-laced masonry",
+  "materials": [],
+  "period": "traditional",
+  "image_type": "diagram",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "timberlaced_p015_01",
+  "class": "data_figure",
+  "title": "Normal mode shapes (continued)",
+  "description": "Mode shape diagrams in X and Y directions.",
+  "caption_verbatim": "Fig. 11 continued",
+  "place": "",
+  "region": "laboratory (shake-table model of Greek timber-laced masonry)",
+  "building_type": "n/a",
+  "structural_system": "timber-laced masonry",
+  "materials": [],
+  "period": "traditional",
+  "image_type": "diagram",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "timberlaced_p016_01",
+  "class": "data_figure",
+  "title": "Frequency and damping evolution TLMBM-AS",
+  "description": "Normalised frequency and damping vs test number for strengthened model.",
+  "caption_verbatim": "Fig. 13 TLMBM-AS building. Values of a frequency and b damping along X and Y directions during the sequence of shaking table tests (from Test 3AS to Test 31AS, Table 2), normalised to the respective values recorded during Test3AS.",
+  "place": "",
+  "region": "laboratory (shake-table model of Greek timber-laced masonry)",
+  "building_type": "n/a",
+  "structural_system": "timber-laced masonry",
+  "materials": [],
+  "period": "traditional",
+  "image_type": "chart",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "timberlaced_p016_02",
+  "class": "data_figure",
+  "title": "Frequency and damping evolution TLMBM-BS",
+  "description": "Normalised frequency and damping vs test number for as-built model.",
+  "caption_verbatim": "Fig. 12 TLMBM-BS building. Values of a frequency and b damping along X and Y directions during the sequence of shaking table tests (from Test 3BS to Test 16AS, Table 1), normalised to the respective values recorded during Test3BS.",
+  "place": "",
+  "region": "laboratory (shake-table model of Greek timber-laced masonry)",
+  "building_type": "n/a",
+  "structural_system": "timber-laced masonry",
+  "materials": [],
+  "period": "traditional",
+  "image_type": "chart",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "timberlaced_p017_01",
+  "class": "construction",
+  "title": "Observed damage after Test 11BS",
+  "description": "Wall elevation photos (LW1, SW1, LW2, SW2) of the model showing cracking.",
+  "caption_verbatim": "Fig. 14 TLMBM-BS. Observed damage after Test 11BS",
+  "place": "",
+  "region": "laboratory (shake-table model of Greek timber-laced masonry)",
+  "building_type": "house",
+  "structural_system": "timber-laced masonry",
+  "materials": [
+   "stone",
+   "brick",
+   "timber"
+  ],
+  "period": "traditional",
+  "image_type": "photo_bw",
+  "confidence": "medium",
+  "notes": ""
+ },
+ {
+  "candidate_id": "timberlaced_p017_02",
+  "class": "construction",
+  "title": "Observed damage after Test 16BS",
+  "description": "Wall elevation photos of the as-built model showing crack patterns.",
+  "caption_verbatim": "Fig. 15 TLMBM-BS. Observed damage after Test 16BS [Kalamata earthquake: 0.42 g(X)/0.37 g(Y), Table 1]",
+  "place": "",
+  "region": "laboratory (shake-table model of Greek timber-laced masonry)",
+  "building_type": "house",
+  "structural_system": "timber-laced masonry",
+  "materials": [
+   "stone",
+   "brick",
+   "timber"
+  ],
+  "period": "traditional",
+  "image_type": "photo_bw",
+  "confidence": "medium",
+  "notes": ""
+ },
+ {
+  "candidate_id": "timberlaced_p017_03",
+  "class": "construction",
+  "title": "Observed damage after Test 31AS",
+  "description": "Wall elevation photos of strengthened model showing crack patterns.",
+  "caption_verbatim": "Fig. 16 TLMBM-AS2. Observed damage after Test 31AS [Irpinia earthquake: 0.77 g(X)/1.03 g(Y), Table 2]",
+  "place": "",
+  "region": "laboratory (shake-table model of Greek timber-laced masonry)",
+  "building_type": "house",
+  "structural_system": "timber-laced masonry",
+  "materials": [
+   "stone",
+   "brick",
+   "timber"
+  ],
+  "period": "traditional",
+  "image_type": "photo_bw",
+  "confidence": "medium",
+  "notes": ""
+ },
+ {
+  "candidate_id": "timberlaced_p018_01",
+  "class": "construction",
+  "title": "Observed damage details",
+  "description": "Close-up photos of damaged masonry and timber elements of the model.",
+  "caption_verbatim": "",
+  "place": "",
+  "region": "laboratory (shake-table model of Greek timber-laced masonry)",
+  "building_type": "house",
+  "structural_system": "timber-laced masonry",
+  "materials": [
+   "stone",
+   "brick",
+   "timber"
+  ],
+  "period": "traditional",
+  "image_type": "photo_colour",
+  "confidence": "medium",
+  "notes": "Likely Fig. 17 TLMBM-BS observed damage."
+ },
+ {
+  "candidate_id": "timberlaced_p018_02",
+  "class": "construction",
+  "title": "Rigid bodies formed during testing",
+  "description": "Photos of model walls showing rigid-body cracking mechanisms.",
+  "caption_verbatim": "Fig. 18 a TLBMB-BS specimen: rigid bodies formed during Test 11BS [Kalamata earthquake: 0.38 g(X)/ 0.34 g(Y), Table 1]. b TLBMB-AS specimen: rigid bodies formed during Test 31AS [Irpinia earthquake: 0.77 g(X)/1.03 g(Y), Table 2]",
+  "place": "",
+  "region": "laboratory (shake-table model of Greek timber-laced masonry)",
+  "building_type": "house",
+  "structural_system": "timber-laced masonry",
+  "materials": [
+   "stone",
+   "brick",
+   "timber"
+  ],
+  "period": "traditional",
+  "image_type": "photo_bw",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "timberlaced_p019_01",
+  "class": "construction",
+  "title": "Interior wall damage",
+  "description": "Interior photos of walls LW2 and SW2 at ground floor showing cracks.",
+  "caption_verbatim": "Fig. 19 TLMBM-BS. Observed damage in the walls LW2 and SW2 at the ground floor of the interior of the model after Test 16BS [Kalamata earthquake: 0.42 g(X)/0.37 g(Y), Table 1]",
+  "place": "",
+  "region": "laboratory (shake-table model of Greek timber-laced masonry)",
+  "building_type": "house",
+  "structural_system": "timber-laced masonry",
+  "materials": [
+   "stone",
+   "brick",
+   "timber"
+  ],
+  "period": "traditional",
+  "image_type": "photo_bw",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "timberlaced_p020_01",
+  "class": "data_figure",
+  "title": "Maximum recorded accelerations",
+  "description": "Plan diagrams of maximum top-floor accelerations for TLMBM-BS and TLMBM-AS2.",
+  "caption_verbatim": "Fig. 20 Maximum recorded accelerations a TLMBM-BS and b TLMBM-AS2",
+  "place": "",
+  "region": "laboratory (shake-table model of Greek timber-laced masonry)",
+  "building_type": "n/a",
+  "structural_system": "timber-laced masonry",
+  "materials": [],
+  "period": "traditional",
+  "image_type": "diagram",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "timberlaced_p021_01",
+  "class": "data_figure",
+  "title": "Interstorey drift values",
+  "description": "Plots of interstorey drift along X and Y for as-built and strengthened models.",
+  "caption_verbatim": "Fig. 21 Interstorey drift values [‰] along a X direction (along the long walls) and b Y direction (along the short walls)",
+  "place": "",
+  "region": "laboratory (shake-table model of Greek timber-laced masonry)",
+  "building_type": "n/a",
+  "structural_system": "timber-laced masonry",
+  "materials": [],
+  "period": "traditional",
+  "image_type": "chart",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "timberlaced_p022_01",
+  "class": "data_figure",
+  "title": "Hysteresis X, Kalamata (TLMBM-BS)",
+  "description": "Absolute acceleration vs top relative displacement loops along X.",
+  "caption_verbatim": "Fig. 22 TLMBM-BS. Absolute acceleration versus top relative displacement along X direction for Kalamata base motion",
+  "place": "",
+  "region": "laboratory (shake-table model of Greek timber-laced masonry)",
+  "building_type": "n/a",
+  "structural_system": "timber-laced masonry",
+  "materials": [],
+  "period": "traditional",
+  "image_type": "chart",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "timberlaced_p022_02",
+  "class": "data_figure",
+  "title": "Hysteresis Y, Kalamata (TLMBM-BS)",
+  "description": "Absolute acceleration vs top relative displacement loops along Y.",
+  "caption_verbatim": "Fig. 23 TLMBM-BS. Absolute acceleration versus top relative displacement along Y direction for Kalamata base motion",
+  "place": "",
+  "region": "laboratory (shake-table model of Greek timber-laced masonry)",
+  "building_type": "n/a",
+  "structural_system": "timber-laced masonry",
+  "materials": [],
+  "period": "traditional",
+  "image_type": "chart",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "timberlaced_p023_01",
+  "class": "data_figure",
+  "title": "Hysteresis X, Irpinia (TLMBM-AS2)",
+  "description": "Absolute acceleration vs top relative displacement loops along X.",
+  "caption_verbatim": "Fig. 24 TLMBM-AS2. Absolute acceleration versus top relative displacement along X direction for Irpinia base motion",
+  "place": "",
+  "region": "laboratory (shake-table model of Greek timber-laced masonry)",
+  "building_type": "n/a",
+  "structural_system": "timber-laced masonry",
+  "materials": [],
+  "period": "traditional",
+  "image_type": "chart",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "timberlaced_p023_02",
+  "class": "data_figure",
+  "title": "Hysteresis Y, Irpinia (TLMBM-AS2)",
+  "description": "Absolute acceleration vs top relative displacement loops along Y.",
+  "caption_verbatim": "Fig. 25 TLMBM-AS2. Absolute acceleration versus top relative displacement along Y direction for Irpinia base motion",
+  "place": "",
+  "region": "laboratory (shake-table model of Greek timber-laced masonry)",
+  "building_type": "n/a",
+  "structural_system": "timber-laced masonry",
+  "materials": [],
+  "period": "traditional",
+  "image_type": "chart",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "timberlaced_p024_01",
+  "class": "data_figure",
+  "title": "Capacity curves before and after strengthening",
+  "description": "Base shear vs top displacement capacity curves in X and Y.",
+  "caption_verbatim": "Fig. 26 TLMBM: Capacity curves before and after strengthening in a X-direction and b Y-direction",
+  "place": "",
+  "region": "laboratory (shake-table model of Greek timber-laced masonry)",
+  "building_type": "n/a",
+  "structural_system": "timber-laced masonry",
+  "materials": [],
+  "period": "traditional",
+  "image_type": "chart",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "recon_pk_p001_01",
+  "class": "data_figure",
+  "title": "Seismo-tectonic settings of Pakistan",
+  "description": "Map of Pakistan with tectonic plates and named faults.",
+  "caption_verbatim": "Fig. 1 Seismo-tectonic settings of Pakistan",
+  "place": "",
+  "region": "Pakistan – national",
+  "building_type": "n/a",
+  "structural_system": "",
+  "materials": [],
+  "period": "unknown",
+  "image_type": "map",
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "candidate_id": "recon_pk_p001_02",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "recon_pk_p002_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "recon_pk_p002_02",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "recon_pk_p003_01",
+  "class": "reject"
+ },
+ {
+  "candidate_id": "recon_pk_p004_01",
+  "class": "construction",
+  "title": "Damaged buildings in Gajjar",
+  "description": "Collapsed earthen/masonry buildings and rubble among palm trees after the 2013 Awaran earthquake.",
+  "caption_verbatim": "Fig. 3 Damaged buildings in Gajjar",
+  "place": "Gajjar",
+  "region": "Balochistan – Awaran",
+  "building_type": "house",
+  "structural_system": "earthen construction",
+  "materials": [
+   "earth"
+  ],
+  "period": "traditional",
+  "image_type": "photo_colour",
+  "confidence": "medium",
+  "notes": "Outside northern Pakistan (2013 Awaran earthquake)."
+ },
+ {
+  "candidate_id": "recon_pk_p004_02",
+  "class": "construction",
+  "title": "Model of earthen construction with earthquake-resistant features",
+  "description": "Earthen masonry wall model with openings and instrumentation, appears to be a laboratory test specimen.",
+  "caption_verbatim": "Fig. 4 Model of earthen construction with earthquake resistant features",
+  "place": "",
+  "region": "laboratory (model for Balochistan – Awaran reconstruction)",
+  "building_type": "house",
+  "structural_system": "earthen construction with seismic features",
+  "materials": [
+   "earth",
+   "timber"
+  ],
+  "period": "modern",
+  "image_type": "photo_colour",
+  "confidence": "medium",
+  "notes": "Outside northern Pakistan."
+ },
+ {
+  "candidate_id": "recon_pk_p004_03",
+  "class": "construction",
+  "title": "Seismic resistant model houses in Awaran",
+  "description": "Two single-storey model houses: (a) cob house, (b) confined masonry house with painted decoration.",
+  "caption_verbatim": "Fig. 5 Views of seismic resistant model houses in Awaran: (a) cob house; (b) CM house",
+  "place": "Awaran",
+  "region": "Balochistan – Awaran",
+  "building_type": "house",
+  "structural_system": "cob / confined masonry",
+  "materials": [
+   "earth",
+   "reinforced concrete"
+  ],
+  "period": "modern",
+  "image_type": "photo_colour",
+  "confidence": "high",
+  "notes": "Outside northern Pakistan."
+ }
+]
