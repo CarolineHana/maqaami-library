@@ -23,9 +23,9 @@ a{color:inherit}
 #world.moving{will-change:transform}
 .it{position:absolute;left:0;top:0;width:200px;background:#f1f1f1;
   box-shadow:0 1px 2px rgba(0,0,0,.08),0 6px 16px rgba(0,0,0,.06);
-  transition:transform 1.4s var(--ease),opacity .6s,box-shadow .25s,filter .25s;cursor:pointer}
+  transition:box-shadow .25s,filter .25s;cursor:pointer;z-index:var(--zi,1)}
 .it img{display:block;width:100%;height:100%;object-fit:cover;background:#f1f1f1;pointer-events:none;-webkit-user-drag:none}
-.it:hover,.it.hot{box-shadow:0 0 0 1px rgba(0,0,0,.08),0 4px 10px rgba(0,0,0,.08),0 22px 48px rgba(0,0,0,.16);z-index:3}
+.it:hover,.it.hot{box-shadow:0 0 0 1px rgba(0,0,0,.08),0 4px 10px rgba(0,0,0,.08),0 22px 48px rgba(0,0,0,.16);z-index:2000;opacity:1!important}
 .noanim .it,.noanim .coin,.noanim .lab{transition:none!important}
 
 .lab{position:absolute;left:0;top:0;transform-origin:0 0;white-space:nowrap;pointer-events:none;z-index:4;
@@ -225,10 +225,14 @@ const items = Object.values(D.imgs).filter(isArchive).map(im => {
 });
 /* scatter size by area, so tall and wide pictures read about the same */
 items.forEach(it => { it.sScatter = (78 + Math.pow(rnd(), 1.35) * 122) / Math.sqrt(it.a); });
+/* depth in the scatter: about a third of the pictures sit up front, the rest recede to different distances.
+   Depth has nothing to do with where a picture is in the field, so the edges are no smaller than the middle. */
+items.forEach(it => { const r = rnd(); it.dep = r < .35 ? r * .25 : .15 + Math.pow((r - .35) / .65, 1.2) * 1.45; });
 $("count").textContent = items.length + " images";
 $("startText").textContent = `${items.length} archive photographs of how houses are built in Gilgit-Baltistan, floating in one open space. Move through them with your hand or your mouse.`;
 
 /* ---------- layouts ---------- */
+const homeZ = () => clamp(Math.min(innerWidth, innerHeight * 1.5) / 1750, .55, 1.6);
 /* push apart picture rectangles (plus a gap) until none overlap */
 const GAP = 34;
 function separate(N) {
@@ -283,6 +287,9 @@ const L = {groups: {pos: new Map(), labels: []}, scatter: {pos: new Map(), label
 (function buildScatter() {
   /* one open field, mixed: pictures come in small loose groups (some alone, some in pairs or threes
      sitting close), and the groups are spread with uneven gaps, like papers laid out on a table */
+  /* laid out as seen from the opening view, so at the start nothing overlaps; depth is then
+     unprojected so far pictures sit further out and drift into place with parallax as you move */
+  const kz = it => 1 / (1 + it.dep * Math.sqrt(homeZ()));
   const pool = items.slice().sort(() => rnd() - .5), C = [];
   for (let i = 0; i < pool.length;) {
     const r = rnd(), n = Math.min(r < .5 ? 1 : r < .82 ? 2 : 3, pool.length - i), M = pool.slice(i, i + n);
@@ -291,7 +298,7 @@ const L = {groups: {pos: new Map(), labels: []}, scatter: {pos: new Map(), label
     const horiz = rnd() < .6, parts = [];
     let cur = 0;
     M.forEach(it => {
-      const w = it.sScatter, h = w * it.a, tight = 6 + rnd() * 10;
+      const w = it.sScatter * kz(it), h = w * it.a, tight = 6 + rnd() * 10;
       if (horiz) { parts.push({it, w, dx: cur + w / 2, dy: (rnd() - .5) * h * .35}); cur += w + tight; }
       else { parts.push({it, w, dx: (rnd() - .5) * w * .35, dy: cur + h / 2}); cur += h + tight; }
     });
@@ -308,8 +315,8 @@ const L = {groups: {pos: new Map(), labels: []}, scatter: {pos: new Map(), label
   separate(C);
   let far = 0;
   C.forEach(c => c.parts.forEach(q => {
-    const x = c.x + q.dx, y = c.y + q.dy;
-    L.scatter.pos.set(q.it, {x, y, w: q.w});
+    const k = kz(q.it), x = (c.x + q.dx) / k, y = (c.y + q.dy) / k;
+    L.scatter.pos.set(q.it, {x, y, w: q.w / k});
     far = Math.max(far, Math.hypot(x / 1.7, y));
   }));
   L.scatter.labels = [];
@@ -324,6 +331,7 @@ items.forEach(it => {
   const el = document.createElement("div");
   el.className = "it"; el.tabIndex = -1;
   el.style.height = (200 * it.a) + "px";
+  el.style.setProperty("--zi", Math.round(1000 - it.dep * 500));
   el.innerHTML = `<img src="${D.thumbRoot}${it.id}.jpg" alt="" decoding="async">`;
   el._it = it; it.el = el;
   frag.appendChild(el);
@@ -343,21 +351,43 @@ world.appendChild(frag);
 let layout = "scatter";
 function setLayout(k, first) {
   layout = k;
-  const Lk = L[k];
+  const Lk = L[k], now = performance.now();
+  /* glide every picture from where it is now to its place in the new layout (depth too) */
   items.forEach(it => {
-    const p = Lk.pos.get(it), s = p.w / 200;
-    it.el.style.transform = `translate(${(p.x - 100).toFixed(1)}px,${(p.y - 100 * it.a).toFixed(1)}px) scale(${s.toFixed(4)}) rotate(${it.rot.toFixed(2)}deg)`;
-    it.s = s;
+    const p = Lk.pos.get(it);
+    it.from = it.now ? {...it.now} : {x: p.x, y: p.y, w: p.w, d: k === "scatter" ? it.dep : 0};
+    it.to = {x: p.x, y: p.y, w: p.w, d: k === "scatter" ? it.dep : 0};
   });
+  trans = {t0: now, dur: first ? 0 : 1400};
   coin.style.transform = `translate(${Lk.coin[0] - 9}px,${Lk.coin[1] - 9}px)`;
   labEls.forEach(el => el.classList.toggle("hide", el.dataset.l !== k));
   $("count").textContent = Lk.pos.size + " images";
   document.querySelectorAll("#modes button").forEach(b => b.setAttribute("aria-pressed", b.dataset.l === k));
   if (k === "scatter") dive(first); else fit(first);
 }
+/* perspective: a picture at depth d shrinks toward the middle of the screen and moves less when you pan.
+   Zooming in brings the far ones closer too, just more slowly than the near ones. */
+let trans = null, camSig = "";
+const depthK = d => 1 / (1 + d * Math.sqrt(cam.z));
+function render(force) {
+  const now = performance.now();
+  let e = 1;
+  if (trans) { const t = trans.dur ? clamp((now - trans.t0) / trans.dur, 0, 1) : 1; e = 1 - Math.pow(1 - t, 3); if (t >= 1) trans = null; else force = true; }
+  const sig = cam.x.toFixed(2) + cam.y.toFixed(2) + cam.z.toFixed(5);
+  if (!force && sig === camSig) return;
+  camSig = sig;
+  const cX = (innerWidth / 2 - cam.x) / cam.z, cY = (innerHeight / 2 - cam.y) / cam.z;
+  items.forEach(it => {
+    const f = it.from, t = it.to, n = it.now = {x: f.x + (t.x - f.x) * e, y: f.y + (t.y - f.y) * e, w: f.w + (t.w - f.w) * e, d: f.d + (t.d - f.d) * e};
+    const k = depthK(n.d), X = cX + (n.x - cX) * k, Y = cY + (n.y - cY) * k, sc = n.w / 200 * k;
+    it.k = k;
+    it.el.style.transform = `translate(${(X - 100).toFixed(1)}px,${(Y - 100 * it.a).toFixed(1)}px) scale(${sc.toFixed(4)})`;
+    it.el.style.opacity = (1 - .38 * Math.min(n.d, 1.6) / 1.6).toFixed(3);
+  });
+}
 /* scatter opens close up, in the middle of the largest cluster, like walking into the archive */
 function dive(first) {
-  const z = clamp(Math.min(innerWidth, innerHeight * 1.5) / 1750, .55, 1.6);
+  const z = homeZ();
   tgt.z = z; tgt.x = innerWidth / 2 - L.scatter.home[0] * z; tgt.y = innerHeight / 2 - L.scatter.home[1] * z;
   if (first) { cam.z = z * .45; cam.x = innerWidth / 2 - L.scatter.home[0] * cam.z; cam.y = innerHeight / 2 - L.scatter.home[1] * cam.z; }
 }
@@ -393,7 +423,9 @@ function frame() {
     world.style.setProperty("--iz", (1 / cam.z).toFixed(4));
     labEls.forEach(el => { const l = el._l; el.style.transform = `translate(${l.x}px,${l.y}px) scale(${(1 / cam.z).toFixed(4)}) translateY(-100%)`; });
     world.classList.add("moving"); lastMove = performance.now(); upgraded = false;
-  } else if (!upgraded && performance.now() - lastMove > 260) {
+    render(true);
+  } else if (trans) { render(true); lastMove = performance.now(); upgraded = false; }
+  else if (!upgraded && performance.now() - lastMove > 260) {
     world.classList.remove("moving"); upgraded = true; upgradeVisible();
   }
   requestAnimationFrame(frame);
@@ -403,11 +435,11 @@ function upgradeVisible() {
   const W = innerWidth, H = innerHeight;
   items.forEach(it => {
     if (it.full) return;
-    const p = L[layout].pos.get(it);
+    const p = it.now;
     if (!p) return;
-    const sw = p.w * cam.z;
+    const sw = p.w * cam.z * (it.k || 1);
     if (sw < 380) return;
-    const sx = p.x * cam.z + cam.x, sy = p.y * cam.z + cam.y;
+    const r = it.el.getBoundingClientRect(), sx = r.left + r.width / 2, sy = r.top + r.height / 2;
     if (sx < -sw || sx > W + sw || sy < -sw || sy > H + sw) return;
     it.full = true;
     const img = new Image(); img.decoding = "async";
@@ -710,6 +742,7 @@ if (/mouse/.test(location.hash)) $("start").hidden = true;
 setLayout(/groups/.test(location.hash) ? "groups" : "scatter", true);
 world.style.transform = `translate(${cam.x}px,${cam.y}px) scale(${cam.z})`;
 labEls.forEach(el => { const l = el._l; el.style.transform = `translate(${l.x}px,${l.y}px) scale(${1 / cam.z}) translateY(-100%)`; });
+render(true);
 requestAnimationFrame(() => requestAnimationFrame(() => world.classList.remove("noanim")));
 requestAnimationFrame(frame);
 </script>
