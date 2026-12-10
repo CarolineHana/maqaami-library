@@ -8,8 +8,8 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&display=swap" rel="stylesheet">
 <style>
-/* Archive dive (prototype, 2026-12-10): every Library image floating on a white field.
-   Two layouts: the shape of Gilgit-Baltistan, or loose clusters by structure category.
+/* Archive dive (prototype, 2026-12-10): the Library's GB archive photographs floating on a white field.
+   Two layouts: one loose scatter, or tidy blocks by kind of structure.
    Move with the mouse, touch, or hand gestures through the webcam (MediaPipe Hands, runs in the browser). */
 :root{--ink:#111;--mid:#8b8b8b;--soft:#5d5d5d;--frost:rgba(255,255,255,.74);--ease:cubic-bezier(.22,.61,.36,1)}
 *{box-sizing:border-box}
@@ -25,7 +25,6 @@ a{color:inherit}
   box-shadow:0 1px 2px rgba(0,0,0,.08),0 6px 16px rgba(0,0,0,.06);
   transition:transform 1.4s var(--ease),opacity .6s,box-shadow .25s,filter .25s;cursor:pointer}
 .it img{display:block;width:100%;height:100%;object-fit:cover;background:#f1f1f1;pointer-events:none;-webkit-user-drag:none}
-.it.out{opacity:0;pointer-events:none}
 .it:hover,.it.hot{box-shadow:0 0 0 1px rgba(0,0,0,.08),0 4px 10px rgba(0,0,0,.08),0 22px 48px rgba(0,0,0,.16);z-index:3}
 .noanim .it,.noanim .coin,.noanim .lab{transition:none!important}
 
@@ -34,9 +33,7 @@ a{color:inherit}
   text-shadow:0 0 3px #fff,0 0 6px #fff,0 0 10px #fff;transition:opacity .7s var(--ease)}
 .lab small{display:block;margin-top:5px;font-size:9.5px;color:var(--mid);letter-spacing:.12em}
 .lab.dot::before{content:"";position:absolute;left:-9px;top:2px;width:5px;height:5px;border-radius:50%;background:var(--ink)}
-.lab.hide,#outline.hide{opacity:0}
-#outline{position:absolute;left:0;top:0;overflow:visible;pointer-events:none;transition:opacity .9s var(--ease)}
-#outline path{fill:rgba(0,0,0,.018);stroke:#c9c9c9;stroke-width:1;vector-effect:non-scaling-stroke;stroke-linejoin:round}
+.lab.hide{opacity:0}
 
 .coin{position:absolute;left:0;top:0;width:18px;height:18px;border-radius:50%;cursor:pointer;z-index:2;
   background:radial-gradient(circle at 35% 30%,#fff4c4 0 12%,#f1cf6b 30%,#cf9b2c 72%,#9c6d14 100%);
@@ -137,13 +134,12 @@ a{color:inherit}
   .sheet .ph img{max-height:48vh}
   .sheet .tx{max-height:none}
 }
-@media (prefers-reduced-motion:reduce){.it,.coin,.lab,#outline{transition:none!important}}
+@media (prefers-reduced-motion:reduce){.it,.coin,.lab{transition:none!important}}
 </style>
 </head>
 <body>
 <div id="view" aria-label="Archive images. Drag to move, scroll to zoom, click an image to read about it.">
   <div id="world" class="noanim">
-    <svg id="outline" aria-hidden="true"><path id="gbPath"/></svg>
   </div>
 </div>
 
@@ -152,8 +148,8 @@ a{color:inherit}
   <b>Maqaami Library</b><span>Archive dive</span>
 </a>
 <div id="modes" class="frost" role="group" aria-label="Layout">
-  <button type="button" data-l="map" aria-pressed="true">Map</button>
-  <button type="button" data-l="scatter" aria-pressed="false">Scatter</button>
+  <button type="button" data-l="scatter" aria-pressed="true">Scatter</button>
+  <button type="button" data-l="groups" aria-pressed="false">By structure</button>
 </div>
 <div id="count" class="frost"></div>
 
@@ -225,59 +221,14 @@ const isArchive = im => im.gb && /^photo/.test(im.ty || "");
 const items = Object.values(D.imgs).filter(isArchive).map(im => {
   const types = typesOf[im.id] || [];
   return {im, id: im.id, a: clamp(im.a || 1.25, .6, 1.6), types, cat: types[0] ? types[0].cat : "other",
-          rot: 0, sScatter: 0, sMap: 30 + Math.pow(rnd(), 2) * 64};
+          rot: 0, sScatter: 0};
 });
 /* scatter size by area, so tall and wide pictures read about the same */
 items.forEach(it => { it.sScatter = (78 + Math.pow(rnd(), 1.35) * 122) / Math.sqrt(it.a); });
 $("count").textContent = items.length + " images";
 $("startText").textContent = `${items.length} archive photographs of how houses are built in Gilgit-Baltistan, floating in one open space. Move through them with your hand or your mouse.`;
 
-/* ---------- geography: an approximate outline of Gilgit-Baltistan (lon, lat) ---------- */
-const K = 900, LON0 = 75.1, LAT0 = 35.85;
-const P = (lat, lon) => [(lon - LON0) * K * 0.81, -(lat - LAT0) * K];
-const GB = [[72.52,36.02],[72.6,36.4],[72.95,36.75],[73.4,36.9],[73.85,36.92],[74.15,37.02],[74.55,37.03],[74.85,37.09],[75.15,37.0],[75.45,36.85],
-  [75.7,36.75],[75.95,36.55],[76.2,36.3],[76.55,35.9],[76.95,35.65],[77.35,35.5],[77.8,35.45],[77.55,35.2],[77.0,35.05],[76.6,34.95],[76.15,34.75],
-  [75.75,34.62],[75.3,34.65],[74.9,34.72],[74.6,34.85],[74.2,35.05],[73.85,35.2],[73.55,35.35],[73.3,35.55],[73.05,35.75],[72.75,35.85]].map(([lo, la]) => P(la, lo));
-$("gbPath").setAttribute("d", "M" + GB.map(p => p.map(v => v.toFixed(1)).join(" ")).join("L") + "Z");
-function inPoly(x, y) {
-  let inside = false;
-  for (let i = 0, j = GB.length - 1; i < GB.length; j = i++) {
-    const [xi, yi] = GB[i], [xj, yj] = GB[j];
-    if ((yi > y) !== (yj > y) && x < (xj - xi) * (y - yi) / (yj - yi) + xi) inside = !inside;
-  }
-  return inside;
-}
-/* where each recorded place sits (lat, lon); first match wins */
-const PLACES = [
-  [/chupursan/i, 36.83, 74.33], [/gulmit/i, 36.39, 74.86], [/ghulkin/i, 36.42, 74.87], [/altit/i, 36.318, 74.684], [/ganish/i, 36.305, 74.672],
-  [/aliabad/i, 36.3, 74.62], [/khanabad/i, 36.29, 74.58], [/thol/i, 36.18, 74.4], [/uyum/i, 36.26, 74.76], [/nager|nagar/i, 36.24, 74.7],
-  [/baltit|karimabad/i, 36.325, 74.665], [/between gilgit and hunza/i, 36.1, 74.45], [/^gilgit$/i, 35.92, 74.31], [/hunza/i, 36.33, 74.66],
-  [/amburiq/i, 35.41, 75.76], [/sefarkhur|churga/i, 35.47, 75.7], [/shigar/i, 35.42, 75.74], [/khaplu/i, 35.16, 76.33], [/kiris/i, 35.25, 75.98],
-  [/paroa/i, 35.12, 76.41], [/tagas/i, 35.09, 76.46], [/baltistan/i, 35.3, 75.6],
-];
-const MAP_LABELS = [["Chupursan", 36.83, 74.33], ["Hunza", 36.33, 74.66], ["Nagar", 36.2, 74.78], ["Gilgit", 35.92, 74.31], ["Ghizer", 36.17, 73.4],
-  ["Diamer", 35.42, 74.1], ["Astore", 35.37, 74.86], ["Shigar", 35.42, 75.74], ["Skardu", 35.3, 75.63], ["Khaplu", 35.16, 76.33]];
-
 /* ---------- layouts ---------- */
-function relax(N, iters, pull, keepIn) {
-  for (let k = 0; k < iters; k++) {
-    for (let i = 0; i < N.length; i++) {
-      const A = N[i];
-      for (let j = i + 1; j < N.length; j++) {
-        const B = N[j], dx = B.x - A.x, dy = B.y - A.y, m = A.r + B.r;
-        if (dx >= m || dx <= -m || dy >= m || dy <= -m) continue;
-        const d = Math.hypot(dx, dy) || .01;
-        if (d >= m) continue;
-        const push = (m - d) * .25, ux = dx / d, uy = dy / d;
-        A.x -= ux * push; A.y -= uy * push; B.x += ux * push; B.y += uy * push;
-      }
-    }
-    for (const n of N) {
-      if (pull) { n.x += (n.ax - n.x) * pull; n.y += (n.ay - n.y) * pull; }
-      if (keepIn && n.inside && !inPoly(n.x, n.y)) { n.x += (n.ax - n.x) * .35; n.y += (n.ay - n.y) * .35; }
-    }
-  }
-}
 /* push apart picture rectangles (plus a gap) until none overlap */
 const GAP = 34;
 function separate(N) {
@@ -299,34 +250,35 @@ function separate(N) {
   }
   return -1;
 }
-const L = {map: {pos: new Map(), labels: []}, scatter: {pos: new Map(), labels: []}};
-(function buildMap() {
-  /* the GB images tile the whole outline: a jittered grid fills the shape, and each image takes the free
-     grid point nearest to where it was recorded, so Hunza pictures sit in the north and Baltistan ones in the east */
-  /* only archive photographs taken in GB: drawings, diagrams and pictures from elsewhere stay out of the map */
-  const gbI = items.filter(it => it.im.gb && /^photo/.test(it.im.ty || ""));
-  const xs = GB.map(p => p[0]), ys = GB.map(p => p[1]);
-  const bx0 = Math.min(...xs), bx1 = Math.max(...xs), by0 = Math.min(...ys), by1 = Math.max(...ys);
-  const gridIn = (g, test) => { const out = []; for (let y = by0 + g / 2; y < by1; y += g) for (let x = bx0 + g / 2; x < bx1; x += g) if (test(x, y)) out.push([x, y]); return out; };
-  let lo = 20, hi = 600;
-  for (let k = 0; k < 30; k++) { const g = (lo + hi) / 2; if (gridIn(g, inPoly).length > gbI.length) lo = g; else hi = g; }
-  const g = lo, pts = gridIn(g, inPoly).map(([x, y]) => ({x: x + (rnd() - .5) * g * .35, y: y + (rnd() - .5) * g * .35, used: false}));
-  const anchor = it => { const hit = PLACES.find(([rx]) => rx.test(it.im.pl || "")); return hit ? P(hit[1], hit[2]) : null; };
-  const placed = gbI.map(it => ({it, a: anchor(it)}));
-  placed.sort((A, B) => (B.a ? 1 : 0) - (A.a ? 1 : 0) || rnd() - .5);
-  for (const n of placed) {
-    let best = null, bd = Infinity;
-    for (const q of pts) if (!q.used) {
-      const d = n.a ? (q.x - n.a[0]) ** 2 + (q.y - n.a[1]) ** 2 : rnd();
-      if (d < bd) { bd = d; best = q; }
-    }
-    best.used = true;
-    const w = g * (.72 + rnd() * .5) / Math.sqrt(n.it.a);
-    L.map.pos.set(n.it, {x: best.x, y: best.y, w});
-  }
-  L.map.labels = MAP_LABELS.map(([t, la, lo]) => { const [x, y] = P(la, lo); return {t, x: x + 9, y: y - 4, dot: true}; });
-  L.map.labels.push({t: "Gilgit-Baltistan", sub: "Approximate outline", x: bx0, y: by0 - 60});
-  L.map.coin = P(35.47, 77.62);
+const L = {groups: {pos: new Map(), labels: []}, scatter: {pos: new Map(), labels: []}};
+(function buildGroups() {
+  /* one block per kind of structure (walls, roofs, windows...): inside a block the pictures sit in tidy rows,
+     same-structure pictures next to each other; blocks flow left to right in rows across the field */
+  const groups = {};
+  items.forEach(it => (groups[it.cat] = groups[it.cat] || []).push(it));
+  const order = D.cats.map(c => c.id).concat("other").filter(c => groups[c]);
+  const RH = 120, G = 14, BG = 170, blocks = [];
+  order.forEach(c => {
+    const M = groups[c].slice().sort((p, q) => ((p.types[0] || {}).name || "").localeCompare((q.types[0] || {}).name || ""));
+    const area = M.reduce((t, it) => t + (RH / it.a + G) * (RH + G), 0), Wb = Math.max(360, Math.sqrt(area) * 1.25);
+    const pl = [];
+    let x = 0, y = 0, w0 = 0;
+    M.forEach(it => {
+      const w = RH / it.a;
+      if (x > 0 && x + w > Wb) { x = 0; y += RH + G; }
+      pl.push({it, x: x + w / 2, y: y + RH / 2, w}); x += w + G; w0 = Math.max(w0, x - G);
+    });
+    blocks.push({c, n: M.length, pl, w: w0, h: y + RH});
+  });
+  const total = blocks.reduce((t, b) => t + (b.w + BG) * (b.h + BG), 0), Wt = Math.sqrt(total) * 1.6;
+  let bx = 0, by = 0, rowH = 0, far = 0;
+  blocks.forEach(b => {
+    if (bx > 0 && bx + b.w > Wt) { bx = 0; by += rowH + BG; rowH = 0; }
+    b.pl.forEach(q => L.groups.pos.set(q.it, {x: bx + q.x, y: by + q.y, w: q.w}));
+    L.groups.labels.push({t: b.c === "other" ? "Other" : CATN[b.c], sub: b.n + (b.n === 1 ? " photograph" : " photographs"), x: bx, y: by - 14});
+    bx += b.w + BG; rowH = Math.max(rowH, b.h); far = Math.max(far, bx);
+  });
+  L.groups.coin = [far + 40, by + rowH + 120];
 })();
 (function buildScatter() {
   /* one open field, mixed: pictures come in small loose groups (some alone, some in pairs or threes
@@ -380,7 +332,7 @@ const coin = document.createElement("div");
 coin.className = "coin"; coin.title = "";
 frag.appendChild(coin);
 const labEls = [];
-for (const k of ["map", "scatter"]) L[k].labels.forEach(l => {
+for (const k of ["groups", "scatter"]) L[k].labels.forEach(l => {
   const el = document.createElement("div");
   el.className = "lab" + (l.dot ? " dot" : "") + " hide"; el.dataset.l = k;
   el.innerHTML = esc(l.t) + (l.sub ? `<small>${esc(l.sub)}</small>` : "");
@@ -388,20 +340,18 @@ for (const k of ["map", "scatter"]) L[k].labels.forEach(l => {
 });
 world.appendChild(frag);
 
-let layout = "map";
+let layout = "scatter";
 function setLayout(k, first) {
   layout = k;
   const Lk = L[k];
   items.forEach(it => {
-    const p = Lk.pos.get(it) || L.scatter.pos.get(it), s = p.w / 200;
-    it.el.classList.toggle("out", !Lk.pos.has(it));
+    const p = Lk.pos.get(it), s = p.w / 200;
     it.el.style.transform = `translate(${(p.x - 100).toFixed(1)}px,${(p.y - 100 * it.a).toFixed(1)}px) scale(${s.toFixed(4)}) rotate(${it.rot.toFixed(2)}deg)`;
     it.s = s;
   });
   coin.style.transform = `translate(${Lk.coin[0] - 9}px,${Lk.coin[1] - 9}px)`;
   labEls.forEach(el => el.classList.toggle("hide", el.dataset.l !== k));
   $("count").textContent = Lk.pos.size + " images";
-  $("outline").classList.toggle("hide", k !== "map");
   document.querySelectorAll("#modes button").forEach(b => b.setAttribute("aria-pressed", b.dataset.l === k));
   if (k === "scatter") dive(first); else fit(first);
 }
@@ -441,7 +391,7 @@ function frame() {
     /* keep the point under the zoom steady while easing */
     world.style.transform = `translate(${cam.x.toFixed(2)}px,${cam.y.toFixed(2)}px) scale(${cam.z.toFixed(5)})`;
     world.style.setProperty("--iz", (1 / cam.z).toFixed(4));
-    labEls.forEach(el => { const l = el._l; el.style.transform = `translate(${l.x}px,${l.y}px) scale(${(1 / cam.z).toFixed(4)})`; });
+    labEls.forEach(el => { const l = el._l; el.style.transform = `translate(${l.x}px,${l.y}px) scale(${(1 / cam.z).toFixed(4)}) translateY(-100%)`; });
     world.classList.add("moving"); lastMove = performance.now(); upgraded = false;
   } else if (!upgraded && performance.now() - lastMove > 260) {
     world.classList.remove("moving"); upgraded = true; upgradeVisible();
@@ -523,7 +473,7 @@ addEventListener("keydown", e => {
   else if (e.key === "ArrowRight") panBy(-160, 0);
   else if (e.key === "ArrowUp") panBy(0, 160);
   else if (e.key === "ArrowDown") panBy(0, -160);
-  else if (e.key === "m" || e.key === "M") setLayout(layout === "map" ? "scatter" : "map");
+  else if (e.key === "m" || e.key === "M") setLayout(layout === "groups" ? "scatter" : "groups");
   else if (e.key === "0") fit();
 });
 addEventListener("resize", () => layout === "scatter" ? null : fit());
@@ -755,11 +705,11 @@ const enter = () => { $("start").classList.add("gone"); if (layout === "scatter"
 $("goHand").onclick = () => { enter(); startHands(); };
 $("goMouse").onclick = () => { enter(); setMode("mouse"); };
 setMode("mouse");
-/* dive.html#mouse skips the start screen; #map opens the map layout */
+/* dive.html#mouse skips the start screen; #groups opens the grouped layout */
 if (/mouse/.test(location.hash)) $("start").hidden = true;
-setLayout(/map/.test(location.hash) ? "map" : "scatter", true);
+setLayout(/groups/.test(location.hash) ? "groups" : "scatter", true);
 world.style.transform = `translate(${cam.x}px,${cam.y}px) scale(${cam.z})`;
-labEls.forEach(el => { const l = el._l; el.style.transform = `translate(${l.x}px,${l.y}px) scale(${1 / cam.z})`; });
+labEls.forEach(el => { const l = el._l; el.style.transform = `translate(${l.x}px,${l.y}px) scale(${1 / cam.z}) translateY(-100%)`; });
 requestAnimationFrame(() => requestAnimationFrame(() => world.classList.remove("noanim")));
 requestAnimationFrame(frame);
 </script>
