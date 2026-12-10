@@ -652,7 +652,7 @@ function cover(t) {
   const ar = im ? Math.min(1.45, Math.max(.75, im.a || 1.25)) : 1.25;
   const face = `<span class="pic" style="aspect-ratio:1/${ar}">` + (im ? `<img src="${D.thumbRoot}${im.id}.jpg" alt="" loading="lazy">`
     : DRAW_NOTE[t.draw] ? `<span class="tx" aria-hidden="true">${T("notRecorded")}</span>`
-    : `<span class="dr">${drawing(t, " ")}</span>`) + (lu ? `<span class="loc" lang="ur" dir="rtl">${esc(lu)}</span>` : "") + `</span>`;
+    : `<span class="dr">${drawing(t, " ")}</span>`) + `</span>`;
   return `<a data-ar="${ar}" class="item${im ? " ph" : ""}" href="#${hashFor({t: t.id, cat: S.cat, per: S.per, q: S.q})}" aria-label="${esc(tn(t))}${t.local ? " (" + esc(t.local) + ")" : ""}"><span class="tile">${face}${label}</span></a>`;
 }
 function renderShelf() {
