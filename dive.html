@@ -23,8 +23,9 @@ a{color:inherit}
 #world.moving{will-change:transform}
 .it{position:absolute;left:0;top:0;width:200px;background:#fff;padding:3px;border-radius:1.5px;
   box-shadow:0 0 0 1px rgba(0,0,0,.05),0 2px 5px rgba(0,0,0,.05),0 12px 28px rgba(0,0,0,.07);
-  transition:transform 1.4s var(--ease),box-shadow .25s,filter .25s;cursor:pointer}
+  transition:transform 1.4s var(--ease),opacity .6s,box-shadow .25s,filter .25s;cursor:pointer}
 .it img{display:block;width:100%;height:100%;object-fit:cover;background:#f1f1f1;pointer-events:none;-webkit-user-drag:none}
+.it.out{opacity:0;pointer-events:none}
 .it:hover,.it.hot{box-shadow:0 0 0 1px rgba(0,0,0,.08),0 4px 10px rgba(0,0,0,.08),0 22px 48px rgba(0,0,0,.16);z-index:3}
 .noanim .it,.noanim .coin,.noanim .lab{transition:none!important}
 
@@ -298,7 +299,8 @@ const L = {map: {pos: new Map(), labels: []}, scatter: {pos: new Map(), labels: 
 (function buildMap() {
   /* the GB images tile the whole outline: a jittered grid fills the shape, and each image takes the free
      grid point nearest to where it was recorded, so Hunza pictures sit in the north and Baltistan ones in the east */
-  const gbI = items.filter(it => it.im.gb), elseI = items.filter(it => !it.im.gb);
+  /* only archive photographs taken in GB: drawings, diagrams and pictures from elsewhere stay out of the map */
+  const gbI = items.filter(it => it.im.gb && /^photo/.test(it.im.ty || ""));
   const xs = GB.map(p => p[0]), ys = GB.map(p => p[1]);
   const bx0 = Math.min(...xs), bx1 = Math.max(...xs), by0 = Math.min(...ys), by1 = Math.max(...ys);
   const gridIn = (g, test) => { const out = []; for (let y = by0 + g / 2; y < by1; y += g) for (let x = bx0 + g / 2; x < bx1; x += g) if (test(x, y)) out.push([x, y]); return out; };
@@ -318,16 +320,7 @@ const L = {map: {pos: new Map(), labels: []}, scatter: {pos: new Map(), labels: 
     const w = g * (.72 + rnd() * .5) / Math.sqrt(n.it.a);
     L.map.pos.set(n.it, {x: best.x, y: best.y, w});
   }
-  /* pictures from outside GB: their own loose disc to the south-west */
-  const [ex, ey] = P(34.2, 72.85), eg = g * .62, ring = [];
-  for (let r = 0; ring.length < elseI.length; r++) {
-    const n = r === 0 ? 1 : Math.round(2 * Math.PI * r);
-    for (let i = 0; i < n && ring.length < elseI.length; i++) { const t = i / n * 2 * Math.PI + r; ring.push([ex + Math.cos(t) * r * eg, ey + Math.sin(t) * r * eg]); }
-  }
-  elseI.forEach((it, i) => L.map.pos.set(it, {x: ring[i][0] + (rnd() - .5) * eg * .3, y: ring[i][1] + (rnd() - .5) * eg * .3, w: eg * (.72 + rnd() * .5) / Math.sqrt(it.a)}));
-  const er = Math.sqrt(elseI.length / Math.PI) * eg;
   L.map.labels = MAP_LABELS.map(([t, la, lo]) => { const [x, y] = P(la, lo); return {t, x: x + 9, y: y - 4, dot: true}; });
-  L.map.labels.push({t: "Elsewhere", sub: "AJK, KP and guideline drawings", x: ex - er, y: ey - er - 46});
   L.map.labels.push({t: "Gilgit-Baltistan", sub: "Approximate outline", x: bx0, y: by0 - 60});
   L.map.coin = P(35.47, 77.62);
 })();
@@ -396,12 +389,14 @@ function setLayout(k, first) {
   layout = k;
   const Lk = L[k];
   items.forEach(it => {
-    const p = Lk.pos.get(it), s = p.w / 200;
+    const p = Lk.pos.get(it) || L.scatter.pos.get(it), s = p.w / 200;
+    it.el.classList.toggle("out", !Lk.pos.has(it));
     it.el.style.transform = `translate(${(p.x - 100).toFixed(1)}px,${(p.y - 100 * it.a).toFixed(1)}px) scale(${s.toFixed(4)}) rotate(${it.rot.toFixed(2)}deg)`;
     it.s = s;
   });
   coin.style.transform = `translate(${Lk.coin[0] - 9}px,${Lk.coin[1] - 9}px)`;
   labEls.forEach(el => el.classList.toggle("hide", el.dataset.l !== k));
+  $("count").textContent = Lk.pos.size + " images";
   $("outline").classList.toggle("hide", k !== "map");
   document.querySelectorAll("#modes button").forEach(b => b.setAttribute("aria-pressed", b.dataset.l === k));
   if (k === "scatter") dive(first); else fit(first);
@@ -454,7 +449,9 @@ function upgradeVisible() {
   const W = innerWidth, H = innerHeight;
   items.forEach(it => {
     if (it.full) return;
-    const p = L[layout].pos.get(it), sw = p.w * cam.z;
+    const p = L[layout].pos.get(it);
+    if (!p) return;
+    const sw = p.w * cam.z;
     if (sw < 380) return;
     const sx = p.x * cam.z + cam.x, sy = p.y * cam.z + cam.y;
     if (sx < -sw || sx > W + sw || sy < -sw || sy > H + sw) return;
