@@ -263,6 +263,17 @@ COVER.update({
     "banded-window": A+"11_14", "carved-door": A+"29_37a", "sunken-entrance": A+"29_04", "baldi": A+"29_03",
     "ha-posts": "dpc1579_p134_01",
 })
+# 2026-12-09: every home-page card gets a picture. Types with no photo of their own get the closest
+# image from the same source; the ceiling, pillar and door picks are representative, not confirmed as that exact type.
+COVER.update({
+    "pitched-plank-roof": "dhajji_ndma_p024_04", "rcc-slab-roof": "erra_rural_p105_01",
+    "confined-masonry-wall": "erra_rural_p018_02", "earth-block-wall": "kohistan_guide_p072_01",
+    "leepa-veranda": "dpc1579_p020_03", "leepa-post-beam": "erra_leepa_p010_03",
+    "gandeleksi-ceiling": "dpc1579_p180_03", "pangtani-ceiling": "dpc1579_p194_02", "gasiraski-ceiling": "dpc1579_p198_02",
+    "uzwariski-ceiling": "dpc1579_p180_01", "uzwariski-modified-ceiling": "dpc1579_p194_04", "takhta-ceiling": "dpc1579_p230_01",
+    "baloski-hing": "dpc1579_p221_02", "mosaic-door": "dpc1579_p141_01", "jharoq": "dpc1579_p219_02",
+    "angun": "dpc1579_p120_03", "shiri-dako": "dpc1579_p201_01", "shahnashin": "dpc1579_p232_06",
+})
 
 def norm(s):
     return re.sub(r"\s+", " ", s or "").strip()
@@ -274,8 +285,17 @@ def fact_out(f):
     return dict(id=f["id"], t=norm(f["statement"]), q=norm(f["quote"]), v=norm(f["values"]), s=f["source_id"], p=f["page"],
                 sc=f["scope"][:1], ev=f["evidence"], lt=norm(f["local_terms"]))
 
+from PIL import Image as _PIL
+def aspect(iid):
+    """height / width of the thumbnail, for the home-page masonry"""
+    try:
+        with _PIL.open(os.path.join(ROOT, "images", "_thumbs", iid + ".jpg")) as t:
+            return round(t.height / t.width, 3)
+    except OSError:
+        return 1.25
+
 def img_out(im):
-    return dict(id=im["image_id"], f=im["file"], ti=norm(im["title"]), d=norm(im["description"]), c=norm(im["caption_verbatim"]),
+    return dict(a=aspect(im["image_id"]), id=im["image_id"], f=im["file"], ti=norm(im["title"]), d=norm(im["description"]), c=norm(im["caption_verbatim"]),
                 pl=norm(im["place"]) or norm(im["region"]), ty=im["image_type"], s=im["source_id"], p=im["page"],
                 r=norm(im["rights_note"]), gb=is_gb(im))
 

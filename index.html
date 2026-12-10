@@ -379,6 +379,45 @@ html[lang="ur"] .cols{line-height:2.2}
 html[lang="ur"] .item .nm{font-size:16px;line-height:2}
 html[lang="ur"] .search{font-family:"Noto Nastaliq Urdu",serif;font-size:17px}
 html[lang="ur"] [lang="en"],html[lang="ur"] [lang="en"] *{font-family:var(--label)!important}
+
+/* ===== home page v2 (2026-12-09): big wordmark, full-width intro, pill filters, masonry of picture cards ===== */
+.top{padding-top:34px;align-items:center}
+.brand{gap:14px}
+.brand svg{width:40px;height:35px}
+.brand h1{font:500 clamp(30px,3.1vw,46px)/1 var(--serif);letter-spacing:-.02em;text-transform:none}
+.hero{padding:clamp(90px,13vw,190px) 0 0;border-bottom:1px solid #000;padding-bottom:clamp(48px,5vw,72px)}
+.lede2{font:400 clamp(24px,2.45vw,37px)/1.28 var(--serif);letter-spacing:-.005em;margin:0 0 clamp(36px,3.4vw,52px);max-width:62ch;color:#111}
+.frow{display:flex;flex-wrap:wrap;align-items:center;gap:12px 16px;margin-top:14px}
+.flab{font:400 14px/1 var(--label);text-transform:uppercase;letter-spacing:.06em;color:#000;margin-inline-end:10px;min-width:6.5em}
+.frow button{all:unset;cursor:pointer;font:400 14px/1 var(--label);text-transform:uppercase;letter-spacing:.06em;color:#111;border:1px solid #111;border-radius:999px;padding:9px 16px 8px;transition:background-color .15s,color .15s}
+.frow button:hover{background:#111;color:#fff}
+.frow button[aria-pressed="true"]{background:#000;color:#fff;border-color:#000}
+.frow button:focus-visible{outline:2px solid #000;outline-offset:3px}
+.status{margin-top:28px}
+.shelf.mas{display:flex;align-items:flex-start;gap:44px;margin:30px 0 110px}
+.mcol{display:flex;flex-direction:column;gap:56px;min-width:0}
+.item .tile{display:flex;flex-direction:column}
+.item .pic{position:relative;display:block;width:100%;overflow:hidden;background:#eee}
+.item .pic img,.item .pic .dr,.item .pic .tx{position:absolute;inset:0;width:100%;height:100%;aspect-ratio:auto}
+.item .pic img{object-fit:cover}
+.item .tag{position:absolute;top:14px;left:14px;background:#fff;color:#000;border-radius:999px;padding:7px 13px 6px;font:400 13px/1 var(--label);text-transform:uppercase;letter-spacing:.06em;pointer-events:none}
+.item .kick{order:1;display:block;margin-top:16px;font:400 13px/1.3 var(--label);text-transform:uppercase;letter-spacing:.07em;color:#000}
+.item .nm{order:2;margin-top:6px;font:400 clamp(21px,1.75vw,28px)/1.18 var(--serif);letter-spacing:-.005em}
+.item .loc{order:3}
+.item:hover .pic img{opacity:.88}
+.submit2{font:16px/1.6 var(--label);border-top:1px solid #000;padding-top:22px;margin:0 0 70px;max-width:none}
+@media (max-width:760px){
+  .shelf.mas{gap:16px}
+  .mcol{gap:34px}
+  .item .tag{top:8px;left:8px;font-size:11px;padding:5px 9px 4px}
+  .item .nm{font-size:19px}
+  .flab{min-width:0}
+}
+html[lang="ur"] :is(.lede2,.frow button,.flab,.item .kick,.item .tag,.submit2){font-family:"Noto Nastaliq Urdu",serif;letter-spacing:0;text-transform:none}
+html[lang="ur"] .lede2{line-height:2.1}
+html[lang="ur"] .frow button{padding:4px 16px 8px;line-height:1.9}
+html[lang="ur"] .item .tag{left:auto;right:14px}
+html[lang="ur"] .brand h1{font-family:"Noto Nastaliq Urdu",serif;font-size:clamp(24px,2.4vw,34px);line-height:1.8}
 </style>
 </head>
 <body>
@@ -489,7 +528,7 @@ const I18N = {
     lede: "An archive of the ways houses are built in Gilgit-Baltistan, from roofs and ceilings to walls and foundations.",
     about: (s, t, f, i) => `This collection is compiled from ${s} published surveys, guidebooks and photographs: ${t} structure types, ${f} recorded facts and ${i} archive images.`,
     submit: "Want to add a structure to the collection? Send it over to", addEmail: "[add your email]",
-    all: "All", periodsLabel: "Filter by period", formsLabel: "Forms of structure",
+    all: "All", seeAll: "See all:", periodLab: "Period:", periodsLabel: "Filter by period", formsLabel: "Forms of structure",
     count: (n, N) => n === N ? `${n} structures` : `${n} of ${N} structures`, none: "No structures match. Clear the search or choose All.",
     notRecorded: "form not yet recorded", back: "← All structures",
     category: "Category", number: "Number", localName: "Local name", region: "Region", tagged: "Tagged",
@@ -511,7 +550,7 @@ const I18N = {
     lede: "گلگت بلتستان میں گھر بنانے کے طریقوں کا ایک آرکائیو: چھت اور سقف سے لے کر دیواروں اور بنیادوں تک۔",
     about: (s, t, f, i) => `یہ مجموعہ ${s} شائع شدہ سروے، رہنما کتابچوں اور تصاویر سے مرتب کیا گیا ہے: ${t} تعمیری اقسام، ${f} درج شدہ حقائق اور ${i} آرکائیو تصاویر۔`,
     submit: "کیا آپ اس مجموعے میں کوئی تعمیری قسم شامل کرنا چاہتے ہیں؟ یہاں بھیجیں:", addEmail: "[اپنا ای میل درج کریں]",
-    all: "سب", periodsLabel: "دور کے لحاظ سے چھانٹیں", formsLabel: "تعمیری حصے",
+    all: "سب", seeAll: "سب دیکھیں:", periodLab: "دور:", periodsLabel: "دور کے لحاظ سے چھانٹیں", formsLabel: "تعمیری حصے",
     count: (n, N) => n === N ? `${n} اقسام` : `${N} میں سے ${n} اقسام`, none: "کوئی قسم نہیں ملی۔ تلاش صاف کریں یا «سب» منتخب کریں۔",
     notRecorded: "شکل ابھی درج نہیں ہوئی", back: "→ تمام اقسام",
     category: "زمرہ", number: "نمبر", localName: "مقامی نام", region: "علاقہ", tagged: "مواد",
@@ -604,44 +643,66 @@ const LOCAL_UR = {
 };
 function cover(t) {
   const lu = LOCAL_UR[t.id];
-  const label = `<span class="nm"><b>${esc(tn(t))}</b></span>${lu ? `<span class="loc" lang="ur" dir="rtl"><b>${esc(lu)}</b></span>` : ""}`;
+  const kick = (t.local || t.region || "").split(" · ")[0];
+  const label = `${kick ? `<span class="kick">${esc(kick)}</span>` : ""}<span class="nm"><b>${esc(tn(t))}</b></span>${lu ? `<span class="loc" lang="ur" dir="rtl"><b>${esc(lu)}</b></span>` : ""}`;
   const im = t.cover && D.imgs[t.cover];
-  const face = im ? `<img src="${D.thumbRoot}${im.id}.jpg" alt="" loading="lazy">`
+  const ar = im ? Math.min(1.45, Math.max(.75, im.a || 1.25)) : 1.25;
+  const face = `<span class="pic" style="aspect-ratio:1/${ar}">` + (im ? `<img src="${D.thumbRoot}${im.id}.jpg" alt="" loading="lazy">`
     : DRAW_NOTE[t.draw] ? `<span class="tx" aria-hidden="true">${T("notRecorded")}</span>`
-    : `<span class="dr">${drawing(t, " ")}</span>`;
-  return `<a class="item${im ? " ph" : ""}" href="#${hashFor({t: t.id, cat: S.cat, per: S.per, q: S.q})}" aria-label="${esc(tn(t))}${t.local ? " (" + esc(t.local) + ")" : ""}"><span class="tile">${face}${label}</span></a>`;
+    : `<span class="dr">${drawing(t, " ")}</span>`) + `<span class="tag">${esc(cn(t.cat))}</span></span>`;
+  return `<a data-ar="${ar}" class="item${im ? " ph" : ""}" href="#${hashFor({t: t.id, cat: S.cat, per: S.per, q: S.q})}" aria-label="${esc(tn(t))}${t.local ? " (" + esc(t.local) + ")" : ""}"><span class="tile">${face}${label}</span></a>`;
 }
 function renderShelf() {
   const list = filtered();
   const box = document.getElementById("shelf");
   box.innerHTML = list.map(cover).join("");
   box.hidden = !list.length;
+  masonry();
   document.getElementById("status").textContent = list.length ? num(T("count")(list.length, D.types.length)).replace(/\d+/g, m => num(m)) : "";
   document.getElementById("none").hidden = !!list.length;
-  app.querySelectorAll(".cats button").forEach(b => b.setAttribute("aria-pressed", b.dataset.v === S.cat));
-  app.querySelectorAll(".secs button").forEach(b => b.setAttribute("aria-pressed", b.dataset.v === S.per));
+  app.querySelectorAll(".fcat button").forEach(b => b.setAttribute("aria-pressed", b.dataset.v === S.cat));
+  app.querySelectorAll(".fper button").forEach(b => b.setAttribute("aria-pressed", b.dataset.v === S.per));
 }
+/* home grid: columns of different widths (wide, narrow, wide, narrow); each card goes to the shortest column,
+   so the reading order still runs roughly left to right */
+function masonry() {
+  const box = document.getElementById("shelf");
+  if (!box) return;
+  const items = [...box.querySelectorAll(":scope > .item, :scope > .mcol > .item")];
+  const W = box.clientWidth || 1200;
+  const fr = W >= 1100 ? [3, 2, 3, 2] : W >= 760 ? [3, 2, 3] : W >= 420 ? [1, 1] : [1];
+  const gap = W >= 760 ? 44 : 16, sum = fr.reduce((a, b) => a + b, 0), cw = fr.map(f => (W - gap * (fr.length - 1)) * f / sum);
+  const cols = fr.map(f => { const c = document.createElement("div"); c.className = "mcol"; c.style.flex = f + " 1 0"; return c; });
+  const h = fr.map(() => 0);
+  for (const it of items) {
+    let k = 0; h.forEach((v, i) => { if (v < h[k] - 1) k = i; });
+    cols[k].appendChild(it);
+    h[k] += cw[k] * +it.dataset.ar + 130;
+  }
+  box.replaceChildren(...cols);
+  box.dataset.n = fr.length;
+}
+let mqW = 0;
+addEventListener("resize", () => { const s = document.getElementById("shelf"); if (!s) return; const n = s.clientWidth >= 1100 ? 4 : s.clientWidth >= 760 ? 3 : s.clientWidth >= 420 ? 2 : 1; if (n !== mqW) { mqW = n; masonry(); } });
 function renderHome() {
   const mail = CONTACT_EMAIL ? `<a href="mailto:${esc(CONTACT_EMAIL)}" dir="ltr"><b>${esc(CONTACT_EMAIL)}</b></a>` : `<b>${T("addEmail")}</b>`;
   app.innerHTML = `<div class="wrap fade">
-    <section class="intro">
-      <p class="lede">${esc(T("lede"))}</p>
-      <div class="secs" role="group" aria-label="${T("periodsLabel")}">${PERIODS.map(p => `<button data-v="${p}" aria-pressed="false">§${T("periods")[p]}</button>`).join("")}</div>
+    <section class="hero">
+      <p class="lede2">${esc(T("lede"))} ${esc(T("about")(num(Object.keys(D.sources).length), num(D.types.length), num(Object.keys(D.facts).length), num(Object.keys(D.imgs).length)))}</p>
+      <div class="frow fcat" role="group" aria-label="${T("formsLabel")}"><span class="flab">${T("seeAll")}</span>
+        <button data-v="all" aria-pressed="false">${T("all")}</button>${D.cats.map(c => `<button data-v="${c.id}" aria-pressed="false">${esc(cn(c.id))}</button>`).join("")}
+      </div>
+      <div class="frow fper" role="group" aria-label="${T("periodsLabel")}"><span class="flab">${T("periodLab")}</span>
+        ${PERIODS.map(p => `<button data-v="${p}" aria-pressed="false">${T("periods")[p]}</button>`).join("")}
+      </div>
     </section>
-    <div class="cols">
-      <p>${esc(T("about")(num(Object.keys(D.sources).length), num(D.types.length), num(Object.keys(D.facts).length), num(Object.keys(D.imgs).length)))}</p>
-      <p>${esc(T("submit"))} ${mail}</p>
-    </div>
-    <nav class="cats" aria-label="${T("formsLabel")}"><ul>
-      <li><button data-v="all" aria-pressed="false">${T("all")}</button></li>
-      ${D.cats.map(c => `<li><button data-v="${c.id}" aria-pressed="false">${esc(cn(c.id))}</button></li>`).join("")}
-    </ul></nav>
     <p class="status" id="status" aria-live="polite"></p>
-    <div class="shelf" id="shelf"></div>
+    <div class="shelf mas" id="shelf"></div>
     <p class="empty" id="none" hidden>${T("none")}</p>
+    <p class="submit2">${esc(T("submit"))} ${mail}</p>
   </div>`;
-  app.querySelectorAll(".cats button").forEach(b => b.onclick = () => { S.cat = b.dataset.v; history.replaceState(null, "", "#" + listHash()); renderShelf(); });
-  app.querySelectorAll(".secs button").forEach(b => b.onclick = () => { S.per = S.per === b.dataset.v ? "all" : b.dataset.v; history.replaceState(null, "", "#" + listHash()); renderShelf(); });
+  app.querySelectorAll(".fcat button").forEach(b => b.onclick = () => { S.cat = b.dataset.v; history.replaceState(null, "", "#" + listHash()); renderShelf(); });
+  app.querySelectorAll(".fper button").forEach(b => b.onclick = () => { S.per = S.per === b.dataset.v ? "all" : b.dataset.v; history.replaceState(null, "", "#" + listHash()); renderShelf(); });
   renderShelf();
 }
 
