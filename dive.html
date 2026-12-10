@@ -273,6 +273,27 @@ function relax(N, iters, pull, keepIn) {
     }
   }
 }
+/* push apart picture rectangles (plus a gap) until none overlap */
+const GAP = 34;
+function separate(N) {
+  for (let k = 0; k < 600; k++) {
+    let hit = 0;
+    for (let i = 0; i < N.length; i++) {
+      const A = N[i];
+      for (let j = i + 1; j < N.length; j++) {
+        const B = N[j], dx = B.x - A.x, dy = B.y - A.y;
+        const ox = A.hw + B.hw - Math.abs(dx), oy = A.hh + B.hh - Math.abs(dy);
+        if (ox <= 0 || oy <= 0) continue;
+        hit++;
+        /* move along the shallower overlap, a bit past it so it settles */
+        if (ox < oy) { const m = (ox / 2 + .5) * (dx < 0 ? -1 : 1); A.x -= m; B.x += m; }
+        else { const m = (oy / 2 + .5) * (dy < 0 ? -1 : 1); A.y -= m; B.y += m; }
+      }
+    }
+    if (!hit) return k;
+  }
+  return -1;
+}
 const L = {map: {pos: new Map(), labels: []}, scatter: {pos: new Map(), labels: []}};
 (function buildMap() {
   /* the GB images tile the whole outline: a jittered grid fills the shape, and each image takes the free
@@ -317,22 +338,25 @@ const L = {map: {pos: new Map(), labels: []}, scatter: {pos: new Map(), labels: 
   const N = [], discs = [];
   let far = 0;
   order.forEach((c, i) => {
-    const n = groups[c].length, spread = 70 + 30 * Math.sqrt(n), rad = spread * 1.9;
+    /* disc big enough to hold the cluster's pictures with room between them */
+    const area = groups[c].reduce((t, it) => t + (it.sScatter + GAP) * (it.sScatter * it.a + GAP), 0);
+    const rad = Math.sqrt(area / (.5 * Math.PI));
     /* walk out along a spiral until this cluster's disc clears every earlier one */
     let cx = 0, cy = 0;
     for (let t = i ? 2 : 0; ; t += .35) {
       const ang = t * 2.39996 * .5 + i, R = t * 170;
       cx = Math.cos(ang) * R; cy = Math.sin(ang) * R * .8;
-      if (discs.every(q => Math.hypot(q.x - cx, q.y - cy) > q.r + rad + 160 + rnd() * 220)) break;
+      if (discs.every(q => Math.hypot(q.x - cx, q.y - cy) > q.r + rad + 200 + rnd() * 200)) break;
     }
     discs.push({x: cx, y: cy, r: rad});
     far = Math.max(far, Math.hypot(cx, cy) + rad);
-    groups[c].forEach(it => {
-      const w = it.sScatter;
-      N.push({it, w, c, x: cx + gauss() * spread, y: cy + gauss() * spread * .8, ax: cx, ay: cy, r: w * .4});
+    /* bigger pictures toward the middle, small ones drift to the edge */
+    groups[c].slice().sort((p, q) => q.sScatter - p.sScatter).forEach((it, k, arr) => {
+      const w = it.sScatter, rr = rad * Math.sqrt((k + rnd()) / arr.length) * .9, an = rnd() * Math.PI * 2;
+      N.push({it, w, c, x: cx + Math.cos(an) * rr, y: cy + Math.sin(an) * rr, hw: w / 2 + GAP / 2, hh: w * it.a / 2 + GAP / 2});
     });
   });
-  relax(N, 70, 0, false);
+  separate(N);
   N.forEach(n => L.scatter.pos.set(n.it, {x: n.x, y: n.y, w: n.w}));
   order.forEach(c => {
     const M = N.filter(n => n.c === c);
@@ -384,7 +408,7 @@ function setLayout(k, first) {
 }
 /* scatter opens close up, in the middle of the largest cluster, like walking into the archive */
 function dive(first) {
-  const z = clamp(Math.min(innerWidth, innerHeight * 1.5) / 1200, .55, 1.6);
+  const z = clamp(Math.min(innerWidth, innerHeight * 1.5) / 1350, .55, 1.6);
   tgt.z = z; tgt.x = innerWidth / 2 - L.scatter.home[0] * z; tgt.y = innerHeight / 2 - L.scatter.home[1] * z;
   if (first) { cam.z = z * .45; cam.x = innerWidth / 2 - L.scatter.home[0] * cam.z; cam.y = innerHeight / 2 - L.scatter.home[1] * cam.z; }
 }
