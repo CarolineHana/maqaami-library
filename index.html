@@ -418,6 +418,10 @@ html[lang="ur"] .lede2{line-height:2.1}
 html[lang="ur"] .frow button{padding:4px 16px 8px;line-height:1.9}
 html[lang="ur"] .item .tag{left:auto;right:14px}
 html[lang="ur"] .brand h1{font-family:"Noto Nastaliq Urdu",serif;font-size:clamp(24px,2.4vw,34px);line-height:1.8}
+/* 2026-12-09b: title only below the picture; Urdu name in a white label at the top right of the picture */
+.item .pic .loc{position:absolute;top:12px;right:12px;left:auto;margin:0;background:#fff;color:#000;border-radius:999px;padding:0 12px 3px;font:400 15px/2.1 "Noto Nastaliq Urdu",serif;pointer-events:none;z-index:1}
+.item .nm{margin-top:14px}
+@media (max-width:760px){.item .pic .loc{top:8px;right:8px;font-size:13px;padding:0 9px 2px}}
 </style>
 </head>
 <body>
@@ -643,13 +647,12 @@ const LOCAL_UR = {
 };
 function cover(t) {
   const lu = LOCAL_UR[t.id];
-  const kick = (t.local || t.region || "").split(" · ")[0];
-  const label = `${kick ? `<span class="kick">${esc(kick)}</span>` : ""}<span class="nm"><b>${esc(tn(t))}</b></span>${lu ? `<span class="loc" lang="ur" dir="rtl"><b>${esc(lu)}</b></span>` : ""}`;
+  const label = `<span class="nm"><b>${esc(tn(t))}</b></span>`;
   const im = t.cover && D.imgs[t.cover];
   const ar = im ? Math.min(1.45, Math.max(.75, im.a || 1.25)) : 1.25;
   const face = `<span class="pic" style="aspect-ratio:1/${ar}">` + (im ? `<img src="${D.thumbRoot}${im.id}.jpg" alt="" loading="lazy">`
     : DRAW_NOTE[t.draw] ? `<span class="tx" aria-hidden="true">${T("notRecorded")}</span>`
-    : `<span class="dr">${drawing(t, " ")}</span>`) + `<span class="tag">${esc(cn(t.cat))}</span></span>`;
+    : `<span class="dr">${drawing(t, " ")}</span>`) + (lu ? `<span class="loc" lang="ur" dir="rtl">${esc(lu)}</span>` : "") + `</span>`;
   return `<a data-ar="${ar}" class="item${im ? " ph" : ""}" href="#${hashFor({t: t.id, cat: S.cat, per: S.per, q: S.q})}" aria-label="${esc(tn(t))}${t.local ? " (" + esc(t.local) + ")" : ""}"><span class="tile">${face}${label}</span></a>`;
 }
 function renderShelf() {
@@ -677,7 +680,7 @@ function masonry() {
   for (const it of items) {
     let k = 0; h.forEach((v, i) => { if (v < h[k] - 1) k = i; });
     cols[k].appendChild(it);
-    h[k] += cw[k] * +it.dataset.ar + 130;
+    h[k] += cw[k] * +it.dataset.ar + 80;
   }
   box.replaceChildren(...cols);
   box.dataset.n = fr.length;
@@ -692,9 +695,6 @@ function renderHome() {
       <div class="frow fcat" role="group" aria-label="${T("formsLabel")}"><span class="flab">${T("seeAll")}</span>
         <button data-v="all" aria-pressed="false">${T("all")}</button>${D.cats.map(c => `<button data-v="${c.id}" aria-pressed="false">${esc(cn(c.id))}</button>`).join("")}
       </div>
-      <div class="frow fper" role="group" aria-label="${T("periodsLabel")}"><span class="flab">${T("periodLab")}</span>
-        ${PERIODS.map(p => `<button data-v="${p}" aria-pressed="false">${T("periods")[p]}</button>`).join("")}
-      </div>
     </section>
     <p class="status" id="status" aria-live="polite"></p>
     <div class="shelf mas" id="shelf"></div>
@@ -702,6 +702,7 @@ function renderHome() {
     <p class="submit2">${esc(T("submit"))} ${mail}</p>
   </div>`;
   app.querySelectorAll(".fcat button").forEach(b => b.onclick = () => { S.cat = b.dataset.v; history.replaceState(null, "", "#" + listHash()); renderShelf(); });
+  if (S.per !== "all") S.per = "all";
   app.querySelectorAll(".fper button").forEach(b => b.onclick = () => { S.per = S.per === b.dataset.v ? "all" : b.dataset.v; history.replaceState(null, "", "#" + listHash()); renderShelf(); });
   renderShelf();
 }
