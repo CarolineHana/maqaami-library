@@ -276,7 +276,7 @@ body.dp-on footer{border-top:1px solid #000;color:#555;font-family:var(--label);
 
 .dp-diag .dp-note{font:13px/1.5 var(--label);color:#666;margin:0 0 26px}
 .dp-steps{margin:0;max-width:100%;overflow:hidden}
-.dp-anim{margin-top:72px;max-width:100%;overflow:hidden}
+.dp-anim{margin-top:48px;max-width:100%;overflow:hidden}
 .dp-anim{min-height:200px}
 .dp-foot{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:48px;margin-top:120px;padding-top:20px;border-top:1px solid #000}
 .dp-foot .dp-label{margin-bottom:9px}
@@ -807,8 +807,8 @@ function renderDetail(t) {
     try {
       const r = MemDiag.compile(recipe);
       const draw = () => {
-        MemDiag.steps(document.getElementById("mdSteps"), r, {maxH: 300});
-        mdCtl = MemDiag.animate(document.getElementById("mdAnim"), r, {maxH: 460, label: T("anim"), playText: T("play"), pauseText: T("pause")});
+        MemDiag.steps(document.getElementById("mdSteps"), r, {maxH: 190, style: {captions: false, unit: 10}});
+        mdCtl = MemDiag.animate(document.getElementById("mdAnim"), r, {maxH: 300, style: {animUnit: 13}, label: T("anim"), playText: T("play"), pauseText: T("pause")});
       };
       draw();
       let rt; window.onresize = () => { clearTimeout(rt); rt = setTimeout(() => document.getElementById("mdSteps") && draw(), 200); };
