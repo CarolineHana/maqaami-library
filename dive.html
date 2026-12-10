@@ -340,6 +340,8 @@ const L = {map: {pos: new Map(), labels: []}, scatter: {pos: new Map(), labels: 
     L.scatter.labels.push({t: c === "other" ? "Other" : CATN[c], sub: M.length + " images", x: x0, y: y0 - 40});
   });
   const ca = rnd() * Math.PI * 2;
+  { const big = order.reduce((a, c) => groups[c].length > groups[a].length ? c : a, order[0]), M = N.filter(n => n.c === big);
+    L.scatter.home = [M.reduce((s, n) => s + n.x, 0) / M.length, M.reduce((s, n) => s + n.y, 0) / M.length]; }
   L.scatter.coin = [Math.cos(ca) * (far + 420), Math.sin(ca) * (far + 420) * .8];
 })();
 
@@ -378,7 +380,13 @@ function setLayout(k, first) {
   labEls.forEach(el => el.classList.toggle("hide", el.dataset.l !== k));
   $("outline").classList.toggle("hide", k !== "map");
   document.querySelectorAll("#modes button").forEach(b => b.setAttribute("aria-pressed", b.dataset.l === k));
-  fit(first);
+  if (k === "scatter") dive(first); else fit(first);
+}
+/* scatter opens close up, in the middle of the largest cluster, like walking into the archive */
+function dive(first) {
+  const z = clamp(Math.min(innerWidth, innerHeight * 1.5) / 1200, .55, 1.6);
+  tgt.z = z; tgt.x = innerWidth / 2 - L.scatter.home[0] * z; tgt.y = innerHeight / 2 - L.scatter.home[1] * z;
+  if (first) { cam.z = z * .45; cam.x = innerWidth / 2 - L.scatter.home[0] * cam.z; cam.y = innerHeight / 2 - L.scatter.home[1] * cam.z; }
 }
 function bounds() {
   let x0 = 1e9, y0 = 1e9, x1 = -1e9, y1 = -1e9;
@@ -387,7 +395,7 @@ function bounds() {
 }
 
 /* ---------- camera ---------- */
-const cam = {x: 0, y: 0, z: 1}, tgt = {x: 0, y: 0, z: 1};
+const cam = {x: 0, y: 0, z: 1}, tgt = {x: 0, y: 0, z: 1}, vel = {x: 0, y: 0};
 const ZMIN = .05, ZMAX = 9;
 function fit(now) {
   const b = bounds(), W = innerWidth, H = innerHeight, padX = 80, padY = 150;
@@ -402,6 +410,8 @@ function zoomAt(sx, sy, f) {
 function panBy(dx, dy, hard) { tgt.x += dx; tgt.y += dy; if (hard) { cam.x += dx; cam.y += dy; } }
 let lastMove = 0, upgraded = false;
 function frame() {
+  /* coast after a drag or a grab is let go */
+  if (Math.abs(vel.x) + Math.abs(vel.y) > .15) { tgt.x += vel.x; tgt.y += vel.y; vel.x *= .93; vel.y *= .93; } else vel.x = vel.y = 0;
   const k = .2, dz = tgt.z - cam.z, dx = tgt.x - cam.x, dy = tgt.y - cam.y;
   if (Math.abs(dz) > 1e-4 || Math.abs(dx) > .05 || Math.abs(dy) > .05) {
     cam.z += dz * k; cam.x += dx * k; cam.y += dy * k;
@@ -438,7 +448,8 @@ view.addEventListener("pointerdown", e => {
   if (e.button > 0) return;
   view.setPointerCapture(e.pointerId);
   ptrs.set(e.pointerId, {x: e.clientX, y: e.clientY});
-  if (ptrs.size === 1) { downAt = {x: e.clientX, y: e.clientY, target: e.target.closest(".it,.coin")}; dragged = false; }
+  vel.x = vel.y = 0;
+  if (ptrs.size === 1) { downAt = {x: e.clientX, y: e.clientY, target: e.target.closest(".it,.coin"), vx: 0, vy: 0, t: performance.now()}; dragged = false; }
   if (ptrs.size === 2) { const [a, b] = [...ptrs.values()]; pinch0 = {d: Math.hypot(a.x - b.x, a.y - b.y), z: tgt.z}; dragged = true; }
 });
 view.addEventListener("pointermove", e => {
@@ -453,7 +464,11 @@ view.addEventListener("pointermove", e => {
     return;
   }
   if (!dragged && downAt && Math.hypot(e.clientX - downAt.x, e.clientY - downAt.y) > 5) { dragged = true; view.classList.add("drag"); }
-  if (dragged) panBy(dx, dy, true);
+  if (dragged) {
+    panBy(dx, dy, true);
+    const t = performance.now(), dt = Math.max(t - downAt.t, 1); downAt.t = t;
+    downAt.vx = downAt.vx * .5 + dx / dt * 16.7 * .5; downAt.vy = downAt.vy * .5 + dy / dt * 16.7 * .5;
+  }
 });
 function endPtr(e) {
   if (!ptrs.has(e.pointerId)) return;
@@ -462,6 +477,7 @@ function endPtr(e) {
   if (ptrs.size === 0) {
     view.classList.remove("drag");
     if (!dragged && downAt && downAt.target && e.type === "pointerup") openEl(downAt.target);
+    if (dragged && downAt && !pinch0 && performance.now() - downAt.t < 80) { vel.x = downAt.vx; vel.y = downAt.vy; }
     downAt = null;
   }
 }
@@ -485,7 +501,7 @@ addEventListener("keydown", e => {
   else if (e.key === "m" || e.key === "M") setLayout(layout === "map" ? "scatter" : "map");
   else if (e.key === "0") fit();
 });
-addEventListener("resize", () => fit());
+addEventListener("resize", () => layout === "scatter" ? null : fit());
 document.querySelectorAll("#modes button").forEach(b => b.onclick = () => setLayout(b.dataset.l));
 
 /* ---------- reading card ---------- */
@@ -549,11 +565,11 @@ async function startHands() {
       const V = await import(MP + "/vision_bundle.mjs");
       const files = await V.FilesetResolver.forVisionTasks(MP + "/wasm");
       const opts = d => ({baseOptions: {modelAssetPath: "https://storage.googleapis.com/mediapipe-models/hand_landmarker/hand_landmarker/float16/1/hand_landmarker.task", delegate: d},
-                          runningMode: "VIDEO", numHands: 1, minHandDetectionConfidence: .6, minTrackingConfidence: .5});
+                          runningMode: "VIDEO", numHands: 1, minHandDetectionConfidence: .6, minHandPresenceConfidence: .55, minTrackingConfidence: .55});
       try { hl = await V.HandLandmarker.createFromOptions(files, opts("GPU")); }
       catch (e) { hl = await V.HandLandmarker.createFromOptions(files, opts("CPU")); }
     }
-    setMode("hand"); camText("Show your hand"); tracking = true; requestAnimationFrame(track);
+    setMode("hand"); camText("Show your hand"); tracking = true; track();
   } catch (e) {
     console.warn(e);
     camText(e && e.name === "NotAllowedError" ? "Camera blocked" : "Hand tracking unavailable");
@@ -567,88 +583,156 @@ function stopHands() {
   $("cam").hidden = true; $("hand").hidden = true;
   setMode("mouse");
 }
-const H = {x: innerWidth / 2, y: innerHeight / 2, seen: false, raw: null, cnt: 0, g: null, prev: null, s: 0, pinchT: 0, fired: false, hot: null};
+/* One Euro filter: heavy smoothing while the hand is still (no jitter),
+   light smoothing while it moves fast (no lag). */
+function OneEuro(minCut, beta) {
+  let x = null, dx = 0, t0 = 0;
+  const al = (c, dt) => 1 / (1 + 1 / (2 * Math.PI * c * dt));
+  const f = (v, t) => {
+    if (x === null) { x = v; t0 = t; return v; }
+    const dt = Math.max((t - t0) / 1000, 1 / 120); t0 = t;
+    dx += al(1, dt) * ((v - x) / dt - dx);
+    x += al(minCut + beta * Math.abs(dx), dt) * (v - x);
+    return x;
+  };
+  f.reset = () => { x = null; dx = 0; };
+  return f;
+}
+const fX = OneEuro(1.1, .006), fY = OneEuro(1.1, .006), fS = OneEuro(.8, .5);
+/* the part of the camera frame that maps onto the whole screen,
+   so you can reach the edges without stretching out of view */
+const BOX = {x0: .17, x1: .83, y0: .14, y1: .78};
+const H = {x: innerWidth / 2, y: innerHeight / 2, seen: false, shown: false, lostT: 0,
+           raw: "none", rawT: 0, g: "none", pinchOn: false, pinchT: 0, fired: false, lock: null,
+           z0: 0, s0: 0, hot: null, vx: 0, vy: 0, lastT: 0};
 let lastVT = -1;
 function track() {
   if (!tracking) return;
   const v = $("vid");
   if (hl && v.readyState >= 2 && v.currentTime !== lastVT) {
     lastVT = v.currentTime;
-    const r = hl.detectForVideo(v, performance.now());
-    handle(r.landmarks && r.landmarks[0]);
+    const now = performance.now();
+    const r = hl.detectForVideo(v, now);
+    handle(r.landmarks && r.landmarks[0], r.worldLandmarks && r.worldLandmarks[0], now);
   }
-  requestAnimationFrame(track);
+  if (v.requestVideoFrameCallback) v.requestVideoFrameCallback(track); else requestAnimationFrame(track);
 }
 const BONES = [[0,1],[1,2],[2,3],[3,4],[0,5],[5,6],[6,7],[7,8],[5,9],[9,10],[10,11],[11,12],[9,13],[13,14],[14,15],[15,16],[13,17],[0,17],[17,18],[18,19],[19,20]];
-function drawSkel(Lm) {
-  const c = $("skel"), g = c.getContext("2d");
-  g.clearRect(0, 0, c.width, c.height);
+function drawSkel(Lm, g) {
+  const c = $("skel"), x = c.getContext("2d"), W = c.width, Hh = c.height;
+  x.clearRect(0, 0, W, Hh);
+  /* faint frame: the reach area */
+  x.strokeStyle = "rgba(255,255,255,.22)"; x.lineWidth = 1.5; x.setLineDash([6, 6]);
+  x.strokeRect(BOX.x0 * W, BOX.y0 * Hh, (BOX.x1 - BOX.x0) * W, (BOX.y1 - BOX.y0) * Hh); x.setLineDash([]);
   if (!Lm) return;
-  g.strokeStyle = "rgba(255,255,255,.85)"; g.lineWidth = 2.5; g.beginPath();
-  BONES.forEach(([a, b]) => { g.moveTo(Lm[a].x * c.width, Lm[a].y * c.height); g.lineTo(Lm[b].x * c.width, Lm[b].y * c.height); });
-  g.stroke(); g.fillStyle = "#fff";
-  Lm.forEach(p => { g.beginPath(); g.arc(p.x * c.width, p.y * c.height, 3.2, 0, 7); g.fill(); });
+  const col = g === "pinch" ? "#ffd166" : g === "fist" ? "#7cc4ff" : g === "open" ? "#5fd38d" : "rgba(255,255,255,.85)";
+  x.strokeStyle = col; x.lineWidth = 2.5; x.beginPath();
+  BONES.forEach(([a, b]) => { x.moveTo(Lm[a].x * W, Lm[a].y * Hh); x.lineTo(Lm[b].x * W, Lm[b].y * Hh); });
+  x.stroke(); x.fillStyle = "#fff";
+  Lm.forEach(p => { x.beginPath(); x.arc(p.x * W, p.y * Hh, 3, 0, 7); x.fill(); });
 }
-function handle(Lm) {
-  drawSkel(Lm);
+/* bend of one finger in degrees, measured in 3D (world landmarks, metres),
+   so it still reads right when the finger points at the camera */
+function bend(P, a, b, c, d) {
+  const v = (i, j) => [P[j].x - P[i].x, P[j].y - P[i].y, P[j].z - P[i].z];
+  const ang = (u, w) => { const n = Math.hypot(...u) * Math.hypot(...w) || 1; return Math.acos(clamp((u[0]*w[0] + u[1]*w[1] + u[2]*w[2]) / n, -1, 1)) * 57.3; };
+  return ang(v(a, b), v(b, c)) + ang(v(b, c), v(c, d));
+}
+function classify(Lm, Wd) {
+  const P = Wd || Lm;
+  const dist = (a, b) => Math.hypot(P[a].x - P[b].x, P[a].y - P[b].y, (P[a].z - P[b].z) * (Wd ? 1 : .5));
+  const palm = (dist(0, 5) + dist(0, 17) + dist(5, 17)) / 3;
+  const B = [bend(P, 5, 6, 7, 8), bend(P, 9, 10, 11, 12), bend(P, 13, 14, 15, 16), bend(P, 17, 18, 19, 20)];
+  const nExt = B.filter(b => b < 55).length, nCurl = B.filter(b => b > 115).length;
+  const pr = dist(4, 8) / palm;
+  /* pinch has hysteresis: closes under .32, only opens again past .5 */
+  H.pinchOn = H.pinchOn ? pr < .5 : pr < .32 && B[0] < 140;
+  if (H.pinchOn) return "pinch";
+  if (nCurl >= 3 && B[0] > 105) return "fist";
+  if (nExt >= 4 || (nExt === 3 && nCurl === 0)) return "open";
+  return "none";
+}
+function handle(Lm, Wd, now) {
   const hand = $("hand");
+  const cardOn = card.classList.contains("on");
   if (!Lm) {
-    if (H.seen) camText("Hand out of view");
-    $("camDot").className = ""; hand.hidden = true; H.g = H.prev = null; H.raw = null; H.cnt = 0; setHot(null);
+    drawSkel(null);
+    if (H.shown && now - H.lostT > 280) {   /* short grace period before giving up on the hand */
+      hand.hidden = true; H.shown = false; setHot(null);
+      if (H.g === "fist") { vel.x = H.vx; vel.y = H.vy; }   /* let a grab coast on */
+      H.g = H.raw = "none"; H.pinchOn = false; fX.reset(); fY.reset(); fS.reset();
+      camText(H.seen ? "Hand out of view" : "Show your hand"); $("camDot").className = "";
+    }
     return;
   }
-  H.seen = true; $("camDot").className = "on";
-  const d = (a, b) => Math.hypot(Lm[a].x - Lm[b].x, Lm[a].y - Lm[b].y);
-  const s = d(0, 9);
-  const ext = [[8, 6], [12, 10], [16, 14], [20, 18]].map(([t, p]) => d(t, 0) > d(p, 0) * 1.12);
-  const nExt = ext.filter(Boolean).length;
-  const isPinch = d(4, 8) / s < .3;
-  const raw = isPinch ? "pinch" : nExt === 0 ? "fist" : nExt >= 4 ? "open" : "none";
-  if (raw === H.raw) H.cnt++; else { H.raw = raw; H.cnt = 1; }
-  const g = H.cnt >= 3 ? raw : H.g;
-  /* cursor: the middle of the palm, or between thumb and index when pinching; mirrored like the preview */
-  const px = raw === "pinch" ? (Lm[4].x + Lm[8].x) / 2 : Lm[9].x, py = raw === "pinch" ? (Lm[4].y + Lm[8].y) / 2 : Lm[9].y;
-  const tx = clamp(((1 - px) - .5) * 1.6 + .5, 0, 1) * innerWidth, ty = clamp((py - .5) * 1.6 + .5, 0, 1) * innerHeight;
+  H.lostT = now; H.seen = true; $("camDot").className = "on";
+  /* gesture must hold ~90 ms before it counts, so passing shapes don't fire */
+  const raw = classify(Lm, Wd);
+  if (raw !== H.raw) { H.raw = raw; H.rawT = now; }
+  const prev = H.g;
+  if (raw !== H.g && (now - H.rawT > 90 || (raw === "pinch" && now - H.rawT > 50))) H.g = raw;
+  const g = H.g;
+  drawSkel(Lm, g);
+  /* cursor follows the palm (wrist + knuckles), which barely moves when the fingers change shape */
+  const pc = [0, 5, 9, 13, 17], px = pc.reduce((s, i) => s + Lm[i].x, 0) / 5, py = pc.reduce((s, i) => s + Lm[i].y, 0) / 5;
+  const tx = clamp((1 - px - BOX.x0) / (BOX.x1 - BOX.x0), -.05, 1.05) * innerWidth;
+  const ty = clamp((py - BOX.y0) / (BOX.y1 - BOX.y0), -.05, 1.05) * innerHeight;
   const ox = H.x, oy = H.y;
-  if (hand.hidden) { H.x = tx; H.y = ty; } else { H.x += (tx - H.x) * .5; H.y += (ty - H.y) * .5; }
-  hand.hidden = false;
-  hand.style.transform = `translate(${H.x.toFixed(1)}px,${H.y.toFixed(1)}px)`;
-  hand.className = g === "fist" ? "fist" : g === "open" ? "open" : g === "pinch" ? "pinch" : "";
-  const cardOn = card.classList.contains("on");
-  if (g === "fist" && H.prev === "fist" && !cardOn) { panBy((H.x - ox) * 1.8, (H.y - oy) * 1.8); camText("Fist · moving"); }
-  else if (g === "open") {
-    const se = H.s ? H.s + (s - H.s) * .35 : s;
-    if (H.prev === "open" && H.s && !cardOn) {
-      const f = Math.pow(se / H.s, 2.4);
-      if (Math.abs(Math.log(f)) > .002) zoomAt(H.x, H.y, f);
-    }
-    H.s = se; camText("Open palm · closer to zoom");
-  } else if (g === "pinch") {
-    if (H.prev !== "pinch") { H.pinchT = performance.now(); H.fired = false; }
-    const p = clamp((performance.now() - H.pinchT) / 700, 0, 1);
+  if (!H.shown) { fX.reset(); fY.reset(); }
+  H.x = fX(tx, now); H.y = fY(ty, now);
+  const dt = Math.max(now - (H.lastT || now), 1); H.lastT = now;
+  H.shown = true; hand.hidden = false;
+  /* while pinching, the cursor stays where the pinch began: closing the fingers nudges the palm */
+  const cx = g === "pinch" && H.lock ? H.lock.x : H.x, cy = g === "pinch" && H.lock ? H.lock.y : H.y;
+  hand.style.transform = `translate(${cx.toFixed(1)}px,${cy.toFixed(1)}px)`;
+  hand.className = g === "none" ? "" : g;
+
+  if (g === "fist" && prev === "fist" && !cardOn) {
+    const dx = (H.x - ox) * 1.7, dy = (H.y - oy) * 1.7;
+    panBy(dx, dy, true); vel.x = vel.y = 0;
+    H.vx = H.vx * .6 + dx / dt * 16.7 * .4; H.vy = H.vy * .6 + dy / dt * 16.7 * .4;
+    camText("Fist · moving");
+  } else if (g === "fist") { H.vx = H.vy = 0; camText("Fist · move to drag"); }
+  if (prev === "fist" && g !== "fist") { vel.x = H.vx; vel.y = H.vy; }
+
+  /* open palm: zoom follows how far the hand is from where it started,
+     so holding still holds the zoom (no drift) */
+  const sz = fS((Math.hypot(Lm[0].x - Lm[5].x, Lm[0].y - Lm[5].y) + Math.hypot(Lm[0].x - Lm[17].x, Lm[0].y - Lm[17].y) + Math.hypot(Lm[5].x - Lm[17].x, Lm[5].y - Lm[17].y)) / 3, now);
+  if (g === "open" && !cardOn) {
+    if (prev !== "open" || !H.s0) { H.s0 = sz; H.z0 = tgt.z; }
+    let lr = Math.log(sz / H.s0);
+    lr = Math.sign(lr) * Math.max(0, Math.abs(lr) - .05);   /* dead zone */
+    const zT = clamp(H.z0 * Math.exp(lr * 3.4), ZMIN, ZMAX);
+    if (Math.abs(Math.log(zT / tgt.z)) > .003) zoomAt(H.x, H.y, zT / tgt.z);
+    camText(lr > 0 ? "Open palm · zooming in" : lr < 0 ? "Open palm · zooming out" : "Open palm · closer or further to zoom");
+  } else H.s0 = 0;
+
+  if (g === "pinch") {
+    if (prev !== "pinch") { H.pinchT = now; H.fired = false; H.lock = {x: H.x, y: H.y}; }
+    const p = clamp((now - H.pinchT) / 600, 0, 1);
     hand.style.setProperty("--p", p.toFixed(3));
-    camText(cardOn ? "Pinch & hold to close" : "Pinch & hold to read");
+    camText(cardOn ? "Pinch & hold to close" : H.hot ? "Pinch & hold to read" : "Pinch over an image");
     if (p >= 1 && !H.fired) {
       H.fired = true;
       if (cardOn) closeCard();
-      else { const el = pick(H.x, H.y); if (el) openEl(el); }
+      else { const el = pick(H.lock.x, H.lock.y); if (el) openEl(el); }
     }
-  } else if (g === "fist") camText("Fist · grab to move");
-  else camText("Hand in view");
-  if (g !== "open") H.s = 0;
-  if (!cardOn && g !== "fist") setHot(pick(H.x, H.y)); else setHot(null);
-  H.prev = g; H.g = g;
+  } else { H.lock = null; hand.style.setProperty("--p", 0); }
+  if (g === "none") camText(cardOn ? "Pinch & hold to close" : "Hand in view");
+  if (!cardOn && g !== "fist" && g !== "pinch") setHot(pick(H.x, H.y)); else if (g !== "pinch") setHot(null);
 }
 function pick(x, y) { const el = document.elementFromPoint(x, y); return el && el.closest ? el.closest(".it,.coin") : null; }
 function setHot(el) { if (H.hot === el) return; if (H.hot) H.hot.classList.remove("hot"); H.hot = el; if (el) el.classList.add("hot"); }
 
 /* ---------- start ---------- */
-$("goHand").onclick = () => { $("start").classList.add("gone"); startHands(); };
-$("goMouse").onclick = () => { $("start").classList.add("gone"); setMode("mouse"); };
+/* leaving the start screen sweeps the camera in */
+const enter = () => { $("start").classList.add("gone"); if (layout === "scatter") { const z = tgt.z; cam.z = tgt.z = z * .5; dive(); } };
+$("goHand").onclick = () => { enter(); startHands(); };
+$("goMouse").onclick = () => { enter(); setMode("mouse"); };
 setMode("mouse");
-/* dive.html#mouse skips the start screen; #scatter opens the scatter layout */
+/* dive.html#mouse skips the start screen; #map opens the map layout */
 if (/mouse/.test(location.hash)) $("start").hidden = true;
-setLayout(/scatter/.test(location.hash) ? "scatter" : "map", true);
+setLayout(/map/.test(location.hash) ? "map" : "scatter", true);
 world.style.transform = `translate(${cam.x}px,${cam.y}px) scale(${cam.z})`;
 labEls.forEach(el => { const l = el._l; el.style.transform = `translate(${l.x}px,${l.y}px) scale(${1 / cam.z})`; });
 requestAnimationFrame(() => requestAnimationFrame(() => world.classList.remove("noanim")));
