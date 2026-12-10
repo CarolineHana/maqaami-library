@@ -21,8 +21,8 @@ a{color:inherit}
 #view.drag{cursor:grabbing}
 #world{position:absolute;left:0;top:0;transform-origin:0 0}
 #world.moving{will-change:transform}
-.it{position:absolute;left:0;top:0;width:200px;background:#fff;padding:3px;border-radius:1.5px;
-  box-shadow:0 0 0 1px rgba(0,0,0,.05),0 2px 5px rgba(0,0,0,.05),0 12px 28px rgba(0,0,0,.07);
+.it{position:absolute;left:0;top:0;width:200px;background:#f1f1f1;
+  box-shadow:0 1px 2px rgba(0,0,0,.08),0 6px 16px rgba(0,0,0,.06);
   transition:transform 1.4s var(--ease),opacity .6s,box-shadow .25s,filter .25s;cursor:pointer}
 .it img{display:block;width:100%;height:100%;object-fit:cover;background:#f1f1f1;pointer-events:none;-webkit-user-drag:none}
 .it.out{opacity:0;pointer-events:none}
@@ -220,13 +220,17 @@ const gauss = () => { let u = 0; while (!u) u = rnd(); return Math.sqrt(-2 * Mat
 const CATN = Object.fromEntries(D.cats.map(c => [c.id, c.name]));
 const typesOf = {};
 D.types.forEach(t => t.imgs.forEach(i => (typesOf[i] = typesOf[i] || []).push(t)));
-const items = Object.values(D.imgs).map(im => {
+/* only the archive photographs taken in Gilgit-Baltistan: no drawings, diagrams or guideline pictures from elsewhere */
+const isArchive = im => im.gb && /^photo/.test(im.ty || "");
+const items = Object.values(D.imgs).filter(isArchive).map(im => {
   const types = typesOf[im.id] || [];
   return {im, id: im.id, a: clamp(im.a || 1.25, .6, 1.6), types, cat: types[0] ? types[0].cat : "other",
-          rot: rnd() < .14 ? (rnd() - .5) * 8 : 0, sScatter: 40 + Math.pow(rnd(), 1.9) * 160, sMap: 30 + Math.pow(rnd(), 2) * 64};
+          rot: 0, sScatter: 0, sMap: 30 + Math.pow(rnd(), 2) * 64};
 });
+/* scatter size by area, so tall and wide pictures read about the same */
+items.forEach(it => { it.sScatter = (78 + Math.pow(rnd(), 1.35) * 122) / Math.sqrt(it.a); });
 $("count").textContent = items.length + " images";
-$("startText").textContent = `${items.length} photographs and drawings of how houses are built in Gilgit-Baltistan, floating in one open space. Move through them with your hand or your mouse.`;
+$("startText").textContent = `${items.length} archive photographs of how houses are built in Gilgit-Baltistan, floating in one open space. Move through them with your hand or your mouse.`;
 
 /* ---------- geography: an approximate outline of Gilgit-Baltistan (lon, lat) ---------- */
 const K = 900, LON0 = 75.1, LAT0 = 35.85;
@@ -325,41 +329,41 @@ const L = {map: {pos: new Map(), labels: []}, scatter: {pos: new Map(), labels: 
   L.map.coin = P(35.47, 77.62);
 })();
 (function buildScatter() {
-  const groups = {};
-  items.forEach(it => (groups[it.cat] = groups[it.cat] || []).push(it));
-  const order = D.cats.map(c => c.id).concat("other").filter(c => groups[c]);
-  const N = [], discs = [];
-  let far = 0;
-  order.forEach((c, i) => {
-    /* disc big enough to hold the cluster's pictures with room between them */
-    const area = groups[c].reduce((t, it) => t + (it.sScatter + GAP) * (it.sScatter * it.a + GAP), 0);
-    const rad = Math.sqrt(area / (.5 * Math.PI));
-    /* walk out along a spiral until this cluster's disc clears every earlier one */
-    let cx = 0, cy = 0;
-    for (let t = i ? 2 : 0; ; t += .35) {
-      const ang = t * 2.39996 * .5 + i, R = t * 170;
-      cx = Math.cos(ang) * R; cy = Math.sin(ang) * R * .8;
-      if (discs.every(q => Math.hypot(q.x - cx, q.y - cy) > q.r + rad + 200 + rnd() * 200)) break;
-    }
-    discs.push({x: cx, y: cy, r: rad});
-    far = Math.max(far, Math.hypot(cx, cy) + rad);
-    /* bigger pictures toward the middle, small ones drift to the edge */
-    groups[c].slice().sort((p, q) => q.sScatter - p.sScatter).forEach((it, k, arr) => {
-      const w = it.sScatter, rr = rad * Math.sqrt((k + rnd()) / arr.length) * .9, an = rnd() * Math.PI * 2;
-      N.push({it, w, c, x: cx + Math.cos(an) * rr, y: cy + Math.sin(an) * rr, hw: w / 2 + GAP / 2, hh: w * it.a / 2 + GAP / 2});
+  /* one open field, mixed: pictures come in small loose groups (some alone, some in pairs or threes
+     sitting close), and the groups are spread with uneven gaps, like papers laid out on a table */
+  const pool = items.slice().sort(() => rnd() - .5), C = [];
+  for (let i = 0; i < pool.length;) {
+    const r = rnd(), n = Math.min(r < .5 ? 1 : r < .82 ? 2 : 3, pool.length - i), M = pool.slice(i, i + n);
+    i += n;
+    /* lay the members of a group side by side or stacked, nudged off line */
+    const horiz = rnd() < .6, parts = [];
+    let cur = 0;
+    M.forEach(it => {
+      const w = it.sScatter, h = w * it.a, tight = 6 + rnd() * 10;
+      if (horiz) { parts.push({it, w, dx: cur + w / 2, dy: (rnd() - .5) * h * .35}); cur += w + tight; }
+      else { parts.push({it, w, dx: (rnd() - .5) * w * .35, dy: cur + h / 2}); cur += h + tight; }
     });
-  });
-  separate(N);
-  N.forEach(n => L.scatter.pos.set(n.it, {x: n.x, y: n.y, w: n.w}));
-  order.forEach(c => {
-    const M = N.filter(n => n.c === c);
-    const x0 = Math.min(...M.map(n => n.x - n.w / 2)), y0 = Math.min(...M.map(n => n.y - n.w * n.it.a / 2));
-    L.scatter.labels.push({t: c === "other" ? "Other" : CATN[c], sub: M.length + " images", x: x0, y: y0 - 40});
-  });
+    let x0 = 1e9, y0 = 1e9, x1 = -1e9, y1 = -1e9;
+    parts.forEach(q => { const h = q.w * q.it.a; x0 = Math.min(x0, q.dx - q.w / 2); x1 = Math.max(x1, q.dx + q.w / 2); y0 = Math.min(y0, q.dy - h / 2); y1 = Math.max(y1, q.dy + h / 2); });
+    const mx = (x0 + x1) / 2, my = (y0 + y1) / 2;
+    parts.forEach(q => { q.dx -= mx; q.dy -= my; });
+    const gap = 14 + Math.pow(rnd(), 2.2) * 80;      /* mostly modest gaps, now and then a wide one */
+    C.push({parts, x: 0, y: 0, hw: (x1 - x0) / 2 + gap / 2, hh: (y1 - y0) / 2 + gap / 2});
+  }
+  /* start packed into a wide ellipse, then push groups apart until no two touch */
+  const area = C.reduce((t, c) => t + 4 * c.hw * c.hh, 0), ry = Math.sqrt(area / (Math.PI * 1.7) / .8), rx = ry * 1.7;
+  C.forEach(c => { const an = rnd() * Math.PI * 2, rr = Math.sqrt(rnd()); c.x = Math.cos(an) * rr * rx; c.y = Math.sin(an) * rr * ry; });
+  separate(C);
+  let far = 0;
+  C.forEach(c => c.parts.forEach(q => {
+    const x = c.x + q.dx, y = c.y + q.dy;
+    L.scatter.pos.set(q.it, {x, y, w: q.w});
+    far = Math.max(far, Math.hypot(x / 1.7, y));
+  }));
+  L.scatter.labels = [];
+  L.scatter.home = [0, 0];
   const ca = rnd() * Math.PI * 2;
-  { const big = order.reduce((a, c) => groups[c].length > groups[a].length ? c : a, order[0]), M = N.filter(n => n.c === big);
-    L.scatter.home = [M.reduce((s, n) => s + n.x, 0) / M.length, M.reduce((s, n) => s + n.y, 0) / M.length]; }
-  L.scatter.coin = [Math.cos(ca) * (far + 420), Math.sin(ca) * (far + 420) * .8];
+  L.scatter.coin = [Math.cos(ca) * (far + 260) * 1.7, Math.sin(ca) * (far + 260)];
 })();
 
 /* ---------- DOM ---------- */
@@ -403,7 +407,7 @@ function setLayout(k, first) {
 }
 /* scatter opens close up, in the middle of the largest cluster, like walking into the archive */
 function dive(first) {
-  const z = clamp(Math.min(innerWidth, innerHeight * 1.5) / 1350, .55, 1.6);
+  const z = clamp(Math.min(innerWidth, innerHeight * 1.5) / 1750, .55, 1.6);
   tgt.z = z; tgt.x = innerWidth / 2 - L.scatter.home[0] * z; tgt.y = innerHeight / 2 - L.scatter.home[1] * z;
   if (first) { cam.z = z * .45; cam.x = innerWidth / 2 - L.scatter.home[0] * cam.z; cam.y = innerHeight / 2 - L.scatter.home[1] * cam.z; }
 }
