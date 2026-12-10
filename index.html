@@ -807,7 +807,7 @@ function renderDetail(t) {
     try {
       const r = MemDiag.compile(recipe);
       const draw = () => {
-        MemDiag.steps(document.getElementById("mdSteps"), r, {maxH: 300});
+        MemDiag.steps(document.getElementById("mdSteps"), r, {maxH: 300, style: {captions: false}});
         mdCtl = MemDiag.animate(document.getElementById("mdAnim"), r, {maxH: 460, label: T("anim"), playText: T("play"), pauseText: T("pause")});
       };
       draw();
