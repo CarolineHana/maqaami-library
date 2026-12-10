@@ -21,11 +21,14 @@ a{color:inherit}
 #view.drag{cursor:grabbing}
 #world{position:absolute;left:0;top:0;transform-origin:0 0}
 #world.moving{will-change:transform}
-.it{position:absolute;left:0;top:0;width:200px;background:#f1f1f1;
-  box-shadow:0 1px 2px rgba(0,0,0,.08),0 6px 16px rgba(0,0,0,.06);
-  transition:box-shadow .25s,filter .25s;cursor:pointer;z-index:var(--zi,1)}
-.it img{display:block;width:100%;height:100%;object-fit:cover;background:#f1f1f1;pointer-events:none;-webkit-user-drag:none}
-.it:hover,.it.hot{box-shadow:0 0 0 1px rgba(0,0,0,.08),0 4px 10px rgba(0,0,0,.08),0 22px 48px rgba(0,0,0,.16);z-index:2000;opacity:1!important}
+#items{position:absolute;inset:0;overflow:hidden;contain:strict}
+.it{position:absolute;left:0;top:0;width:200px;cursor:pointer;z-index:var(--zi,1);will-change:transform,opacity;backface-visibility:hidden}
+.it .pic{width:100%;height:100%;background:#f1f1f1;box-shadow:0 1px 2px rgba(0,0,0,.09),0 6px 14px rgba(0,0,0,.06);
+  transition:transform .45s cubic-bezier(.2,.9,.25,1.15),box-shadow .45s var(--ease)}
+.it img{display:block;width:100%;height:100%;object-fit:cover;pointer-events:none;-webkit-user-drag:none}
+/* hover: the picture rises off the page toward you */
+.it:hover,.it.hot{z-index:2000;opacity:1!important}
+.it:hover .pic,.it.hot .pic{transform:translateY(-9px) scale(1.055);box-shadow:0 2px 4px rgba(0,0,0,.08),0 18px 30px rgba(0,0,0,.14),0 40px 70px rgba(0,0,0,.12)}
 .noanim .it,.noanim .coin,.noanim .lab{transition:none!important}
 
 .lab{position:absolute;left:0;top:0;transform-origin:0 0;white-space:nowrap;pointer-events:none;z-index:4;
@@ -139,6 +142,7 @@ a{color:inherit}
 </head>
 <body>
 <div id="view" aria-label="Archive images. Drag to move, scroll to zoom, click an image to read about it.">
+  <div id="items"></div>
   <div id="world" class="noanim">
   </div>
 </div>
@@ -298,7 +302,7 @@ const L = {groups: {pos: new Map(), labels: []}, scatter: {pos: new Map(), label
     const horiz = rnd() < .6, parts = [];
     let cur = 0;
     M.forEach(it => {
-      const w = it.sScatter * kz(it), h = w * it.a, tight = 6 + rnd() * 10;
+      const w = it.sScatter * kz(it), h = w * it.a, tight = 12 + rnd() * 12;
       if (horiz) { parts.push({it, w, dx: cur + w / 2, dy: (rnd() - .5) * h * .35}); cur += w + tight; }
       else { parts.push({it, w, dx: (rnd() - .5) * w * .35, dy: cur + h / 2}); cur += h + tight; }
     });
@@ -306,35 +310,45 @@ const L = {groups: {pos: new Map(), labels: []}, scatter: {pos: new Map(), label
     parts.forEach(q => { const h = q.w * q.it.a; x0 = Math.min(x0, q.dx - q.w / 2); x1 = Math.max(x1, q.dx + q.w / 2); y0 = Math.min(y0, q.dy - h / 2); y1 = Math.max(y1, q.dy + h / 2); });
     const mx = (x0 + x1) / 2, my = (y0 + y1) / 2;
     parts.forEach(q => { q.dx -= mx; q.dy -= my; });
-    const gap = 14 + Math.pow(rnd(), 2.2) * 80;      /* mostly modest gaps, now and then a wide one */
+    const gap = 26 + Math.pow(rnd(), 2) * 90;      /* mostly modest gaps, now and then a wide one */
     C.push({parts, x: 0, y: 0, hw: (x1 - x0) / 2 + gap / 2, hh: (y1 - y0) / 2 + gap / 2});
   }
   /* start packed into a wide ellipse, then push groups apart until no two touch */
   const area = C.reduce((t, c) => t + 4 * c.hw * c.hh, 0), ry = Math.sqrt(area / (Math.PI * 1.7) / .8), rx = ry * 1.7;
   C.forEach(c => { const an = rnd() * Math.PI * 2, rr = Math.sqrt(rnd()); c.x = Math.cos(an) * rr * rx; c.y = Math.sin(an) * rr * ry; });
   separate(C);
+  /* the field's edge: an ellipse just around the laid-out pictures */
+  let ex = 1, ey = 1;
+  C.forEach(c => c.parts.forEach(q => { ex = Math.max(ex, Math.abs(c.x + q.dx)); ey = Math.max(ey, Math.abs(c.y + q.dy)); }));
+  const R0 = Math.max(ex / 1.7, ey) * 1.08, z0 = Math.sqrt(homeZ());
+  L.scatter.edge = {rx: R0 * 1.7, ry: R0};
   let far = 0;
   C.forEach(c => c.parts.forEach(q => {
-    const k = kz(q.it), x = (c.x + q.dx) / k, y = (c.y + q.dy) / k;
+    /* a deep picture near the rim would unproject far outside; pull its depth in just enough to stay inside */
+    const px = c.x + q.dx, py = c.y + q.dy, rr = Math.hypot(px / 1.7, py) / R0;
+    let k = kz(q.it);
+    if (rr / k > 1) { k = Math.min(1, rr); q.it.dep = (1 / k - 1) / z0; }
+    const x = px / k, y = py / k;
     L.scatter.pos.set(q.it, {x, y, w: q.w / k});
     far = Math.max(far, Math.hypot(x / 1.7, y));
   }));
   L.scatter.labels = [];
   L.scatter.home = [0, 0];
   const ca = rnd() * Math.PI * 2;
-  L.scatter.coin = [Math.cos(ca) * (far + 260) * 1.7, Math.sin(ca) * (far + 260)];
+  L.scatter.coin = [Math.cos(ca) * R0 * .97 * 1.7, Math.sin(ca) * R0 * .97];
 })();
 
 /* ---------- DOM ---------- */
-const frag = document.createDocumentFragment();
+const frag = document.createDocumentFragment(), ifrag = document.createDocumentFragment();
 items.forEach(it => {
   const el = document.createElement("div");
   el.className = "it"; el.tabIndex = -1;
   el.style.height = (200 * it.a) + "px";
   el.style.setProperty("--zi", Math.round(1000 - it.dep * 500));
-  el.innerHTML = `<img src="${D.thumbRoot}${it.id}.jpg" alt="" decoding="async">`;
-  el._it = it; it.el = el;
-  frag.appendChild(el);
+  el.innerHTML = `<div class="pic"><img src="${D.thumbRoot}${it.id}.jpg" alt="" decoding="async"></div>`;
+  el._it = it; it.el = el; it.img = el.querySelector("img");
+  it.ph = rnd() * 6.283; it.om = .45 + rnd() * .35;   /* each picture bobs at its own pace */
+  ifrag.appendChild(el);
 });
 const coin = document.createElement("div");
 coin.className = "coin"; coin.title = "";
@@ -347,6 +361,7 @@ for (const k of ["groups", "scatter"]) L[k].labels.forEach(l => {
   el._l = l; labEls.push(el); frag.appendChild(el);
 });
 world.appendChild(frag);
+$("items").appendChild(ifrag);
 
 let layout = "scatter";
 function setLayout(k, first) {
@@ -367,23 +382,51 @@ function setLayout(k, first) {
 }
 /* perspective: a picture at depth d shrinks toward the middle of the screen and moves less when you pan.
    Zooming in brings the far ones closer too, just more slowly than the near ones. */
-let trans = null, camSig = "";
+let trans = null, camSig = "", floatAmt = 1;
 const depthK = d => 1 / (1 + d * Math.sqrt(cam.z));
+/* the cursor (mouse or hand), smoothed: near pictures lean away from it more than far ones */
+const mouse = {x: innerWidth / 2, y: innerHeight / 2, sx: innerWidth / 2, sy: innerHeight / 2};
+addEventListener("pointermove", e => { if (mode !== "hand") { mouse.x = e.clientX; mouse.y = e.clientY; } }, {passive: true});
+/* everything is placed straight in screen space each frame: one transform per picture, no nested scaling,
+   pictures off screen are skipped */
 function render(force) {
   const now = performance.now();
   let e = 1;
   if (trans) { const t = trans.dur ? clamp((now - trans.t0) / trans.dur, 0, 1) : 1; e = 1 - Math.pow(1 - t, 3); if (t >= 1) trans = null; else force = true; }
+  floatAmt += ((layout === "scatter" ? 1 : 0) - floatAmt) * .06;
+  if (mode === "hand" && H.shown) { mouse.x = H.x; mouse.y = H.y; }
+  mouse.sx += (mouse.x - mouse.sx) * .06; mouse.sy += (mouse.y - mouse.sy) * .06;
+  const floating = floatAmt > .002;
   const sig = cam.x.toFixed(2) + cam.y.toFixed(2) + cam.z.toFixed(5);
-  if (!force && sig === camSig) return;
+  if (!force && !floating && sig === camSig) return;
   camSig = sig;
-  const cX = (innerWidth / 2 - cam.x) / cam.z, cY = (innerHeight / 2 - cam.y) / cam.z;
-  items.forEach(it => {
-    const f = it.from, t = it.to, n = it.now = {x: f.x + (t.x - f.x) * e, y: f.y + (t.y - f.y) * e, w: f.w + (t.w - f.w) * e, d: f.d + (t.d - f.d) * e};
-    const k = depthK(n.d), X = cX + (n.x - cX) * k, Y = cY + (n.y - cY) * k, sc = n.w / 200 * k;
-    it.k = k;
-    it.el.style.transform = `translate(${(X - 100).toFixed(1)}px,${(Y - 100 * it.a).toFixed(1)}px) scale(${sc.toFixed(4)})`;
-    it.el.style.opacity = (1 - .38 * Math.min(n.d, 1.6) / 1.6).toFixed(3);
-  });
+  const W = innerWidth, Hh = innerHeight, Sx = W / 2, Sy = Hh / 2, z = cam.z;
+  const cX = (Sx - cam.x) / z, cY = (Sy - cam.y) / z, sz = Math.sqrt(z);
+  const mx = (mouse.sx - Sx) / W, my = (mouse.sy - Sy) / Hh, ts = now / 1000;
+  for (const it of items) {
+    let n = it.now;
+    if (trans || !n) {
+      const f = it.from, t = it.to;
+      n = it.now = {x: f.x + (t.x - f.x) * e, y: f.y + (t.y - f.y) * e, w: f.w + (t.w - f.w) * e, d: f.d + (t.d - f.d) * e};
+      const op = (1 - .38 * Math.min(n.d, 1.6) / 1.6).toFixed(2);
+      if (op !== it.op) { it.op = op; it.el.style.opacity = op; }
+    }
+    const k = 1 / (1 + n.d * sz), m = z * k, sc = n.w / 200 * m;
+    let X = Sx + (n.x - cX) * m, Y = Sy + (n.y - cY) * m;
+    const hw = 100 * sc, hh = 100 * it.a * sc;
+    it.k = k; it.sx = X; it.sy = Y; it.sw = 2 * hw;
+    /* cull: off screen pictures are hidden and not touched */
+    const off = X + hw < -60 || X - hw > W + 60 || Y + hh < -60 || Y - hh > Hh + 60;
+    if (off !== it.off) { it.off = off; it.el.style.visibility = off ? "hidden" : ""; }
+    if (off) continue;
+    if (floating) {
+      /* float: a slow bob, and a lean away from the cursor, stronger for near pictures */
+      const near = k * k;
+      X += (Math.sin(ts * it.om + it.ph) * 3 - mx * 46 * near) * floatAmt;
+      Y += (Math.cos(ts * it.om * .83 + it.ph * 1.3) * 4 - my * 34 * near) * floatAmt;
+    }
+    it.el.style.transform = `translate3d(${(X - 100).toFixed(1)}px,${(Y - 100 * it.a).toFixed(1)}px,0) scale(${sc.toFixed(4)})`;
+  }
 }
 /* scatter opens close up, in the middle of the largest cluster, like walking into the archive */
 function dive(first) {
@@ -407,43 +450,65 @@ function fit(now) {
   if (now) Object.assign(cam, tgt);
 }
 function zoomAt(sx, sy, f) {
-  const z2 = clamp(tgt.z * f, ZMIN, ZMAX), wx = (sx - tgt.x) / tgt.z, wy = (sy - tgt.y) / tgt.z;
+  const z2 = clamp(tgt.z * f, zMin(), ZMAX), wx = (sx - tgt.x) / tgt.z, wy = (sy - tgt.y) / tgt.z;
   tgt.z = z2; tgt.x = sx - wx * z2; tgt.y = sy - wy * z2;
 }
 function panBy(dx, dy, hard) { tgt.x += dx; tgt.y += dy; if (hard) { cam.x += dx; cam.y += dy; } }
 let lastMove = 0, upgraded = false;
+/* the scatter has an edge: you can't drift off into empty space or zoom out past the whole field */
+function zMin() {
+  if (layout !== "scatter" || !L.scatter.edge) return ZMIN;
+  const E = L.scatter.edge;
+  return Math.min(innerWidth / (2 * E.rx), innerHeight / (2 * E.ry)) * .95;
+}
+function keepIn() {
+  if (layout !== "scatter" || !L.scatter.edge || ptrs.size > 1) return;
+  const E = L.scatter.edge, cx = (innerWidth / 2 - tgt.x) / tgt.z, cy = (innerHeight / 2 - tgt.y) / tgt.z;
+  const q = Math.hypot(cx / E.rx, cy / E.ry);
+  if (tgt.z < zMin()) zoomAt(innerWidth / 2, innerHeight / 2, zMin() / tgt.z);
+  /* how far from the middle the view may sit: most of the field when close up, none at all when fully zoomed out */
+  const qMax = .82 * clamp(1 - zMin() / tgt.z, 0, 1) ** .6;
+  if (q <= qMax) return;
+  /* rubber band: past that the view is pulled back in, harder the further out it is */
+  const pull = q > qMax + .2 ? .25 : .08, f = (q - qMax) / q * pull;
+  tgt.x += cx * f * tgt.z; tgt.y += cy * f * tgt.z;
+  if (q > qMax + .2) { vel.x *= .6; vel.y *= .6; }
+}
 function frame() {
   /* coast after a drag or a grab is let go */
   if (Math.abs(vel.x) + Math.abs(vel.y) > .15) { tgt.x += vel.x; tgt.y += vel.y; vel.x *= .93; vel.y *= .93; } else vel.x = vel.y = 0;
+  keepIn();
   const k = .2, dz = tgt.z - cam.z, dx = tgt.x - cam.x, dy = tgt.y - cam.y;
   if (Math.abs(dz) > 1e-4 || Math.abs(dx) > .05 || Math.abs(dy) > .05) {
     cam.z += dz * k; cam.x += dx * k; cam.y += dy * k;
-    /* keep the point under the zoom steady while easing */
     world.style.transform = `translate(${cam.x.toFixed(2)}px,${cam.y.toFixed(2)}px) scale(${cam.z.toFixed(5)})`;
-    world.style.setProperty("--iz", (1 / cam.z).toFixed(4));
-    labEls.forEach(el => { const l = el._l; el.style.transform = `translate(${l.x}px,${l.y}px) scale(${(1 / cam.z).toFixed(4)}) translateY(-100%)`; });
-    world.classList.add("moving"); lastMove = performance.now(); upgraded = false;
+    if (layout !== "scatter" || labEls.some(el => !el.classList.contains("hide")))
+      labEls.forEach(el => { const l = el._l; el.style.transform = `translate(${l.x}px,${l.y}px) scale(${(1 / cam.z).toFixed(4)}) translateY(-100%)`; });
+    lastMove = performance.now(); upgraded = false;
     render(true);
-  } else if (trans) { render(true); lastMove = performance.now(); upgraded = false; }
-  else if (!upgraded && performance.now() - lastMove > 260) {
-    world.classList.remove("moving"); upgraded = true; upgradeVisible();
+  } else {
+    render(!!trans);
+    if (trans) { lastMove = performance.now(); upgraded = false; }
+    else if (!upgraded && performance.now() - lastMove > 260) { upgraded = true; upgradeVisible(); }
   }
   requestAnimationFrame(frame);
 }
 /* swap in the full-size picture for images that are big on screen */
 function upgradeVisible() {
   const W = innerWidth, H = innerHeight;
+  /* once the view settles, let the browser redraw visible pictures sharp at their current size
+     (while moving they are kept as fast GPU layers, which can soften after a big zoom) */
+  const vis = items.filter(it => !it.off);
+  vis.forEach(it => { it.el.style.willChange = "auto"; });
+  requestAnimationFrame(() => requestAnimationFrame(() => vis.forEach(it => { it.el.style.willChange = ""; })));
   items.forEach(it => {
-    if (it.full) return;
-    const p = it.now;
-    if (!p) return;
-    const sw = p.w * cam.z * (it.k || 1);
+    if (it.full || it.off || !it.sw) return;
+    const sw = it.sw;
     if (sw < 380) return;
-    const r = it.el.getBoundingClientRect(), sx = r.left + r.width / 2, sy = r.top + r.height / 2;
-    if (sx < -sw || sx > W + sw || sy < -sw || sy > H + sw) return;
+    if (it.sx < -sw || it.sx > W + sw || it.sy < -sw || it.sy > H + sw) return;
     it.full = true;
     const img = new Image(); img.decoding = "async";
-    img.onload = () => { it.el.firstChild.src = img.src; };
+    img.onload = () => { it.img.src = img.src; };
     img.src = D.imgRoot + it.im.f;
   });
 }
