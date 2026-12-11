@@ -11,7 +11,7 @@ architectural memory diagram that shows, step by step, how it is built.
 ```
 index.html                     the Library (English and Urdu)
 dive.html                      prototype: the archive photographs floating in an open field (mouse or hand gestures)
-studio.html                    prototype: a design collaborator that proposes concept directions from the Library's sources Its final step, Model, generates a 3D concept model of the chosen direction (studio-model.js, three.js viewer) with OBJ/MTL and DXF downloads.
+studio.html                    prototype: a design collaborator that proposes concept directions from the Library's sources It opens on a guided walkthrough (six questions, three directions, 3D model); the full studio is one click away (or studio.html#full). Its final step, Model, generates a 3D concept model of the chosen direction (studio-model.js, three.js viewer) with OBJ/MTL and DXF downloads.
 material-explorer-v2-data.js   structures, facts, sources and image index used by the page
 memory-diagrams/
   engine.js                    draws the massing diagrams and their animation

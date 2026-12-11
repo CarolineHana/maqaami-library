@@ -180,7 +180,7 @@ table.cmp{width:100%;border-collapse:collapse;table-layout:fixed}
 .doc li{margin:3px 0}
 
 /* lightbox / provenance drawer */
-#drawer{position:fixed;top:0;right:0;bottom:0;width:min(520px,94vw);background:#fff;border-left:1px solid var(--ink);transform:translateX(102%);transition:transform .35s cubic-bezier(.2,.8,.2,1);z-index:40;display:flex;flex-direction:column}
+#drawer{position:fixed;top:0;right:0;bottom:0;width:min(520px,94vw);background:#fff;border-left:1px solid var(--ink);transform:translateX(102%);transition:transform .35s cubic-bezier(.2,.8,.2,1);z-index:70;display:flex;flex-direction:column}
 #drawer.on{transform:none}
 #drawer .top{display:flex;justify-content:space-between;align-items:center;padding:14px 18px;border-bottom:1px solid var(--line)}
 #drawer .top button{border:0;background:none;font-size:22px;cursor:pointer;line-height:1}
@@ -191,7 +191,7 @@ table.cmp{width:100%;border-collapse:collapse;table-layout:fixed}
 #drawer .fact{border-top:1px solid var(--line);padding:10px 0;font-size:13.5px}
 #drawer .fact .cite{display:block;margin-top:4px}
 #drawer .note{background:var(--soft);border-radius:8px;padding:10px 12px;font-size:12.5px;margin:12px 0}
-#veil{position:fixed;inset:0;background:rgba(0,0,0,.18);opacity:0;pointer-events:none;transition:opacity .3s;z-index:39}
+#veil{position:fixed;inset:0;background:rgba(0,0,0,.18);opacity:0;pointer-events:none;transition:opacity .3s;z-index:69}
 #veil.on{opacity:1;pointer-events:auto}
 
 /* start */
@@ -237,6 +237,63 @@ table.cmp{width:100%;border-collapse:collapse;table-layout:fixed}
 .mdl .dl .btn{padding:8px 14px;font-size:12.5px}
 .mdl input[type=range]{width:100%}
 @media (max-width:1100px){.mdl{grid-template-columns:1fr}}
+
+/* guided walkthrough (the default way in) */
+#guide{position:fixed;inset:0;z-index:60;background:#fff;display:flex;flex-direction:column;overflow:hidden}
+#guide[hidden]{display:none}
+#guide .gtop{display:flex;align-items:center;gap:22px;padding:12px 22px;border-bottom:1px solid var(--ink);flex:none}
+#guide .gtop .sp{flex:1}
+#guide .prog{height:3px;background:var(--line);flex:none}
+#guide .prog i{display:block;height:100%;background:var(--ink);transition:width .35s}
+#gScroll{flex:1;overflow:auto}
+#gBody{max-width:820px;margin:0 auto;padding:56px 28px 40px}
+#gBody.wide{max-width:1240px;padding-top:36px}
+#gBody .k{font:11px/1.2 var(--sans);letter-spacing:.08em;text-transform:uppercase;color:var(--mid)}
+#gBody h1{font-size:clamp(32px,4vw,46px);line-height:1.08;margin:10px 0 10px}
+#gBody .hint{color:var(--mid);font-size:15px;margin:0 0 28px;max-width:600px}
+#gBody .sec{margin:26px 0 10px;font-size:13px;color:var(--mid)}
+.gopts{display:flex;flex-wrap:wrap;gap:8px}
+.gopts button{border:1px solid var(--line);background:#fff;border-radius:999px;padding:10px 16px;cursor:pointer;font-size:14px}
+.gopts button:hover{border-color:var(--ink)}
+.gopts button[aria-pressed="true"]{background:var(--ink);color:#fff;border-color:var(--ink)}
+.gopts button.idk{border-style:dashed;color:var(--mid)}
+.gopts button.idk[aria-pressed="true"]{color:#fff}
+.gcards{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:10px}
+.gcards button{text-align:left;border:1px solid var(--line);background:#fff;border-radius:12px;padding:16px;cursor:pointer;font-size:14px}
+.gcards button b{display:block;font:500 18px/1.2 var(--serif);margin-bottom:4px}
+.gcards button span{color:var(--mid);font-size:13px}
+.gcards button[aria-pressed="true"]{border-color:var(--ink);box-shadow:inset 0 0 0 1px var(--ink);background:var(--soft)}
+.grange{display:flex;align-items:center;gap:16px}
+.grange input{flex:1;max-width:420px}
+.grange b{font:500 26px var(--serif);min-width:110px}
+.gmat{display:grid;grid-template-columns:200px 1fr;gap:8px 16px;align-items:center}
+.gmat .gopts button{padding:7px 13px;font-size:13px}
+.gnav{display:flex;align-items:center;gap:12px;margin-top:44px}
+.gnav .sp{flex:1}
+.gintro p{font-size:17px;max-width:620px}
+.gintro ol{font-size:15px;color:var(--mid);padding-left:20px;line-height:1.9}
+.gdirs{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:18px;margin-top:8px}
+.gdir{border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column;background:#fff}
+.gdir img{width:100%;height:170px;object-fit:cover;display:block;background:var(--soft)}
+.gdir .b{padding:18px 20px 20px;display:flex;flex-direction:column;gap:10px;flex:1}
+.gdir h3{font-size:22px;line-height:1.15}
+.gdir p{margin:0;font-size:14px}
+.g-list{margin:0;padding-left:18px;font-size:13.5px}
+.gdir .chk{font-size:13px;background:var(--soft);border-radius:8px;padding:9px 11px}
+.gdir .chk b{font-weight:600}
+.gdir .btn{margin-top:auto;align-self:flex-start}
+.g-model{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:24px;align-items:start}
+.g-model .stage{position:relative;border:1px solid var(--line);border-radius:12px;overflow:hidden;height:min(66vh,620px)}
+.g-model .stage .vtools{position:absolute;left:12px;top:12px;display:flex;flex-wrap:wrap;gap:6px;z-index:2}
+.g-model .stage .vtools button{border:1px solid var(--line);background:rgba(255,255,255,.92);border-radius:999px;padding:5px 11px;cursor:pointer;font-size:12px}
+.g-model .stage .vtools button[aria-pressed="true"]{background:var(--ink);color:#fff;border-color:var(--ink)}
+.g-model .stage .msg{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:var(--mid);font-size:13px}
+.g-model .stage .stamp{position:absolute;right:12px;bottom:12px;margin:0;background:rgba(255,255,255,.9)}
+.g-model .stage .hint{position:absolute;left:12px;bottom:12px;font-size:11.5px;color:var(--mid);background:rgba(255,255,255,.85);padding:3px 8px;border-radius:6px}
+.g-side h3{font-size:24px;line-height:1.15;margin-bottom:8px}
+.g-side .dl{display:flex;flex-wrap:wrap;gap:6px;margin:16px 0 8px}
+.g-side .dl .btn{padding:9px 15px;font-size:13px}
+@media (max-width:900px){.g-model{grid-template-columns:1fr}.gmat{grid-template-columns:1fr}}
 </style>
 <script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"}}</script>
 </head>
@@ -248,6 +305,7 @@ table.cmp{width:100%;border-collapse:collapse;table-layout:fixed}
   </a>
   <span class="proj" id="projName"></span>
   <span class="tag" title="Concepts here are for discussion and sketching, not construction">Concept stage only</span>
+  <button class="lnk" id="guideBtn" type="button">Guided walkthrough</button>
   <button class="lnk" id="aboutBtn" type="button">About &amp; sources</button>
   <button class="lnk" id="newBtn" type="button">New project</button>
 </header>
@@ -263,6 +321,20 @@ table.cmp{width:100%;border-collapse:collapse;table-layout:fixed}
 </main>
 <div id="veil"></div>
 <aside id="drawer" aria-hidden="true"><div class="top"><span class="lab" id="dTitle">Source</span><button type="button" id="dClose" aria-label="Close">×</button></div><div class="body" id="dBody"></div></aside>
+
+<div id="guide" hidden>
+  <div class="gtop">
+    <a class="brand" href="index.html" title="Back to the Maqaami Library" style="display:flex;align-items:center;gap:9px;text-decoration:none">
+      <svg viewBox="0 0 34 30" aria-hidden="true" style="width:24px;height:21px"><path d="M1 28 L13 7 L17 13 L21 4 L33 28 Z" fill="#111"/><path d="M17 13 L21 4 L24.5 11 L22 10 L20 13 L18.5 11.5 Z" fill="#fff"/></svg>
+      <b style="font:500 19px/1 var(--serif)">Maqaami Library</b><span style="font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--mid)">Design studio</span>
+    </a>
+    <span class="sp"></span>
+    <button class="lnk" type="button" id="gAbout" style="border:0;background:none;text-decoration:underline;cursor:pointer;font-size:13px;color:var(--mid)">About &amp; sources</button>
+    <button class="lnk" type="button" id="gFull" style="border:0;background:none;text-decoration:underline;cursor:pointer;font-size:13px;color:var(--mid)">Open the full studio</button>
+  </div>
+  <div class="prog"><i id="gProg" style="width:0"></i></div>
+  <div id="gScroll"><div id="gBody"></div></div>
+</div>
 
 <div id="start">
   <div class="card">
@@ -989,9 +1061,8 @@ function modelSpec(d) {
   };
 }
 const SUNN = {S: "south", W: "west", E: "east", N: "north"};
-PANES.model = async () => {
-  if (!P.dirs.length) return PANES.dirs();
-  const d = current() || P.dirs[0];
+PANES.model = () => { if (!P.dirs.length) return PANES.dirs(); return renderModel(W(), current() || P.dirs[0], false); };
+async function renderModel(host, d, simple) {
   const spec = modelSpec(d), M = StudioModel.build(spec), I = M.info;
   const f1 = v => v.toFixed(1), f2 = v => v.toFixed(2);
   const slug = (P.name || "maqaami-studio").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "").slice(0, 40) + "-" + d.title.toLowerCase().replace(/[^a-z0-9]+/g, "-").slice(0, 30).replace(/-$/, "");
@@ -1001,7 +1072,25 @@ PANES.model = async () => {
     spec.slope ? `Site treated as a terrace stepping up behind the house${d.parts.foundation === "retaining-basement" ? ", with the back of the house set into it" : ""}.` : `Site treated as level ground.`,
     `Wall thickness ${f2(I.wallT)} m, plinth ${f2(I.plinth)} m and storey height 2.7 m are rules of thumb for these practices, not design values.`,
   ];
-  W().innerHTML = `<div class="pane" style="max-width:none"><h2>Model</h2>
+  const dl = `<div class="dl"><button class="btn" type="button" id="dObj">Download OBJ</button><button class="btn ghost" type="button" id="dDxf">Download DXF</button><button class="btn ghost" type="button" id="dPng">Save image</button></div>`;
+  const stage = `<div class="stage" id="stage">
+        <div class="vtools noprint" id="vbar">${(simple ? [["3d", "3D"], ["plan", "Plan"], ["south", "Front"]] : [["3d", "3D"], ["axo", "Axonometric"], ["plan", "Plan"], ["south", "Front"], ["east", "Side"]]).map(([k, n], i) => `<button type="button" data-v="${k}" aria-pressed="${!i}">${n}</button>`).join("")}<span style="width:8px"></span><button type="button" id="xpl" aria-pressed="false">Explode</button>${simple ? "" : `<button type="button" id="sty" aria-pressed="false">White model</button>`}</div>
+        <div class="msg" id="vmsg">Building the model…</div>
+        <div class="hint noprint">Drag to turn · scroll to zoom</div>
+        <div class="stamp">Concept model · not a verified technical plan</div>
+      </div>`;
+  if (simple) {
+    const made = PARTS.filter(p => ["wall", "roof", "foundation"].includes(p.k) && d.parts[p.k]).map(p => `<li><b>${p.n}:</b> ${esc(T[d.parts[p.k]].name)}</li>`).join("");
+    host.innerHTML = `<div class="g-model">${stage}
+      <div class="g-side">
+        <h3>${esc(d.title)}</h3>
+        <p class="muted">About ${Math.round(I.floorArea)} m² inside, ${f1(I.main[0])} × ${f1(I.main[1])} m main room${I.guest ? " plus a guest wing" : ""}, sunny side facing ${SUNN[spec.sun]}.</p>
+        <ul class="g-list">${made}</ul>
+        ${dl}
+        <p class="muted" style="font-size:12px">OBJ opens in Rhino, SketchUp and Blender; DXF in AutoCAD. Sizes are rules of thumb: check structure with a local engineer.</p>
+      </div></div>`;
+  } else
+  host.innerHTML = `<div class="pane" style="max-width:none"><h2>Model</h2>
   <p class="intro">A 3D concept model of the direction, built from its practices: walls, roof, base, openings${d.parts.outdoor ? ", outdoor room" : ""} and inside. It sits on named layers like a CAD massing file. Turn it, cut through it, take it apart, and download it for Rhino, SketchUp, AutoCAD or Blender.</p>
   <div class="picks noprint" style="margin-bottom:16px">${P.dirs.map(x => `<button type="button" data-pick="${x.id}" aria-pressed="${x.id === d.id}">${esc(x.title)}</button>`).join("")}</div>
   <div class="mdl">
@@ -1034,7 +1123,7 @@ PANES.model = async () => {
       <p class="muted" style="font-size:11.5px;margin:6px 0 0">Only the layers that are switched on are exported. OBJ is in metres with Y up (in Rhino, tick “Map OBJ Y to Rhino Z”). DXF is in metres with Z up, as 3D faces on the same layers.</p>
     </aside>
   </div></div>`;
-  W().querySelectorAll("[data-pick]").forEach(b => b.onclick = () => { P.focus = b.dataset.pick; save(); if (VIEW) { VIEW.dispose(); VIEW = null; } PANES.model(); });
+  host.querySelectorAll("[data-pick]").forEach(b => b.onclick = () => { P.focus = b.dataset.pick; save(); if (VIEW) { VIEW.dispose(); VIEW = null; } PANES.model(); });
   const file = (name, text, type) => { const a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([text], {type})); a.download = name; document.body.appendChild(a); a.click(); setTimeout(() => { URL.revokeObjectURL(a.href); a.remove(); }, 500); };
   const vis = () => VIEW ? VIEW.visible() : new Set(M.order.filter(nm => !M.layers[nm].hidden));
   const head = `${P.name || "Maqaami studio"} · ${d.title}`;
@@ -1044,15 +1133,15 @@ PANES.model = async () => {
   try {
     if (!THREE_) { const [three, oc] = await Promise.all([import("three"), import("three/addons/controls/OrbitControls.js")]); THREE_ = {three, Orbit: oc.OrbitControls}; }
   } catch (e) { $("vmsg").textContent = "The 3D viewer needs an internet connection to load. The downloads still work."; return; }
-  if (P.step !== "model" || !$("stage")) return;
+  if (!host.isConnected || !$("stage") || (!simple && P.step !== "model")) return;
   if (VIEW) VIEW.dispose();
   $("vmsg").remove();
   VIEW = StudioModel.view(THREE_.three, THREE_.Orbit, $("stage"), M);
   $("vbar").querySelectorAll("[data-v]").forEach(b => b.onclick = () => { $("vbar").querySelectorAll("[data-v]").forEach(x => x.setAttribute("aria-pressed", x === b)); VIEW.preset(b.dataset.v); });
   $("xpl").onclick = e => { const on = e.currentTarget.getAttribute("aria-pressed") !== "true"; e.currentTarget.setAttribute("aria-pressed", on); VIEW.setExplode(on); };
-  $("sty").onclick = e => { const on = e.currentTarget.getAttribute("aria-pressed") !== "true"; e.currentTarget.setAttribute("aria-pressed", on); VIEW.setStyle(on ? "white" : "material"); };
-  $("cut").oninput = e => { const v = e.target.value / 10, top = +e.target.max / 10; VIEW.setCut(v >= top ? null : v); $("cutv").textContent = v >= top ? "No cut" : `Cut at ${v.toFixed(1)} m`; };
-  $("lyrs").querySelectorAll("[data-l]").forEach(c => c.onchange = () => VIEW.setLayer(c.dataset.l, c.checked));
+  if ($("sty")) $("sty").onclick = e => { const on = e.currentTarget.getAttribute("aria-pressed") !== "true"; e.currentTarget.setAttribute("aria-pressed", on); VIEW.setStyle(on ? "white" : "material"); };
+  if ($("cut")) $("cut").oninput = e => { const v = e.target.value / 10, top = +e.target.max / 10; VIEW.setCut(v >= top ? null : v); $("cutv").textContent = v >= top ? "No cut" : `Cut at ${v.toFixed(1)} m`; };
+  if ($("lyrs")) $("lyrs").querySelectorAll("[data-l]").forEach(c => c.onchange = () => VIEW.setLayer(c.dataset.l, c.checked));
 };
 
 /* ---------- handoff ---------- */
@@ -1195,9 +1284,131 @@ $("aboutBtn").onclick = () => {
 $("goExample").onclick = () => startProject(example());
 $("goBlank").onclick = () => startProject(blank());
 $("newBtn").onclick = () => { if (confirm("Start a new project? The current one in this browser will be replaced.")) { localStorage.removeItem("maqaami-studio"); $("start").hidden = false; } };
+/* ---------- guided walkthrough: six short questions, three directions, then the 3D model ---------- */
+const G0 = () => ({i: 0, type: "", area: 120, areaSet: false, guest: false, place: "", sun: "", slope: "", quals: [], mats: {}, budget: "", time: "", mode: "hybrid", pick: null});
+let G = G0();
+const GN = 6;
+const GMATS = ["stone", "timber", "earth", "willow", "concrete", "cgi", "steel", "glass"];
+const opt = (f, v, label, cls = "") => `<button type="button" class="${cls}" data-set="${f}" data-val="${esc(String(v))}" aria-pressed="${G[f] === v}">${esc(label)}</button>`;
+const idk = f => opt(f, "", "I don't know", "idk");
+const GQ = [
+  null,
+  {q: "What are you building?", h: "Pick the closest type, then set roughly how big.", r: () => `
+    <div class="gopts">${BUILDING.map(b => opt("type", b, b)).join("")}</div>
+    <div class="sec">Size, floor area inside</div>
+    <div class="grange"><input type="range" min="30" max="300" step="5" value="${G.area}" data-range="area" aria-label="Floor area"><b id="gArea">${G.area} m²</b></div>
+    <div class="sec">Does a guest room need its own door?</div>
+    <div class="gopts">${opt("guest", true, "Yes")}${opt("guest", false, "No")}</div>`},
+  {q: "Where is the site?", h: "This decides which local practices fit best, and which way the house turns.", r: () => `
+    <div class="gopts">${PLACES.map(p => opt("place", p, p)).join("")}${idk("place")}</div>
+    <div class="sec">Which side gets the most sun?</div>
+    <div class="gopts">${[["S", "South"], ["W", "West"], ["E", "East"], ["N", "North"]].map(([k, n]) => opt("sun", k, n)).join("")}${idk("sun")}</div>
+    <div class="sec">Is the ground sloping?</div>
+    <div class="gopts">${opt("slope", "yes", "Yes, it slopes")}${opt("slope", "no", "No, it's flat")}${idk("slope")}</div>`},
+  {q: "What matters most?", h: "Choose up to three. They steer which practices are drawn on.", r: () => `
+    <div class="gcards">${QUALITIES.map(Q => `<button type="button" data-multi="${Q.k}" aria-pressed="${G.quals.includes(Q.k)}"><b>${esc(Q.n)}</b></button>`).join("")}</div>`},
+  {q: "What materials are easy to get?", h: "Leave a row empty if you're not sure; the studio will treat it as unknown.", r: () => `
+    <div class="gmat">${GMATS.map(k => { const m = MATS.find(x => x.k === k); return `<div>${esc(m.n)}</div><div class="gopts">${["plenty", "some", "none"].map(v => `<button type="button" data-mat="${k}" data-val="${v}" aria-pressed="${G.mats[k] === v}">${v[0].toUpperCase() + v.slice(1)}</button>`).join("")}</div>`; }).join("")}</div>`},
+  {q: "How tight are money and time?", h: "A tight budget favours materials at hand; a tight schedule favours quicker techniques.", r: () => `
+    <div class="sec" style="margin-top:0">Budget</div>
+    <div class="gopts">${opt("budget", "tight", "Tight")}${opt("budget", "normal", "Normal")}${opt("budget", "open", "Generous")}${idk("budget")}</div>
+    <div class="sec">Time</div>
+    <div class="gopts">${opt("time", "tight", "Tight")}${opt("time", "normal", "Normal")}${opt("time", "open", "Flexible")}${idk("time")}</div>`},
+  {q: "How adventurous should the ideas be?", h: "You can change this later.", r: () => `
+    <div class="gcards">${MODES.map(m => `<button type="button" data-set="mode" data-val="${m.k}" aria-pressed="${G.mode === m.k}"><b>${m.n}</b><span>${esc(m.d)}</span></button>`).join("")}</div>`},
+];
+function guideToP() {
+  const p = blank(), T_ = {tight: 1, normal: .4, open: 0};
+  p.name = `${G.type || "House"}${G.place ? ", " + G.place : ""}`;
+  p.brief.type = G.type || "Family house"; p.brief.qualities = G.quals.slice();
+  p.cons.area = G.area + " m²"; if (G.guest) p.cons.reqs = "Guest room with its own entrance.";
+  p.cons.budget = G.budget ? {tight: "Tight", normal: "Normal", open: "Generous"}[G.budget] + " budget" : "";
+  p.cons.timeline = G.time ? {tight: "Tight", normal: "Normal", open: "Flexible"}[G.time] + " schedule" : "";
+  p.site.place = G.place; p.site.sun = G.sun ? "Faces " + SUNN[G.sun] : "";
+  p.site.slope = G.slope === "yes" ? "Sloping site, terraced" : G.slope === "no" ? "Flat, level ground" : "";
+  p.st = {"brief.type": G.type ? "confirmed" : "unknown", "cons.area": G.areaSet ? "confirmed" : "estimate", "site.place": G.place ? "confirmed" : "unknown", "site.sun": G.sun ? "confirmed" : "unknown", "site.slope": G.slope ? "confirmed" : "unknown", "cons.budget": G.budget ? "confirmed" : "unknown", "cons.timeline": G.time ? "confirmed" : "unknown"};
+  p.mats.forEach(m => { if (G.mats[m.k]) { m.avail = G.mats[m.k]; m.st = "confirmed"; } });
+  p.tight = {budget: G.budget ? T_[G.budget] : .4, time: G.time ? T_[G.time] : .4};
+  p.mode = G.mode; p.step = "dirs";
+  P = p; P.dirs = assemble({}); P.iter = 1; P.focus = null; save();
+}
+function gExample() {
+  G = Object.assign(G0(), {type: "House with guest rooms", area: 140, areaSet: true, guest: true, place: "Hunza", sun: "S", slope: "yes", quals: ["warmth", "gather", "quake"],
+    mats: {stone: "plenty", timber: "some", earth: "plenty", willow: "some", concrete: "some", cgi: "plenty", steel: "some", glass: "some"}, budget: "normal", time: "normal", mode: "hybrid"});
+}
+const firstSentence = t => (t.match(/^.*?[.!?](\s|$)/) || [t])[0].trim();
+const checkFirst = d => d.unk.find(u => /engineer|earthquake|vulnerable|insulat|heat|collapsed|tested/i.test(u)) || d.unk[0];
+function gDraw() {
+  const B = $("gBody"); B.classList.toggle("wide", G.i > GN);
+  if (VIEW && G.i !== GN + 2) { VIEW.dispose(); VIEW = null; }
+  $("gProg").style.width = (G.i === 0 ? 0 : Math.min(100, G.i / (GN + 2) * 100)) + "%";
+  if (G.i === 0) {
+    const last = P && P.dirs && P.dirs.length;
+    B.innerHTML = `<div class="gintro"><span class="k">Maqaami Library · design studio</span>
+      <h1>Design a house from local building practices.</h1>
+      <p>Answer six short questions. The studio proposes three directions built from documented practices in Gilgit-Baltistan, then generates a 3D model you can download for Rhino, SketchUp or AutoCAD.</p>
+      <ol><li>Building and size</li><li>Site</li><li>What matters most</li><li>Materials at hand</li><li>Budget and time</li><li>How adventurous</li></ol>
+      <div class="gnav" style="margin-top:28px"><button class="btn" type="button" data-g="next">Start</button><button class="btn ghost" type="button" data-g="example">Try an example</button>${last ? `<button class="btn ghost" type="button" data-g="resume">Continue last project</button>` : ""}</div>
+      <p class="muted" style="font-size:13px;margin-top:26px">For early ideas only. It doesn't check structure, safety or cost.</p></div>`;
+  } else if (G.i <= GN) {
+    const Q = GQ[G.i];
+    B.innerHTML = `<span class="k">Question ${G.i} of ${GN}</span><h1>${Q.q}</h1><p class="hint">${Q.h}</p>${Q.r()}
+      <div class="gnav"><button class="btn ghost" type="button" data-g="back">Back</button><span class="sp"></span>${G.i === GN ? `<button class="btn" type="button" data-g="go">Show me three directions</button>` : `<button class="btn" type="button" data-g="next">Next</button>`}</div>`;
+  } else if (G.i === GN + 1) {
+    B.innerHTML = `<span class="k">Three directions</span><h1>Pick one to see it in 3D.</h1>
+      <p class="hint">Starting points, not recommendations. Each is built from documented practices${G.place ? " found in " + esc(G.place) + " or across GB" : ""}.</p>
+      <div class="gdirs">${P.dirs.map(d => `<article class="gdir">${d.imgs[0] ? `<img src="${D.thumbRoot}${d.imgs[0]}.jpg" alt="">` : ""}<div class="b">
+        <span class="lab">${esc(d.kind)}</span><h3>${esc(d.title)}</h3><p>${esc(firstSentence(d.idea))}</p>
+        <ul class="g-list">${["wall", "roof", "foundation"].filter(k => d.parts[k]).map(k => `<li>${esc(T[d.parts[k]].name)}</li>`).join("")}</ul>
+        <div class="chk"><b>Check first:</b> ${esc(checkFirst(d))}</div>
+        <button class="btn" type="button" data-g="model" data-id="${d.id}">See it in 3D →</button></div></article>`).join("")}</div>
+      <div class="gnav"><button class="btn ghost" type="button" data-g="back">Change answers</button>${G.mode !== "speculative" ? `<button class="btn ghost" type="button" data-g="mode" data-val="speculative">More experimental</button>` : ""}${G.mode !== "grounded" ? `<button class="btn ghost" type="button" data-g="mode" data-val="grounded">Closer to tradition</button>` : ""}<span class="sp"></span><button class="btn ghost" type="button" data-g="full">See all the details</button></div>`;
+  } else {
+    const d = P.dirs.find(x => x.id === G.pick) || P.dirs[0];
+    B.innerHTML = `<span class="k">Your model</span><div id="gModel" style="margin-top:12px"></div>
+      <div class="gnav"><button class="btn ghost" type="button" data-g="back">Back to the three directions</button>${P.dirs.filter(x => x.id !== d.id).map(x => `<button class="btn ghost" type="button" data-g="model" data-id="${x.id}">${esc(x.title)}</button>`).join("")}<span class="sp"></span><button class="btn ghost" type="button" data-g="restart">Start again</button></div>`;
+    renderModel($("gModel"), d, true);
+  }
+  $("gScroll").scrollTop = 0;
+}
+$("gBody").addEventListener("click", e => {
+  const b = e.target.closest("button"); if (!b) return;
+  if (b.dataset.set) { const f = b.dataset.set; let v = b.dataset.val; if (f === "guest") v = v === "true"; G[f] = G[f] === v && f !== "guest" && f !== "mode" ? "" : v; return gDraw(); }
+  if (b.dataset.multi) { const k = b.dataset.multi, i = G.quals.indexOf(k); if (i >= 0) G.quals.splice(i, 1); else if (G.quals.length < 3) G.quals.push(k); else { G.quals.shift(); G.quals.push(k); } return gDraw(); }
+  if (b.dataset.mat) { const k = b.dataset.mat; G.mats[k] = G.mats[k] === b.dataset.val ? undefined : b.dataset.val; return gDraw(); }
+  const g = b.dataset.g; if (!g) return;
+  if (g === "next") G.i++;
+  else if (g === "back") G.i = Math.max(0, G.i - 1);
+  else if (g === "example") { gExample(); guideToP(); G.i = GN + 1; }
+  else if (g === "resume") G.i = GN + 1;
+  else if (g === "go") { guideToP(); if (!P.dirs.length) { alert("No direction fits these answers. Try marking a few materials as available."); return; } G.i = GN + 1; }
+  else if (g === "mode") { G.mode = b.dataset.val; guideToP(); }
+  else if (g === "model") { G.pick = b.dataset.id; P.focus = G.pick; save(); G.i = GN + 2; }
+  else if (g === "restart") { G = G0(); }
+  else if (g === "full") return openFull();
+  gDraw();
+});
+$("gBody").addEventListener("input", e => { if (e.target.dataset.range === "area") { G.area = +e.target.value; G.areaSet = true; $("gArea").textContent = G.area + " m²"; } });
+function openGuide() { if (VIEW) { VIEW.dispose(); VIEW = null; } $("start").hidden = true; $("guide").hidden = false; gDraw(); }
+function openFull() {
+  if (VIEW) { VIEW.dispose(); VIEW = null; }
+  $("guide").hidden = true;
+  if (!P) { $("start").hidden = false; return; }
+  $("start").hidden = true; redrawLog(); go(G.i === GN + 2 ? "model" : P.dirs.length ? "dirs" : (P.step || "brief"));
+  if (!P.log.length) say(`This is the full studio, with everything the walkthrough filled in. Change any step, refine a direction in chat, compare, or prepare a handoff.`);
+}
+$("gFull").onclick = openFull;
+$("guideBtn").onclick = () => { if (P && P.dirs.length) G.i = GN + 1; openGuide(); };
+$("gAbout").onclick = () => { $("aboutBtn").click(); };
 const saved = load();
-if (saved && saved.v === 1) { P = saved; $("start").hidden = true; redrawLog(); go(P.step || "brief"); }
-else if (/#example/.test(location.hash)) startProject(example());
+if (saved && saved.v === 1) P = saved;
+if (/#full/.test(location.hash)) {
+  if (P) { $("start").hidden = true; redrawLog(); go(P.step || "brief"); }
+  else if (/#example/.test(location.hash)) startProject(example());
+} else {
+  if (/#example/.test(location.hash)) { gExample(); guideToP(); G.i = GN + 1; }
+  openGuide();
+}
 </script>
 </body>
 </html>

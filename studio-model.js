@@ -571,13 +571,16 @@
       controls = new OrbitControls(cam, renderer.domElement); controls.target.copy(ctr); controls.enableDamping = true; controls.dampingFactor = .12;
       controls.maxPolarAngle = Math.PI * .495; controls.update();
     }
+    /* views are taken from the house's front (its sunny side), whichever way it faces */
+    const ra = {S: 0, W: -Math.PI / 2, E: Math.PI / 2, N: Math.PI}[M.info.sun] || 0, rc = Math.cos(ra), rs = Math.sin(ra);
+    const off = (x, y, z) => new THREE.Vector3(ctr.x + x * rc + z * rs, ctr.y + y, ctr.z - x * rs + z * rc);
     function preset(k) {
       const d = size * 3;
       if (k === "plan") useCam(ortho, new THREE.Vector3(ctr.x, ctr.y + d, ctr.z + .001));
-      else if (k === "south") useCam(ortho, new THREE.Vector3(ctr.x, ctr.y, ctr.z + d));
-      else if (k === "east") useCam(ortho, new THREE.Vector3(ctr.x + d, ctr.y, ctr.z));
-      else if (k === "axo") useCam(ortho, new THREE.Vector3(ctr.x + d * .62, ctr.y + d * .55, ctr.z + d * .62));
-      else useCam(persp, new THREE.Vector3(ctr.x + size * 1.5, ctr.y + size * 1.15, ctr.z + size * 2.0));
+      else if (k === "south") useCam(ortho, off(0, 0, d));
+      else if (k === "east") useCam(ortho, off(d, 0, 0));
+      else if (k === "axo") useCam(ortho, off(d * .62, d * .55, d * .62));
+      else useCam(persp, off(size * 1.5, size * 1.15, size * 2.0));
       if (k === "plan" || k === "south" || k === "east") controls.enableRotate = k !== "plan" ? true : false;
     }
     function tick() {
