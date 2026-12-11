@@ -217,7 +217,28 @@ table.cmp{width:100%;border-collapse:collapse;table-layout:fixed}
   #work{overflow:visible}
   .doc{border:0;padding:0}
 }
+/* model (final step) */
+.mdl{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:22px;align-items:start}
+.mdl .stage{position:relative;border:1px solid var(--line);border-radius:12px;overflow:hidden;height:min(68vh,640px);background:#fff}
+.mdl .stage .vtools{position:absolute;left:12px;top:12px;display:flex;flex-wrap:wrap;gap:6px;z-index:2}
+.mdl .stage .vtools button{border:1px solid var(--line);background:rgba(255,255,255,.92);border-radius:999px;padding:5px 11px;cursor:pointer;font-size:12px}
+.mdl .stage .vtools button[aria-pressed="true"]{background:var(--ink);color:#fff;border-color:var(--ink)}
+.mdl .stage .msg{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:var(--mid);font-size:13px;text-align:center;padding:30px}
+.mdl .stage .stamp{position:absolute;right:12px;bottom:12px;margin:0;background:rgba(255,255,255,.9)}
+.mdl .stage .hint{position:absolute;left:12px;bottom:12px;font-size:11.5px;color:var(--mid);background:rgba(255,255,255,.85);padding:3px 8px;border-radius:6px}
+.mdl aside h4{margin:18px 0 6px}
+.mdl aside h4:first-child{margin-top:0}
+.mdl .lyr{display:flex;align-items:center;gap:8px;font-size:12.5px;padding:2px 0;cursor:pointer}
+.mdl .lyr i{width:11px;height:11px;border-radius:2px;border:1px solid rgba(0,0,0,.25);flex:none}
+.mdl table{width:100%;border-collapse:collapse;font-size:12.5px}
+.mdl td{padding:3px 0;border-bottom:1px solid var(--line)}
+.mdl td:last-child{text-align:right;font-variant-numeric:tabular-nums}
+.mdl .dl{display:flex;flex-wrap:wrap;gap:6px}
+.mdl .dl .btn{padding:8px 14px;font-size:12.5px}
+.mdl input[type=range]{width:100%}
+@media (max-width:1100px){.mdl{grid-template-columns:1fr}}
 </style>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"}}</script>
 </head>
 <body>
 <header>
@@ -257,6 +278,7 @@ table.cmp{width:100%;border-collapse:collapse;table-layout:fixed}
 </div>
 
 <script src="material-explorer-v2-data.js"></script>
+<script src="studio-model.js"></script>
 <script>
 "use strict";
 const D = window.SX_DATA;
@@ -431,7 +453,7 @@ function redrawLog() { $("log").innerHTML = ""; P.log.forEach(drawMsg); }
 /* ---------- steps ---------- */
 const STEPS = [
   {k: "brief", n: "Brief"}, {k: "site", n: "Site"}, {k: "cons", n: "Constraints"}, {k: "mats", n: "Materials"},
-  {k: "refs", n: "Practices"}, {k: "dirs", n: "Directions"}, {k: "cmp", n: "Compare"}, {k: "hand", n: "Handoff"}
+  {k: "refs", n: "Practices"}, {k: "dirs", n: "Directions"}, {k: "cmp", n: "Compare"}, {k: "hand", n: "Handoff"}, {k: "model", n: "Model"}
 ];
 function done(k) {
   if (k === "brief") return !!P.brief.type;
@@ -439,7 +461,7 @@ function done(k) {
   if (k === "cons") return !!(P.cons.budget || stOf("cons.budget") === "unknown");
   if (k === "mats") return P.mats.some(m => m.avail !== "unknown");
   if (k === "refs") return P.dirs.length > 0 || P.step === "dirs";
-  if (k === "dirs" || k === "cmp" || k === "hand") return P.dirs.length > 0;
+  if (k === "dirs" || k === "cmp" || k === "hand" || k === "model") return P.dirs.length > 0;
 }
 function drawSteps() {
   $("steps").innerHTML = STEPS.map((s, i) => `<button type="button" data-k="${s.k}" class="${done(s.k) ? "done" : ""}" aria-current="${P.step === s.k}"><b>${i + 1}</b>${s.n}</button>`).join("");
@@ -447,7 +469,7 @@ function drawSteps() {
   $("projName").textContent = P.name || "Untitled project";
   $("iter").textContent = P.iter ? `Iteration ${P.iter}` : "";
 }
-function go(k) { P.step = k; save(); drawSteps(); PANES[k](); $("work").scrollTop = 0; drawHints(); }
+function go(k) { if (VIEW && k !== "model") { VIEW.dispose(); VIEW = null; } P.step = k; save(); drawSteps(); PANES[k](); $("work").scrollTop = 0; drawHints(); }
 
 /* ---------- small form helpers ---------- */
 function statusBtns(f) {
@@ -911,6 +933,7 @@ PANES.dirs = () => {
   });
   W().querySelectorAll("[data-lock]").forEach(b => b.onclick = () => { const [id, k] = b.dataset.lock.split(":"); lockPart(P.dirs.find(d => d.id === id), k); });
   W().querySelectorAll("[data-hand]").forEach(b => b.onclick = () => { P.focus = b.dataset.hand; save(); go("hand"); });
+  W().querySelectorAll("[data-model]").forEach(b => b.onclick = () => { P.focus = b.dataset.model; save(); go("model"); });
 };
 function dirCard(d) {
   const L_ = P.locks[d.id] || {};
@@ -927,7 +950,7 @@ function dirCard(d) {
       <details><summary>Draws on</summary><ul>${d.draws.map(x => { const t = T[x.id], f = x.f, s = f && D.sources[f.s]; return `<li><button type="button" data-type="${t.id}" style="border:0;background:none;padding:0;text-decoration:underline;cursor:pointer">${esc(t.name)}</button>${t.local ? ` <span class="muted">(${esc(t.local)})</span>` : ""}${f ? `<div class="cite">“${esc(f.t)}” <br>${esc(s ? s.t : f.s)}${f.p ? ", p. " + esc(f.p) : ""}${f.w ? ` · <span style="color:var(--amber)">recorded in ${esc(f.w)}</span>` : ""}</div>` : `<div class="cite">No recorded fact yet.</div>`}</li>`; }).join("")}${(d.prec || []).map(id => { const x = PREC.find(y => y.id === id); return `<li><b>Contemporary use:</b> ${esc(x.n)}, ${esc(x.where)} <span class="muted">(${esc(x.status)})</span><div class="cite">${esc(x.t)}<br>${esc(D.sources[x.s].t)}</div></li>`; }).join("")}</ul></details>
       <details><summary>Explore next</summary><ul>${d.next.map(n => `<li>${esc(n)}</li>`).join("")}</ul></details>
       <details open><summary>Unknown · needs local review</summary><ul>${d.unk.map(n => `<li>${esc(n)}</li>`).join("")}</ul></details>
-      <div class="acts"><button type="button" data-focus="${d.id}" class="${P.focus === d.id ? "on" : ""}">${P.focus === d.id ? "Refining this" : "Refine this"}</button><button type="button" data-hand="${d.id}">Prepare handoff</button></div>
+      <div class="acts"><button type="button" data-focus="${d.id}" class="${P.focus === d.id ? "on" : ""}">${P.focus === d.id ? "Refining this" : "Refine this"}</button><button type="button" data-hand="${d.id}">Prepare handoff</button><button type="button" data-model="${d.id}">3D model</button></div>
     </div></article>`;
 }
 
@@ -947,6 +970,89 @@ PANES.cmp = () => {
   ];
   W().innerHTML = `<div class="pane" style="max-width:none"><h2>Compare</h2><p class="intro">How the directions respond differently to materials, budget, time and what the brief asks for. The bars are the studio's rough reading of its own rules, not measurements.</p>
   <table class="cmp"><thead><tr><th></th>${P.dirs.map(d => `<th>${esc(d.title)}</th>`).join("")}</tr></thead><tbody>${rows.map(([n, f]) => `<tr><th scope="row">${n}</th>${P.dirs.map(d => `<td>${f(d)}</td>`).join("")}</tr>`).join("")}</tbody></table></div>`;
+};
+
+/* ---------- model: the final step, a generated 3D concept model of the house ---------- */
+let VIEW = null, THREE_ = null;
+function modelSpec(d) {
+  const raw = P.cons.area || "", a = parseFloat(raw.replace(/,/g, ""));
+  const area = clamp(isNaN(a) ? 120 : (/ft/i.test(raw) ? a * .0929 : a), 25, 600);
+  const sunT = (P.site.sun || "").toLowerCase();
+  const sun = /south/.test(sunT) ? "S" : /west/.test(sunT) ? "W" : /east/.test(sunT) ? "E" : /north/.test(sunT) ? "N" : "S";
+  const slopeT = (P.site.slope || "").toLowerCase();
+  const civic = /hall|school|workshop/i.test(P.brief.type);
+  return {
+    parts: d.parts, area, sun, q: P.brief.qualities,
+    floors: civic ? 1 : area > 170 && !P.brief.qualities.includes("grow") ? 2 : 1,
+    slope: /slope|terrace|steep|hill/.test(slopeT) && !/^flat|level ground/.test(slopeT),
+    guest: /guest/i.test([P.brief.type, P.brief.use, P.cons.reqs].join(" ")),
+  };
+}
+const SUNN = {S: "south", W: "west", E: "east", N: "north"};
+PANES.model = async () => {
+  if (!P.dirs.length) return PANES.dirs();
+  const d = current() || P.dirs[0];
+  const spec = modelSpec(d), M = StudioModel.build(spec), I = M.info;
+  const f1 = v => v.toFixed(1), f2 = v => v.toFixed(2);
+  const slug = (P.name || "maqaami-studio").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "").slice(0, 40) + "-" + d.title.toLowerCase().replace(/[^a-z0-9]+/g, "-").slice(0, 30).replace(/-$/, "");
+  const assumed = [
+    `${f1(spec.area)} m² ${stOf("cons.area") === "confirmed" ? "from the brief" : "(area is " + (P.cons.area ? "an estimate" : "not given; 120 m² assumed") + ")"}, ${I.storeys} storey${I.storeys > 1 ? "s" : ""}${spec.guest ? ", with a guest wing that has its own door" : ""}.`,
+    `Sunny side faces ${SUNN[spec.sun]}${P.site.sun ? "" : " (not given; south assumed)"}: it gets the door, most windows${d.parts.outdoor ? " and the outdoor room" : ""}.`,
+    spec.slope ? `Site treated as a terrace stepping up behind the house${d.parts.foundation === "retaining-basement" ? ", with the back of the house set into it" : ""}.` : `Site treated as level ground.`,
+    `Wall thickness ${f2(I.wallT)} m, plinth ${f2(I.plinth)} m and storey height 2.7 m are rules of thumb for these practices, not design values.`,
+  ];
+  W().innerHTML = `<div class="pane" style="max-width:none"><h2>Model</h2>
+  <p class="intro">A 3D concept model of the direction, built from its practices: walls, roof, base, openings${d.parts.outdoor ? ", outdoor room" : ""} and inside. It sits on named layers like a CAD massing file. Turn it, cut through it, take it apart, and download it for Rhino, SketchUp, AutoCAD or Blender.</p>
+  <div class="picks noprint" style="margin-bottom:16px">${P.dirs.map(x => `<button type="button" data-pick="${x.id}" aria-pressed="${x.id === d.id}">${esc(x.title)}</button>`).join("")}</div>
+  <div class="mdl">
+    <div>
+      <div class="stage" id="stage">
+        <div class="vtools noprint" id="vbar">${[["3d", "3D"], ["axo", "Axonometric"], ["plan", "Plan"], ["south", "Front"], ["east", "Side"]].map(([k, n], i) => `<button type="button" data-v="${k}" aria-pressed="${!i}">${n}</button>`).join("")}<span style="width:8px"></span><button type="button" id="xpl" aria-pressed="false">Explode</button><button type="button" id="sty" aria-pressed="false">White model</button></div>
+        <div class="msg" id="vmsg">Building the model…</div>
+        <div class="hint noprint">Drag to turn · scroll to zoom · right-drag to pan</div>
+        <div class="stamp">Concept model · not a verified technical plan</div>
+      </div>
+      <h4 class="lab" style="margin:18px 0 6px">What the model assumes</h4>
+      <ul style="font-size:13px;margin:0;padding-left:18px">${assumed.map(a => `<li>${esc(a)}</li>`).join("")}</ul>
+      <h4 class="lab" style="margin:18px 0 6px">Where each part comes from</h4>
+      <ul style="font-size:13px;margin:0;padding-left:18px">${PARTS.filter(p => d.parts[p.k]).map(p => `<li><b>${p.n}:</b> ${esc(T[d.parts[p.k]].name)}${T[d.parts[p.k]].local ? " (" + esc(T[d.parts[p.k]].local) + ")" : ""}</li>`).join("")}</ul>
+    </div>
+    <aside>
+      <h4 class="lab">Section cut</h4>
+      <input type="range" id="cut" min="0" max="${Math.ceil((I.top + .5) * 10)}" value="${Math.ceil((I.top + .5) * 10)}" aria-label="Cut height">
+      <div class="muted" style="font-size:12px" id="cutv">No cut</div>
+      <h4 class="lab">Layers</h4>
+      <div id="lyrs">${M.order.map(nm => { const L = M.layers[nm]; return `<label class="lyr"><input type="checkbox" data-l="${esc(nm)}" ${L.hidden ? "" : "checked"}><i style="background:${StudioModel.MAT[L.mat].c}"></i>${esc(nm)}</label>`; }).join("")}</div>
+      <h4 class="lab">Dimensions</h4>
+      <table><tr><td>Main block</td><td>${f1(I.main[0])} × ${f1(I.main[1])} m</td></tr>${I.guest ? `<tr><td>Guest wing</td><td>${f1(I.guest[0])} × ${f1(I.guest[1])} m</td></tr>` : ""}
+      <tr><td>Floor area (inside walls)</td><td>${Math.round(I.floorArea)} m²</td></tr><tr><td>Walls</td><td>${f2(I.wallT)} m thick</td></tr><tr><td>Plinth</td><td>${f2(I.plinth)} m</td></tr><tr><td>Eaves</td><td>${f1(I.eave)} m</td></tr><tr><td>Highest point</td><td>${f1(I.top)} m</td></tr></table>
+      <h4 class="lab">Rough quantities</h4>
+      <table>${Object.entries(M.qty).filter(([, v]) => v > .05).map(([k, v]) => `<tr><td>${esc(k)}</td><td>${k === "Glass" ? Math.round(v / .02) + " m²" : f1(v) + " m³"}</td></tr>`).join("")}</table>
+      <p class="muted" style="font-size:11.5px;margin:6px 0 0">Measured from the model's solids (the plinth counts as solid stone). For comparing directions, not for pricing.</p>
+      <h4 class="lab">Download</h4>
+      <div class="dl"><button class="btn" type="button" id="dObj">OBJ + MTL</button><button class="btn ghost" type="button" id="dDxf">DXF</button><button class="btn ghost" type="button" id="dPng">Image</button></div>
+      <p class="muted" style="font-size:11.5px;margin:6px 0 0">Only the layers that are switched on are exported. OBJ is in metres with Y up (in Rhino, tick “Map OBJ Y to Rhino Z”). DXF is in metres with Z up, as 3D faces on the same layers.</p>
+    </aside>
+  </div></div>`;
+  W().querySelectorAll("[data-pick]").forEach(b => b.onclick = () => { P.focus = b.dataset.pick; save(); if (VIEW) { VIEW.dispose(); VIEW = null; } PANES.model(); });
+  const file = (name, text, type) => { const a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([text], {type})); a.download = name; document.body.appendChild(a); a.click(); setTimeout(() => { URL.revokeObjectURL(a.href); a.remove(); }, 500); };
+  const vis = () => VIEW ? VIEW.visible() : new Set(M.order.filter(nm => !M.layers[nm].hidden));
+  const head = `${P.name || "Maqaami studio"} · ${d.title}`;
+  $("dObj").onclick = () => { file(slug + ".obj", StudioModel.obj(M, vis(), head, slug + ".mtl"), "text/plain"); setTimeout(() => file(slug + ".mtl", StudioModel.mtl(M, vis()), "text/plain"), 400); };
+  $("dDxf").onclick = () => file(slug + ".dxf", StudioModel.dxf(M, vis()), "application/dxf");
+  $("dPng").onclick = () => { if (!VIEW) return; const a = document.createElement("a"); a.href = VIEW.snapshot(); a.download = slug + ".png"; a.click(); };
+  try {
+    if (!THREE_) { const [three, oc] = await Promise.all([import("three"), import("three/addons/controls/OrbitControls.js")]); THREE_ = {three, Orbit: oc.OrbitControls}; }
+  } catch (e) { $("vmsg").textContent = "The 3D viewer needs an internet connection to load. The downloads still work."; return; }
+  if (P.step !== "model" || !$("stage")) return;
+  if (VIEW) VIEW.dispose();
+  $("vmsg").remove();
+  VIEW = StudioModel.view(THREE_.three, THREE_.Orbit, $("stage"), M);
+  $("vbar").querySelectorAll("[data-v]").forEach(b => b.onclick = () => { $("vbar").querySelectorAll("[data-v]").forEach(x => x.setAttribute("aria-pressed", x === b)); VIEW.preset(b.dataset.v); });
+  $("xpl").onclick = e => { const on = e.currentTarget.getAttribute("aria-pressed") !== "true"; e.currentTarget.setAttribute("aria-pressed", on); VIEW.setExplode(on); };
+  $("sty").onclick = e => { const on = e.currentTarget.getAttribute("aria-pressed") !== "true"; e.currentTarget.setAttribute("aria-pressed", on); VIEW.setStyle(on ? "white" : "material"); };
+  $("cut").oninput = e => { const v = e.target.value / 10, top = +e.target.max / 10; VIEW.setCut(v >= top ? null : v); $("cutv").textContent = v >= top ? "No cut" : `Cut at ${v.toFixed(1)} m`; };
+  $("lyrs").querySelectorAll("[data-l]").forEach(c => c.onchange = () => VIEW.setLayer(c.dataset.l, c.checked));
 };
 
 /* ---------- handoff ---------- */
@@ -976,7 +1082,8 @@ PANES.hand = () => {
     <h4>Explore next</h4><ul>${d.next.map(q => `<li>${esc(q)}</li>`).join("")}</ul>
     <h4>Sources behind the practices</h4><ul>${srcs.map(s => `<li>${esc(s)}</li>`).join("")}${(d.prec || []).map(id => { const x = PREC.find(y => y.id === id); return `<li>${esc(x.n)}, ${esc(x.where)}: ${esc(D.sources[x.s].t)}</li>`; }).join("")}${P.refsOwn.map(r => `<li>${esc(r)} (architect-supplied, not yet documented)</li>`).join("")}</ul>
   </div>
-  <div class="next noprint"><button class="btn" type="button" id="copy">Copy as text</button><button class="btn ghost" type="button" onclick="print()">Print or save as PDF</button><span class="muted" id="copied"></span></div></div>`;
+  <div class="next noprint"><button class="btn" type="button" id="copy">Copy as text</button><button class="btn ghost" type="button" onclick="print()">Print or save as PDF</button><button class="btn ghost" type="button" data-go="model">Generate the 3D model →</button><span class="muted" id="copied"></span></div></div>`;
+  wireNext(W());
   W().querySelectorAll("[data-pick]").forEach(b => b.onclick = () => { P.focus = b.dataset.pick; save(); PANES.hand(); });
   $("copy").onclick = () => { navigator.clipboard.writeText($("doc").innerText).then(() => { $("copied").textContent = "Copied."; }, () => { $("copied").textContent = "Couldn't copy; select the text instead."; }); };
 };
