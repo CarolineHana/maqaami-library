@@ -271,6 +271,8 @@ const EXTRA_SRC = {
   studio9: {t: "Studio 9.0 company profile", a: "Studio 9.0, Hunza and Islamabad", y: "", v: "practice profile"},
   moffat20: {t: "Building, dwelling, dying: architecture and history in Pakistan", a: "Chris Moffat", y: 2020, v: "Modern Intellectual History, Cambridge University Press"},
   dssr25: {t: "Culture, heritage, and architecture in Pakistan", a: "M. W. Mujtaba, S. Zulfiqar, O. S. Bhatti, F. Khan", y: 2025, v: "Dialogue Social Science Review 3(12)"},
+  hasan86: {t: "The indigenous architecture of the Northern Areas (from An evaluation of the self-help school building programme of the Aga Khan Foundation for the Northern Areas)", a: "Arif Hasan", y: 1986, v: "report"},
+  anwar26: {t: "Integrating traditional architectural knowledge with digital innovation for climate-responsive construction in remote mountain regions: a case study in Neelum Valley, Pakistan", a: "A. Anwar, S. Ullah, Y. Ahmed, R. Farooqui", y: 2026, v: "Buildings 16, 1383 (MDPI, CC BY)"},
 };
 const EXTRA_FACTS = [
   {id: "whe174-01", types: ["block-masonry-wall"], s: "whe174", p: "2", ev: "engineering_report", t: "Concrete-block construction has started to replace stone masonry in the northern areas of Pakistan because it costs less than building in stone."},
@@ -283,6 +285,22 @@ const EXTRA_FACTS = [
   {id: "mumtaz76-01", types: ["bhatar-wall", "cator-cribbage-wall"], s: "mumtaz76", p: "18", ev: "survey", w: "Swat valley (KP), not GB", t: "In the Swat valley, external walls are usually thick rough masonry, often reinforced with crudely hewn timber sections or given a coat of mud plaster; the stones are often packed in courses into a rough timber frame."},
   {id: "mumtaz76-02", types: ["flat-earth-roof"], s: "mumtaz76", p: "18–19", ev: "survey", w: "Swat valley (KP), not GB", t: "Roofs are flat, a heavy layer of compacted earth on timber boards and joists, overhanging the walls for generous eaves; a board above the joists holds the earth in place."},
   {id: "mumtaz76-03", types: ["retaining-basement", "flat-earth-roof"], s: "mumtaz76", p: "19", ev: "survey", w: "Swat valley (KP), not GB", t: "On sloping valley sides, houses are often half built into the hill, which forms the rear wall; each roof becomes a terrace for the house above, used as a sun deck in cool weather."},
+  {id: "hasan86-01", types: ["ha-posts", "ha-lantern-roof", "rubble-mud-wall"], s: "hasan86", p: "3", ev: "survey", t: "Houses, langar khanas and pir khanas in the Northern Areas share one design: almost square, built around a central fireplace, with windowless walls of mud-bonded stone rubble and the only opening in the roof above the fire. The roof rests on four timber posts."},
+  {id: "hasan86-02", types: ["mun-platform"], s: "hasan86", p: "3, 19", ev: "survey", t: "There are no internal walls; space is divided by changing floor levels, so one fireplace heats the whole house and is also used for cooking, which saves fuel."},
+  {id: "hasan86-03", types: ["ha-posts", "cator-cribbage-wall", "cribbage-column"], s: "hasan86", p: "3, 12, 16", ev: "survey", t: "In older buildings the timber posts were linked at plinth level by horizontal timbers, and sometimes set along the inside of the stone walls so the walls were little more than curtain walls; this made them resistant to earthquakes. New houses, schools and official buildings dropped this use of timber."},
+  {id: "hasan86-04", types: ["flat-earth-roof", "ha-lantern-roof"], s: "hasan86", p: "3, 16", ev: "survey", t: "Rough rafters are covered with branches, then 'halli' (bark of the 'Tall' tree) as a waterproof layer, then 4–10 inches of 'gara', mud mixed with straw or farm waste. The gara insulates but needs repair every year or two; one Gilgit builder used reed and a top layer of earth mixed with apricot juice that needed no maintenance."},
+  {id: "hasan86-05", types: ["rubble-mud-wall", "dressed-stone-wall"], s: "hasan86", p: "3–4, 7", ev: "survey", t: "Stone was found within a kilometre of every village visited. Two masons can lay about 100 sq ft of 18-inch rubble or dressed wall a day, and about 89% of a stone wall's cost is labour, so the money stays in the community."},
+  {id: "hasan86-06", types: ["rubble-mud-wall", "block-masonry-wall"], s: "hasan86", p: "7, 21", ev: "survey", t: "An 18-inch stone wall with an internal mud or lime plaster insulates about 25% better than an 8-inch concrete block wall."},
+  {id: "hasan86-07", types: ["rubble-mud-wall", "dressed-stone-wall"], s: "hasan86", p: "7, 21", ev: "survey", t: "Buildings that collapsed or were badly damaged in earthquakes had one or more of: a clay fill between two stone skins ('dhori diwar'), no through-stones at regular intervals, roof joists not tied together, weak wall junctions, or walls thinner than 10 inches."},
+  {id: "hasan86-08", types: ["pitched-plank-roof", "flat-earth-roof"], s: "hasan86", p: "8, 12–13", ev: "survey", t: "Timber roofing is the cheapest option, mostly from farm-grown poplar ('sufaida') that is rarely seasoned or replanted. Transport and sawing can cost two to three times the timber itself; better seasoning, tools, sizing and joinery could cut roof timber by over 30%."},
+  {id: "hasan86-09", types: ["small-lintel-window", "carved-door"], s: "hasan86", p: "12", ev: "survey", t: "Timber lintels over doors and windows weaken the cohesion of the wall and make it more open to earthquake damage."},
+  {id: "hasan86-10", types: ["ha-lantern-roof", "glazed-window", "baramdah"], s: "hasan86", p: "19", ev: "survey", t: "The traditional house is dark and crowded, and most heat escapes through the roof opening. Newer houses keep the design but add windows, turn the roof opening into a skylight, replace the open fire with a bukhari stove, and add verandahs and summer rooms around it."},
+  {id: "hasan86-11", types: ["dressed-stone-wall"], s: "hasan86", p: "13–15", ev: "survey", t: "Limestone was found near most villages and lime cost about half as much as cement; it was used in older jamaat khanas, bridges and rest houses. It fell out of use because firing it in old kilns takes much labour and fuel."},
+  {id: "anwar26-01", types: ["pitched-plank-roof"], s: "anwar26", p: "16", ev: "survey", w: "Neelum Valley (AJK), not GB", t: "Traditional roofs in the Neelum Valley are sloped timber (35–45°) so that snow, over six feet in winter, slides off and the roof is easy to repair."},
+  {id: "anwar26-02", types: ["plank-wall"], s: "anwar26", p: "18", ev: "survey", w: "Neelum Valley (AJK), not GB", t: "In winter monitoring, homes with double-layered timber walls held heat 12–15% better than single-layer ones, and south-facing rooms were 2–3 °C warmer. Better-insulated homes used about 30% less firewood."},
+  {id: "anwar26-03", types: ["cator-cribbage-wall", "rubble-mud-wall"], s: "anwar26", p: "16, 18", ev: "survey", w: "Neelum Valley (AJK), not GB", t: "Timber-framed stone walls are the main traditional wall. Field inspections found that unanchored stone walls had cracked, while most timber structures flexed during tremors."},
+  {id: "anwar26-04", types: ["block-masonry-wall", "plank-wall"], s: "anwar26", p: "22–23", ev: "published", w: "Neelum Valley (AJK), not GB", t: "Reported wall R-values: concrete block about 1.0–1.3, a 12-inch softwood log wall 15, a proposed layered wall 33–40. The figures appear to be US units even though the paper labels them m²·K/W, so compare them only with each other. The authors advise against single-material walls of block or metal sheet."},
+  {id: "anwar26-05", types: ["cgi-truss-roof"], s: "anwar26", p: "22", ev: "published", w: "Neelum Valley (AJK), not GB", t: "Reported roof R-values: GI sheet with 2 inches of thermopore 2.7, traditional softwood with thermopore 4.0, and GI sheet with 50 mm glass wool and a steel liner 5.5."},
   {id: "mumtaz76-04", types: ["leepa-veranda", "leepa-post-beam"], s: "mumtaz76", p: "18", ev: "survey", w: "Swat valley (KP), not GB", t: "Slender timber sections make up post-and-beam frames that carry lean-to veranda roofs and panelled interior partitions."},
 ];
 Object.assign(D.sources, EXTRA_SRC);
@@ -647,7 +665,7 @@ function scoreType(t, opt = {}) {
   if (sc * tb < .2 && tb > .3) why.push("light on budget");
   if (sp > .6 && tt > .3) why.push("quicker to build");
   P.brief.qualities.forEach(q => { const Q = QUALITIES.find(x => x.k === q); if (Q && Q.boost.test(t.id)) { s += .45; why.push(Q.n.toLowerCase()); } });
-  if (P.brief.qualities.includes("warmth") && t.id === "block-masonry-wall") { s -= .45; why.push("insulates poorly (WHE 174)"); }
+  if (P.brief.qualities.includes("warmth") && t.id === "block-masonry-wall") { s -= .45; why.push("insulates poorly (WHE 174, Hasan 1986)"); }
   if (PREC.some(x => x.types.includes(t.id) && !P.refsOff.includes("prec:" + x.id))) { s += .15; why.push("in use in the region today"); }
   if (mode === "grounded") s += isTrad(t) ? .5 : -.7;
   if (mode === "speculative") s += (/rare|historic|oldest/i.test(t.period) ? .2 : 0) + (subs.length ? .4 : 0);
@@ -753,8 +771,9 @@ function describe(c, mode, opt, vi = 0) {
     `Sketch where ${lc(W_.name)} meets the ${lc(R_.name.replace(/ with .*/, ""))} at the eaves and corners.`,
     c.outdoor ? `Try the ${lc(c.outdoor.t.name)} on the ${P.brief.qualities.includes("light") ? "sunny" : "sheltered"} side and see how it changes the main room.` : `Find where an outdoor room could sit on the slope.`,
     subs.length ? `Make a small trial panel with ${lc(subs[0].n)} before drawing more.` : `Visit a ${loc(W_)} built recently and one built long ago, and compare.`,
+    ids.includes("plank-wall") ? `Sketch a double-layered timber wall: in the Neelum Valley it held heat 12–15% better (Anwar et al. 2026).` : ids.some(id => /ha-posts|cribbage|cator/.test(id)) ? `Draw how the posts tie together at plinth level, as in older Northern Areas buildings (Hasan 1986).` : null,
     P.brief.qualities.includes("grow") ? `Draw how a later floor or room would attach.` : `Test the plan against the client's requirements: ${P.cons.reqs ? lc(P.cons.reqs.split(".")[0]) : "rooms and entrances"}.`
-  ];
+  ].filter(Boolean);
   /* unknowns and local technical review: always present */
   const unk = [];
   all.forEach(x => x.mats.forEach(k => { const m = P.mats.find(z => z.k === k); if (m && m.st !== "confirmed" && !unk.some(u => u.includes(MATS.find(z => z.k === k).n))) unk.push(`${MATS.find(z => z.k === k).n}: availability or cost is ${m.st === "estimate" ? "an estimate" : "not known"}.`); }));
@@ -762,8 +781,9 @@ function describe(c, mode, opt, vi = 0) {
   subs.forEach(s => unk.push(`${s.n} has not been tested in this kind of work here: size, strength and durability are unknown.`));
   if (stOf("cons.timeline") !== "confirmed" && P.cons.timeline) unk.push("Whether the timeline is fixed.");
   if (ids.includes("block-masonry-wall")) unk.unshift("Unreinforced block walls are rated highly vulnerable in earthquakes (WHE Report 174). Bands or confinement, and an engineer's design, are essential.");
-  if (ids.includes("block-masonry-wall") && P.brief.qualities.includes("warmth")) unk.push("Blocks insulate poorly (WHE Report 174): winter warmth needs its own strategy.");
-  if (ids.includes("cgi-truss-roof") && P.brief.qualities.includes("warmth")) unk.push("A light sheet roof loses heat; how much insulation it needs here is unknown.");
+  if (ids.includes("block-masonry-wall") && P.brief.qualities.includes("warmth")) unk.push("Blocks insulate poorly (WHE Report 174; Hasan 1986 found an 18-inch plastered stone wall about 25% better than 8-inch block): winter warmth needs its own strategy.");
+  if (ids.includes("cgi-truss-roof") && P.brief.qualities.includes("warmth")) unk.push("A light sheet roof loses heat. Neelum Valley figures (Anwar et al. 2026) put a sheet roof with thin insulation well below a timber one; what it needs here is unknown.");
+  if (ids.some(id => /rubble-mud-wall|dressed-stone-wall/.test(id))) unk.push("Hasan (1986) found collapsed stone buildings had clay-filled cores, no through-stones, untied roof joists, weak corners or walls under 10 inches: each needs checking in this design.");
   unk.push(`Structure and earthquake behaviour of this combination: needs a local structural engineer.`);
   if (kind !== "Adapts one practice") unk.push(`How the joined practices connect at their junctions is not documented in the Library.`);
   unk.push(`Codes, permits and site safety are outside what the studio checks.`);
@@ -1047,17 +1067,21 @@ $("aboutBtn").onclick = () => {
     <div class="fact">Leave room for the craftsperson. Working from models “is never, in practice, simply a mechanical process of reproduction”; in the words of master mason Ustad Haji Abdul Aziz, “there always comes a point when the craftsman has to exercise his imagination.”<span class="cite">${src("moffat20")}, p. 541</span></div>
     <div class="fact">Traditional forms used without understanding become superficial: Mumtaz found that modern Pakistani architecture was “produced by professionals who are often ignorant of traditional concepts, particularly rural concepts of building.”<span class="cite">${src("mumtaz76")}, p. 42</span></div>
     <div class="fact">Look for a middle way “between cultural identity, historical continuity and the needs of the present generation.”<span class="cite">${src("dssr25")}, p. 554</span></div>
+    <div class="fact">Keep the work and the money local. In the Northern Areas most buildings are put up by farmers who learned stone or timber work out of necessity, and about 89% of the cost of a stone wall is labour that “circulates within the community.”<span class="cite">${src("hasan86")}, pp. 3, 7</span></div>
+    <div class="fact">New materials arrive through official buildings and are copied badly: their vernacular use becomes “substandard and squalid, as the users cut corners to reduce costs and the artisans have no tradition to turn to and apply.”<span class="cite">${src("hasan86")}, p. 19</span></div>
+    <div class="fact">Communities accept new approaches when they use local materials, stay within budget and fit in visually. In a Neelum Valley survey of 120 households, 72% worried about roof collapse or leaks, but only 18% knew of training in safer building.<span class="cite">${src("anwar26")}, p. 17</span></div>
     <div class="fact">Begin with what is close at hand. One Hunza practice starts every project with a climatic analysis and builds from the resources immediately available.<span class="cite">${src("studio9")}</span></div>
     <h4 class="lab" style="margin:22px 0 8px">Where the records come from</h4>
     <p style="font-size:13px">The Maqaami Library's structures and recorded facts (${Object.keys(D.facts).length - EXTRA_FACTS.length} facts from ${Object.keys(D.sources).length - Object.keys(EXTRA_SRC).length} sources), plus:</p>
-    <ul style="font-size:13px;padding-left:18px">${["whe174", "mumtaz76", "studio9"].map(k => `<li>${src(k)}</li>`).join("")}</ul>
-    <div class="note">The 1976 UNESCO survey did not cover the far north, so its facts are marked “recorded in Swat (KP), not GB” wherever they appear. WHE Report 174 describes block masonry across Pakistan, mostly urban.</div>
+    <ul style="font-size:13px;padding-left:18px">${["whe174", "mumtaz76", "hasan86", "anwar26", "studio9"].map(k => `<li>${src(k)}</li>`).join("")}</ul>
+    <div class="note">The 1976 UNESCO survey did not cover the far north, so its facts are marked “recorded in Swat (KP), not GB” wherever they appear. WHE Report 174 describes block masonry across Pakistan, mostly urban. Anwar et al. studied the Neelum Valley (AJK), so their facts are marked as not GB; their R-values seem to be in US units despite the label, so the studio compares them only with each other. Hasan's report (1986) comes from fieldwork in villages from Passu and Khyber in upper Hunza to Gupis, and around Gilgit.</div>
     <h4 class="lab" style="margin:22px 0 8px">Still to learn from architects and builders</h4>
     <ul style="font-size:13px;padding-left:18px">
       <li>The actual sequence from client brief to sketch, model, technical review and construction, and who handles structural and civil engineering.</li>
       <li>Where architects experiment with materials, and how they judge whether an experiment is feasible, for example mixed cribbage and modern work.</li>
       <li>How a practice's cost-and-time report is reviewed with clients and consultants, and what the tool should hand to that review.</li>
       <li>Which references they trust, and what documentation is missing.</li>
+      <li>How village artisans and self-build groups would use the directions, and what they need from a handoff that an architect does not.</li>
       <li>What they would be comfortable entering into a tool, and which outputs would help versus create false confidence.</li>
     </ul>`);
 };
