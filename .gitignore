@@ -795,3 +795,6 @@ GB_building_database/images/**
 !GB_building_database/images/_thumbs/user_chupursan_2026-02-22_1.jpg
 !GB_building_database/images/_thumbs/user_chupursan_2026-02-22_3.jpg
 !GB_building_database/images/_thumbs/user_chupursan_2026-02-22_4.jpg
+
+# reference PDFs dropped into the repo folder stay local
+/*.pdf

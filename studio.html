@@ -1,0 +1,1072 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Design studio · Maqaami Library</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+<style>
+/* Design studio (prototype, 2026-12-11): a design collaborator for early ideation with local building practices.
+   It proposes concept directions from the Library's attributed records. It is rule-based (no AI model yet),
+   keeps every suggestion traceable to a source, and never claims a concept is buildable. */
+:root{--ink:#111;--mid:#6b6b6b;--line:#e3e3e3;--soft:#f6f6f4;--green:#2C6F10;--amber:#a86400;--red:#a3312a;--blue:#1f4fb4;
+  --serif:Lora,Georgia,serif;--sans:Arial,"Helvetica Neue",Helvetica,sans-serif}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%}
+body{font:14px/1.5 var(--sans);color:var(--ink);background:#fff;display:flex;flex-direction:column;overflow:hidden}
+button,input,select,textarea{font:inherit;color:inherit}
+a{color:inherit}
+h1,h2,h3{font-family:var(--serif);font-weight:500;margin:0;letter-spacing:-.01em}
+.lab{font:11px/1.2 var(--sans);letter-spacing:.08em;text-transform:uppercase;color:var(--mid)}
+.muted{color:var(--mid)}
+
+/* top bar */
+header{display:flex;align-items:center;gap:22px;padding:12px 22px;border-bottom:1px solid var(--ink);flex:none}
+header .brand{display:flex;align-items:center;gap:9px;text-decoration:none}
+header .brand svg{width:24px;height:21px}
+header .brand b{font:500 19px/1 var(--serif)}
+header .brand span{font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--mid)}
+header .proj{font:italic 15px var(--serif);color:var(--mid);flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+header .tag{border:1px solid var(--ink);border-radius:999px;padding:4px 11px;font-size:11px;letter-spacing:.06em;text-transform:uppercase}
+header button.lnk{border:0;background:none;text-decoration:underline;cursor:pointer;font-size:13px;color:var(--mid)}
+
+/* steps */
+nav.steps{display:flex;gap:0;padding:0 22px;border-bottom:1px solid var(--line);flex:none;overflow-x:auto}
+nav.steps button{border:0;background:none;padding:12px 14px 11px;cursor:pointer;font-size:12.5px;letter-spacing:.05em;text-transform:uppercase;color:var(--mid);border-bottom:2px solid transparent;white-space:nowrap}
+nav.steps button b{font-weight:400;color:#aaa;margin-right:6px}
+nav.steps button.done{color:var(--ink)}
+nav.steps button.done b{color:var(--green)}
+nav.steps button[aria-current="true"]{color:var(--ink);border-bottom-color:var(--ink)}
+
+main{flex:1;display:grid;grid-template-columns:380px 1fr;min-height:0}
+
+/* conversation */
+#chat{border-right:1px solid var(--line);display:flex;flex-direction:column;min-height:0;background:var(--soft)}
+#chat .head{padding:16px 18px 10px;display:flex;justify-content:space-between;align-items:baseline}
+#log{flex:1;overflow-y:auto;padding:4px 18px 18px;display:flex;flex-direction:column;gap:12px}
+.msg{max-width:94%;padding:11px 13px;border-radius:12px;background:#fff;border:1px solid var(--line);white-space:pre-wrap}
+.msg.me{align-self:flex-end;background:var(--ink);color:#fff;border-color:var(--ink)}
+.msg .who{display:block;font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--mid);margin-bottom:4px}
+.msg.me .who{color:#bbb}
+.msg .chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:9px;white-space:normal}
+.chip{border:1px solid var(--ink);background:#fff;border-radius:999px;padding:5px 11px;font-size:12.5px;cursor:pointer}
+.chip:hover{background:var(--ink);color:#fff}
+.chip.used{opacity:.4;pointer-events:none}
+#say{display:flex;gap:8px;padding:12px 14px;border-top:1px solid var(--line);background:#fff}
+#say textarea{flex:1;resize:none;border:1px solid var(--line);border-radius:10px;padding:9px 11px;height:44px;outline:none}
+#say textarea:focus{border-color:var(--ink)}
+#say button{border:0;background:var(--ink);color:#fff;border-radius:10px;padding:0 16px;cursor:pointer}
+#hints{padding:0 14px 10px;background:#fff;display:flex;flex-wrap:wrap;gap:6px}
+#hints .chip{font-size:11.5px;padding:4px 9px;border-color:var(--line)}
+
+/* workspace */
+#work{overflow-y:auto;min-height:0}
+.pane{padding:30px 40px 80px;max-width:1180px}
+.pane h2{font-size:30px;margin-bottom:6px}
+.pane .intro{color:var(--mid);max-width:640px;margin:0 0 26px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:18px 28px}
+.field{display:flex;flex-direction:column;gap:6px}
+.field.full{grid-column:1/-1}
+.field input,.field select,.field textarea{border:1px solid var(--line);border-radius:8px;padding:9px 11px;background:#fff;outline:none}
+.field textarea{min-height:76px;resize:vertical}
+.field input:focus,.field select:focus,.field textarea:focus{border-color:var(--ink)}
+.frow{display:flex;justify-content:space-between;align-items:center;gap:10px}
+/* status: confirmed / estimate / unknown */
+.st{display:inline-flex;border:1px solid var(--line);border-radius:999px;overflow:hidden;flex:none}
+.st button{border:0;background:none;font-size:10.5px;letter-spacing:.05em;text-transform:uppercase;padding:3px 8px;cursor:pointer;color:var(--mid)}
+.st button[aria-pressed="true"][data-v="confirmed"]{background:var(--green);color:#fff}
+.st button[aria-pressed="true"][data-v="estimate"]{background:var(--amber);color:#fff}
+.st button[aria-pressed="true"][data-v="unknown"]{background:var(--red);color:#fff}
+.picks{display:flex;flex-wrap:wrap;gap:6px}
+.picks button{border:1px solid var(--line);background:#fff;border-radius:999px;padding:6px 12px;cursor:pointer;font-size:13px}
+.picks button[aria-pressed="true"]{background:var(--ink);color:#fff;border-color:var(--ink)}
+.drop{border:1px dashed #bbb;border-radius:10px;padding:14px;display:flex;gap:10px;flex-wrap:wrap;align-items:center;color:var(--mid);font-size:13px;cursor:pointer}
+.drop img{width:72px;height:72px;object-fit:cover;border-radius:6px}
+.next{margin-top:30px;display:flex;gap:10px;align-items:center}
+.btn{border:1px solid var(--ink);background:var(--ink);color:#fff;border-radius:999px;padding:10px 20px;cursor:pointer;font-size:13.5px}
+.btn.ghost{background:#fff;color:var(--ink)}
+.btn:disabled{opacity:.4;cursor:default}
+
+/* materials table */
+table.mats{width:100%;border-collapse:collapse}
+.mats th{text-align:left;font-weight:400;padding:8px 8px;border-bottom:1px solid var(--ink)}
+.mats td{padding:8px;border-bottom:1px solid var(--line);vertical-align:middle}
+.mats td:first-child{font-family:var(--serif);font-size:16px}
+.mats select{border:1px solid var(--line);border-radius:6px;padding:5px 7px;background:#fff}
+.mats input{border:1px solid var(--line);border-radius:6px;padding:5px 7px;width:100%}
+.mats .unconv{font:10.5px var(--sans);letter-spacing:.06em;text-transform:uppercase;color:var(--blue);margin-left:6px}
+.addrow{display:flex;gap:8px;margin-top:12px}
+.addrow input{border:1px solid var(--line);border-radius:8px;padding:8px 10px;flex:1;max-width:340px}
+
+/* reference cards */
+.refs{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:16px}
+.ref{border:1px solid var(--line);border-radius:10px;overflow:hidden;background:#fff;display:flex;flex-direction:column}
+.ref.off{opacity:.45}
+.ref img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block;background:#eee}
+.ref .b{padding:10px 12px 12px;display:flex;flex-direction:column;gap:5px;flex:1}
+.ref h3{font-size:17px}
+.ref .why{font-size:12px;color:var(--green)}
+.ref .row{display:flex;justify-content:space-between;align-items:center;margin-top:auto;padding-top:6px}
+.ref label{font-size:12.5px;display:flex;gap:6px;align-items:center;cursor:pointer}
+.ref button.src{border:0;background:none;text-decoration:underline;color:var(--mid);cursor:pointer;font-size:12px;padding:0}
+
+/* mode cards */
+.modes{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-bottom:20px}
+.mode{border:1px solid var(--line);border-radius:12px;padding:16px;cursor:pointer;background:#fff;text-align:left}
+.mode[aria-pressed="true"]{border-color:var(--ink);box-shadow:inset 0 0 0 1px var(--ink)}
+.mode h3{font-size:20px;margin-bottom:4px}
+.mode p{margin:0;color:var(--mid);font-size:13px}
+
+/* concept directions */
+.banner{border:1px solid var(--ink);border-radius:10px;padding:10px 14px;font-size:12.5px;display:flex;gap:10px;align-items:flex-start;margin-bottom:20px;background:#fffdf6}
+.banner b{font-weight:700}
+.dirs{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;align-items:start}
+.dir{border:1px solid var(--line);border-radius:14px;background:#fff;overflow:hidden}
+.dir.focus{border-color:var(--ink);box-shadow:0 0 0 1px var(--ink)}
+.dir .strip{display:grid;grid-template-columns:2fr 1fr;grid-template-rows:minmax(0,1fr) minmax(0,1fr);gap:2px;height:190px;background:#eee;overflow:hidden}
+.dir .strip img{width:100%;height:100%;min-height:0;object-fit:cover;display:block;cursor:zoom-in}
+.dir .strip img:only-child{grid-column:1/3}
+.dir .strip img:first-child{grid-row:1/3}
+.dir .b{padding:14px 16px 16px}
+.dir .kind{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:8px}
+.pill{font-size:10.5px;letter-spacing:.06em;text-transform:uppercase;border:1px solid var(--line);border-radius:999px;padding:3px 8px}
+.pill.g{border-color:var(--green);color:var(--green)}
+.pill.h{border-color:var(--blue);color:var(--blue)}
+.pill.s{border-color:var(--amber);color:var(--amber)}
+.pill.v{background:var(--ink);color:#fff;border-color:var(--ink)}
+.dir h3{font-size:21px;line-height:1.2;margin-bottom:8px}
+.dir .idea{margin:0 0 12px}
+.dir details{border-top:1px solid var(--line);padding:9px 0}
+.dir summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;font-size:11px;letter-spacing:.08em;text-transform:uppercase}
+.dir summary::-webkit-details-marker{display:none}
+.dir summary::after{content:"+";font-size:15px;line-height:1}
+.dir details[open] summary::after{content:"−"}
+.dir ul{margin:8px 0 2px;padding-left:18px}
+.dir li{margin:3px 0}
+.comp{display:grid;grid-template-columns:86px 1fr;gap:3px 10px;margin:8px 0 0;font-size:13px}
+.comp dt{color:var(--mid);font-size:11px;letter-spacing:.06em;text-transform:uppercase;padding-top:2px}
+.comp dd{margin:0}
+.comp dd button{border:0;background:none;padding:0;text-decoration:underline;text-decoration-color:#bbb;cursor:pointer;text-align:left}
+.comp .sub{color:var(--blue);font-size:12px;display:block}
+.inp{display:inline-flex;align-items:center;gap:5px;font-size:12.5px;margin:2px 6px 2px 0}
+.inp i{width:7px;height:7px;border-radius:50%;display:inline-block}
+.inp i.confirmed{background:var(--green)}.inp i.estimate{background:var(--amber)}.inp i.unknown{background:var(--red)}
+.cite{font-size:12px;color:var(--mid)}
+.cite q{color:var(--ink);font-style:italic}
+.dir .acts{display:flex;gap:8px;margin-top:12px;flex-wrap:wrap}
+.dir .acts button{border:1px solid var(--ink);background:#fff;border-radius:999px;padding:6px 12px;cursor:pointer;font-size:12.5px}
+.dir .acts button.on{background:var(--ink);color:#fff}
+.changed{background:#eef4ff;border:1px solid #c9d8f7;border-radius:8px;padding:8px 10px;font-size:12.5px;margin:0 0 10px}
+.changed b{font-weight:700}
+.empty{border:1px dashed #ccc;border-radius:12px;padding:40px;text-align:center;color:var(--mid)}
+
+/* compare */
+table.cmp{width:100%;border-collapse:collapse;table-layout:fixed}
+.cmp th,.cmp td{border-bottom:1px solid var(--line);padding:11px 10px;vertical-align:top;text-align:left}
+.cmp thead th{border-bottom:1px solid var(--ink);font:500 17px/1.25 var(--serif)}
+.cmp th[scope="row"]{font-weight:400;color:var(--mid);font-size:11px;letter-spacing:.07em;text-transform:uppercase;width:170px}
+.bar{height:6px;background:#eee;border-radius:3px;margin:4px 0 2px;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--ink)}
+.mrow{display:grid;grid-template-columns:90px 1fr;gap:8px;align-items:center;font-size:12px}
+
+/* handoff */
+.doc{border:1px solid var(--line);border-radius:12px;padding:30px 34px;max-width:820px;background:#fff}
+.doc h3{font-size:24px;margin:0 0 4px}
+.doc h4{font:11px var(--sans);letter-spacing:.08em;text-transform:uppercase;color:var(--mid);margin:22px 0 6px}
+.doc .stamp{display:inline-block;border:1.5px solid var(--red);color:var(--red);padding:4px 10px;font-size:11px;letter-spacing:.08em;text-transform:uppercase;margin:6px 0 10px}
+.doc ul{margin:0;padding-left:18px}
+.doc li{margin:3px 0}
+
+/* lightbox / provenance drawer */
+#drawer{position:fixed;top:0;right:0;bottom:0;width:min(520px,94vw);background:#fff;border-left:1px solid var(--ink);transform:translateX(102%);transition:transform .35s cubic-bezier(.2,.8,.2,1);z-index:40;display:flex;flex-direction:column}
+#drawer.on{transform:none}
+#drawer .top{display:flex;justify-content:space-between;align-items:center;padding:14px 18px;border-bottom:1px solid var(--line)}
+#drawer .top button{border:0;background:none;font-size:22px;cursor:pointer;line-height:1}
+#drawer .body{overflow-y:auto;padding:18px 22px 40px}
+#drawer .body img{width:100%;border-radius:8px;display:block;margin-bottom:10px;background:#eee}
+#drawer .thumbs{display:grid;grid-template-columns:repeat(4,1fr);gap:4px;margin-bottom:14px}
+#drawer .thumbs img{aspect-ratio:1;object-fit:cover;margin:0;cursor:pointer}
+#drawer .fact{border-top:1px solid var(--line);padding:10px 0;font-size:13.5px}
+#drawer .fact .cite{display:block;margin-top:4px}
+#drawer .note{background:var(--soft);border-radius:8px;padding:10px 12px;font-size:12.5px;margin:12px 0}
+#veil{position:fixed;inset:0;background:rgba(0,0,0,.18);opacity:0;pointer-events:none;transition:opacity .3s;z-index:39}
+#veil.on{opacity:1;pointer-events:auto}
+
+/* start */
+#start{position:fixed;inset:0;background:#fff;z-index:50;display:flex;align-items:center;justify-content:center;padding:30px}
+#start[hidden]{display:none}
+#start .card{max-width:660px}
+#start h1{font-size:clamp(34px,4vw,52px);line-height:1.05;margin:10px 0 16px}
+#start p{font-size:16px;max-width:560px}
+#start .opts{display:flex;gap:12px;margin:26px 0 18px;flex-wrap:wrap}
+#start small{color:var(--mid);display:block;max-width:560px}
+
+@media (max-width:980px){
+  main{grid-template-columns:1fr;grid-template-rows:42vh 1fr}
+  #chat{border-right:0;border-bottom:1px solid var(--line)}
+  .dirs,.modes{grid-template-columns:1fr}
+  .grid2{grid-template-columns:1fr}
+  .pane{padding:22px 18px 60px}
+}
+@media print{
+  header,nav.steps,#chat,#drawer,#veil,.next,.noprint{display:none!important}
+  body{overflow:visible;display:block}
+  main{display:block}
+  #work{overflow:visible}
+  .doc{border:0;padding:0}
+}
+</style>
+</head>
+<body>
+<header>
+  <a class="brand" href="index.html" title="Back to the Maqaami Library">
+    <svg viewBox="0 0 34 30" aria-hidden="true"><path d="M1 28 L13 7 L17 13 L21 4 L33 28 Z" fill="#111"/><path d="M17 13 L21 4 L24.5 11 L22 10 L20 13 L18.5 11.5 Z" fill="#fff"/></svg>
+    <b>Maqaami Library</b><span>Design studio</span>
+  </a>
+  <span class="proj" id="projName"></span>
+  <span class="tag" title="Concepts here are for discussion and sketching, not construction">Concept stage only</span>
+  <button class="lnk" id="aboutBtn" type="button">About &amp; sources</button>
+  <button class="lnk" id="newBtn" type="button">New project</button>
+</header>
+<nav class="steps" id="steps" aria-label="Project steps"></nav>
+<main>
+  <section id="chat" aria-label="Conversation with the design collaborator">
+    <div class="head"><span class="lab">Collaborator</span><span class="lab" id="iter"></span></div>
+    <div id="log" aria-live="polite"></div>
+    <div id="hints"></div>
+    <form id="say"><textarea id="sayIn" placeholder="Reply, or ask for a change: “make this more experimental”, “tighter budget”, “keep the roof”, “explain the wall”…" aria-label="Message"></textarea><button type="submit">Send</button></form>
+  </section>
+  <section id="work" aria-live="polite"></section>
+</main>
+<div id="veil"></div>
+<aside id="drawer" aria-hidden="true"><div class="top"><span class="lab" id="dTitle">Source</span><button type="button" id="dClose" aria-label="Close">×</button></div><div class="body" id="dBody"></div></aside>
+
+<div id="start">
+  <div class="card">
+    <span class="lab">Maqaami Library · Design studio · prototype</span>
+    <h1>What could this practice become on your site?</h1>
+    <p>A collaborator for early design ideas with local materials and building practices from Gilgit-Baltistan. Describe your project and its limits, and it proposes a few different directions, each traced back to the documented practices it draws on.</p>
+    <div class="opts">
+      <button class="btn" id="goExample" type="button">Start with an example project</button>
+      <button class="btn ghost" id="goBlank" type="button">Start a blank project</button>
+    </div>
+    <small>Concepts here are for thinking, discussing and sketching. The studio doesn't check structure, safety, codes or material performance; those questions belong with local engineers and craftspeople. This prototype works from the Library's records with written rules, not an AI model, and keeps your project in this browser only.</small>
+  </div>
+</div>
+
+<script src="material-explorer-v2-data.js"></script>
+<script>
+"use strict";
+const D = window.SX_DATA;
+const $ = id => document.getElementById(id);
+
+/* ---------- sources beyond the Library (added 2026-12-11) ----------
+   Each fact keeps its source, page and, where it matters, where it was recorded: the 1976 UNESCO survey
+   did not cover the far north, so its facts are marked as Swat, not Gilgit-Baltistan. */
+const EXTRA_SRC = {
+  whe174: {t: "Concrete-block masonry construction in Pakistan (World Housing Encyclopedia, Report 174)", a: "S. H. Lodi, A. J. Sangi, A. Abdullah; reviewed by T. Schacher", y: 2012, v: "EERI and IAEE"},
+  mumtaz76: {t: "Traditional forms of rural habitat in Pakistan", a: "Kamil Khan Mumtaz", y: "survey 1976", v: "UNESCO, Human settlements and socio-cultural environments 20"},
+  studio9: {t: "Studio 9.0 company profile", a: "Studio 9.0, Hunza and Islamabad", y: "", v: "practice profile"},
+  moffat20: {t: "Building, dwelling, dying: architecture and history in Pakistan", a: "Chris Moffat", y: 2020, v: "Modern Intellectual History, Cambridge University Press"},
+  dssr25: {t: "Culture, heritage, and architecture in Pakistan", a: "M. W. Mujtaba, S. Zulfiqar, O. S. Bhatti, F. Khan", y: 2025, v: "Dialogue Social Science Review 3(12)"},
+};
+const EXTRA_FACTS = [
+  {id: "whe174-01", types: ["block-masonry-wall"], s: "whe174", p: "2", ev: "engineering_report", t: "Concrete-block construction has started to replace stone masonry in the northern areas of Pakistan because it costs less than building in stone."},
+  {id: "whe174-02", types: ["block-masonry-wall"], s: "whe174", p: "2", ev: "engineering_report", t: "Concrete blocks insulate poorly; an extra insulation layer is expensive and rarely added."},
+  {id: "whe174-03", types: ["block-masonry-wall"], s: "whe174", p: "9–10", ev: "engineering_report", t: "Unreinforced block masonry houses are rated highly vulnerable in earthquakes (class A): walls are weak out of plane, usually have no lintel band, and roofs are seldom properly connected to the walls."},
+  {id: "whe174-04", types: ["block-masonry-wall"], s: "whe174", p: "2, 12", ev: "engineering_report", t: "It is usually built by local masons from experience, without engineers, guidelines or permits, and often grows in stages beyond the size it was first built for."},
+  {id: "whe174-05", types: ["block-masonry-wall"], s: "whe174", p: "13", ev: "engineering_report", t: "In 2012 the reported cost was roughly Rs 7,500–10,000 per m², and a typical house took 4–6 months to build."},
+  {id: "whe174-06", types: ["cgi-truss-roof", "block-masonry-wall"], s: "whe174", p: "7, 12", ev: "engineering_report", t: "Single-storey block houses usually have light roofs of steel girders with tiles or corrugated sheets; in the colder north, light timber rafters are covered with a plastic sheet and about 6 inches of soil for insulation."},
+  {id: "whe174-07", types: ["raised-plinth"], s: "whe174", p: "12–13", ev: "engineering_report", t: "Stone foundations and plinths, 12–18 inches thick, are often built beneath block walls, with the plinth about 2 feet above the ground."},
+  {id: "mumtaz76-01", types: ["bhatar-wall", "cator-cribbage-wall"], s: "mumtaz76", p: "18", ev: "survey", w: "Swat valley (KP), not GB", t: "In the Swat valley, external walls are usually thick rough masonry, often reinforced with crudely hewn timber sections or given a coat of mud plaster; the stones are often packed in courses into a rough timber frame."},
+  {id: "mumtaz76-02", types: ["flat-earth-roof"], s: "mumtaz76", p: "18–19", ev: "survey", w: "Swat valley (KP), not GB", t: "Roofs are flat, a heavy layer of compacted earth on timber boards and joists, overhanging the walls for generous eaves; a board above the joists holds the earth in place."},
+  {id: "mumtaz76-03", types: ["retaining-basement", "flat-earth-roof"], s: "mumtaz76", p: "19", ev: "survey", w: "Swat valley (KP), not GB", t: "On sloping valley sides, houses are often half built into the hill, which forms the rear wall; each roof becomes a terrace for the house above, used as a sun deck in cool weather."},
+  {id: "mumtaz76-04", types: ["leepa-veranda", "leepa-post-beam"], s: "mumtaz76", p: "18", ev: "survey", w: "Swat valley (KP), not GB", t: "Slender timber sections make up post-and-beam frames that carry lean-to veranda roofs and panelled interior partitions."},
+];
+Object.assign(D.sources, EXTRA_SRC);
+EXTRA_FACTS.forEach(f => {
+  D.facts[f.id] = {id: f.id, t: f.t, q: "", s: f.s, p: f.p, ev: f.ev, lt: "", w: f.w || ""};
+  f.types.forEach(tid => { const t = D.types.find(x => x.id === tid); if (t && !t.facts.includes(f.id)) t.facts.push(f.id); });
+});
+/* contemporary work in the region, from the practice's own profile (no client details) */
+const PREC = [
+  {id: "saltit", n: "Saltit Fort House", where: "Karimabad, Hunza", status: "under construction", by: "Studio 9.0", s: "studio9", types: ["cator-cribbage-wall", "cribbage-column"],
+   t: "Its form echoes Altit Fort, and it is built with the traditional cribbage method used there."},
+  {id: "cloud9", n: "Cloud Nine and a Half huts", where: "Hyderabad, Hunza", status: "completed", by: "Studio 9.0", s: "studio9", types: ["leepa-post-beam", "plank-wall", "pitched-plank-roof"],
+   t: "Huts are raised off the ground to disturb the landscape as little as possible, using light materials chosen to be reusable."},
+  {id: "damamanah", n: "Damamanah entry gate", where: "Nasirabad, Hunza", status: "in design", by: "Studio 9.0", s: "studio9", types: ["dry-stone-footing", "raised-plinth"],
+   t: "A gate whose foundation uses long-established techniques, with timber rafters laid in a fragmented pattern."},
+];
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;"}[c]));
+const clamp = (v, a, b) => Math.min(b, Math.max(a, v));
+const T = Object.fromEntries(D.types.map(t => [t.id, t]));
+const CATN = Object.fromEntries(D.cats.map(c => [c.id, c.name]));
+
+/* ---------- vocabulary the rules work with ---------- */
+/* materials: how each is spotted in a structure's material list. Cost and speed are the tool's own rough
+   starting assumptions, shown to the architect and overridden by whatever they enter. */
+const MATS = [
+  {k: "stone",    n: "Stone",                      rx: /stone|rubble|boulder|bedrock/i,           cost: "low",  note: "field or quarried stone"},
+  {k: "timber",   n: "Timber",                     rx: /timber|juniper|poplar|plank|board|carved|wood|pegged|posts?\b/i, cost: "high", note: "poplar, juniper, deodar"},
+  {k: "willow",   n: "Willow & birch bark",        rx: /willow|birch|bark/i,                       cost: "low",  note: "roof layers"},
+  {k: "earth",    n: "Earth & clay",               rx: /earth|mud|adobe|cob|clay/i,                cost: "low",  note: "mud mortar, rammed earth, blocks"},
+  {k: "concrete", n: "Cement & concrete",          rx: /concrete|cement|\brc\b|reinforced/i,       cost: "high", note: "bands, slabs, blocks"},
+  {k: "steel",    n: "Steel",                      rx: /steel|metal/i,                             cost: "high", note: "rebar, trusses"},
+  {k: "cgi",      n: "Corrugated iron sheet",      rx: /corrugated|cgi/i,                          cost: "med",  note: "roof sheeting"},
+  {k: "glass",    n: "Glass",                      rx: /glass/i,                                   cost: "med",  note: "glazing"},
+];
+/* unconventional materials stand in for a conventional one in speculative or hybrid directions */
+const UNCONV = [
+  {k: "debris",  n: "Flood or landslide stone", for: "stone",  note: "river-deposited or slide stone, sizes vary"},
+  {k: "salvage", n: "Salvaged timber",          for: "timber", note: "beams from damaged or replaced buildings"},
+  {k: "sacks",   n: "Earth-filled sacks",       for: "earth",  note: "sacks filled with site soil"},
+];
+const LEVEL = {plenty: 1, some: .6, scarce: .18, none: 0, unknown: .45};
+const COSTV = {low: .15, med: .5, high: .9, unknown: .5};
+const PLACES = ["Hunza", "Nager", "Gilgit", "Ghizer", "Astore", "Diamer", "Skardu (Baltistan)", "Shigar (Baltistan)", "Khaplu (Baltistan)"];
+const QUALITIES = [
+  {k: "warmth",  n: "Warm in winter",        boost: /stone|earth|rubble|cator|bhatar|flat-earth|ha-lantern|mun|sunken|small-lintel|khatamband|shahnashin/},
+  {k: "light",   n: "Daylight",              boost: /glazed|panjira|bay|baramdah|lantern|angun|jharoq|leepa-veranda/},
+  {k: "quake",   n: "Earthquake resilience", boost: /cator|bhatar|banded|dhajji|confined|cribbage|leepa|plank|cgi/},
+  {k: "gather",  n: "Room to gather",        boost: /baramdah|ha-|angun|baldi|mun|jaroka|cantilever|leepa-veranda|pangtani/},
+  {k: "craft",   n: "Visible craft",         boost: /carved|voluted|panjira|khatamband|jharoq|baloski|shiri|gasiraski|uzwariski|gandeleksi/},
+  {k: "grow",    n: "Room to expand later",  boost: /leepa-post|rc-column|confined|block|banded|cgi|dhajji/},
+  {k: "fast",    n: "Quick to build",        boost: /block|cgi|rcc|confined|rc-column|glazed|banded/},
+  {k: "cool",    n: "Shade in summer",       boost: /baramdah|cantilever|leepa-veranda|angun|baldi|flat-earth/},
+];
+const BUILDING = ["Family house", "House with guest rooms", "Community hall", "School classroom", "Small guesthouse", "Workshop"];
+/* each part of a concept, in the order a direction lists them */
+const PARTS = [
+  {k: "wall", n: "Walls", cats: ["wall"]},
+  {k: "roof", n: "Roof", cats: ["roof"]},
+  {k: "foundation", n: "Base", cats: ["foundation"]},
+  {k: "opening", n: "Openings", cats: ["window", "door"]},
+  {k: "outdoor", n: "Outdoor room", cats: ["balcony"]},
+  {k: "inside", n: "Inside", cats: ["ceiling", "column", "interior"]},
+];
+
+/* ---------- project state (kept in this browser) ---------- */
+const blank = () => ({
+  v: 1, name: "", created: Date.now(),
+  brief: {type: "", use: "", priorities: "", qualities: [], ideas: "", sketches: []},
+  site: {place: "", sun: "", wind: "", winter: "", slope: "", water: "", elevation: "", notes: "", photos: []},
+  cons: {budget: "", timeline: "", fixed: "", area: "", reqs: ""},
+  st: {},            /* field -> confirmed | estimate | unknown */
+  mats: MATS.map(m => ({k: m.k, avail: "unknown", cost: "unknown", qty: "", st: "unknown"})),
+  unconv: [],
+  refsOff: [], refsOwn: [],
+  mode: "hybrid", tight: {budget: 0, time: 0},
+  dirs: [], iter: 0, focus: null, locks: {}, asked: [], log: [], step: "brief"
+});
+const example = () => {
+  const p = blank();
+  p.name = "Family house with a guest room, Karimabad";
+  p.brief = {type: "House with guest rooms", use: "A family of six, three generations, with a guest room for visitors and a room for winter gatherings.",
+             priorities: "Stay warm in winter without much fuel. Keep within budget. Leave room to add a floor later.", qualities: ["warmth", "gather", "quake", "grow"],
+             ideas: "Client likes the old houses in Altit but wants more daylight than they have.", sketches: []};
+  p.site = {place: "Hunza", sun: "Faces south-west; low winter sun reaches the site until mid-afternoon", wind: "", winter: "Snow on roofs for several weeks; frost from November", slope: "Gentle slope, terraced field", water: "Irrigation channel along the upper edge", elevation: "About 2,400 m",
+            notes: "Architect's note: stone from the riverbed is plentiful after recent high water. Earthquakes are a concern for the client.", photos: []};
+  p.cons = {budget: "5 to 6 million PKR", timeline: "8 months", fixed: "", area: "140 m²", reqs: "Guest room with its own entrance. No exposed concrete facing the street."};
+  p.st = {"brief.type": "confirmed", "cons.area": "confirmed", "cons.budget": "estimate", "cons.timeline": "estimate", "site.place": "confirmed", "site.slope": "confirmed", "site.water": "confirmed", "site.elevation": "estimate"};
+  const set = (k, avail, cost, qty, st) => Object.assign(p.mats.find(m => m.k === k), {avail, cost, qty, st});
+  set("stone", "plenty", "low", "Riverbed and field stone on site", "confirmed");
+  set("timber", "some", "high", "Poplar from the village; juniper scarce", "estimate");
+  set("willow", "some", "low", "", "estimate");
+  set("earth", "plenty", "low", "Site soil, silty", "estimate");
+  set("concrete", "some", "high", "Cement trucked from Gilgit", "confirmed");
+  set("steel", "some", "high", "", "estimate");
+  set("cgi", "plenty", "med", "Sold in Aliabad", "confirmed");
+  set("glass", "some", "med", "", "unknown");
+  p.unconv = [{k: "debris", n: "Flood or landslide stone", for: "stone", avail: "plenty", qty: "Large and mixed sizes in the riverbed", st: "estimate"}];
+  return p;
+};
+let P = null;
+const save = () => { try { localStorage.setItem("maqaami-studio", JSON.stringify(P)); } catch (e) {} };
+const load = () => { try { return JSON.parse(localStorage.getItem("maqaami-studio")); } catch (e) { return null; } };
+const stOf = f => P.st[f] || "unknown";
+
+/* ---------- conversation ---------- */
+function say(text, chips, who = "bot") {
+  const m = {who, text, chips: chips || null, t: Date.now()};
+  P.log.push(m); save(); drawMsg(m, P.log.length - 1);
+}
+function drawMsg(m, i) {
+  const el = document.createElement("div");
+  el.className = "msg" + (m.who === "me" ? " me" : "");
+  el.innerHTML = `<span class="who">${m.who === "me" ? "You" : "Collaborator"}</span>${esc(m.text)}`;
+  if (m.chips) {
+    const c = document.createElement("div"); c.className = "chips";
+    m.chips.forEach((ch, j) => {
+      const b = document.createElement("button"); b.type = "button"; b.className = "chip" + (m.used ? " used" : ""); b.textContent = ch.l;
+      b.onclick = () => { m.used = true; c.querySelectorAll(".chip").forEach(x => x.classList.add("used")); save(); say(ch.l, null, "me"); ACT[ch.a](...(ch.p || [])); };
+      c.appendChild(b);
+    });
+    el.appendChild(c);
+  }
+  $("log").appendChild(el);
+  $("log").scrollTop = 1e9;
+}
+function redrawLog() { $("log").innerHTML = ""; P.log.forEach(drawMsg); }
+
+/* ---------- steps ---------- */
+const STEPS = [
+  {k: "brief", n: "Brief"}, {k: "site", n: "Site"}, {k: "cons", n: "Constraints"}, {k: "mats", n: "Materials"},
+  {k: "refs", n: "Practices"}, {k: "dirs", n: "Directions"}, {k: "cmp", n: "Compare"}, {k: "hand", n: "Handoff"}
+];
+function done(k) {
+  if (k === "brief") return !!P.brief.type;
+  if (k === "site") return !!P.site.place;
+  if (k === "cons") return !!(P.cons.budget || stOf("cons.budget") === "unknown");
+  if (k === "mats") return P.mats.some(m => m.avail !== "unknown");
+  if (k === "refs") return P.dirs.length > 0 || P.step === "dirs";
+  if (k === "dirs" || k === "cmp" || k === "hand") return P.dirs.length > 0;
+}
+function drawSteps() {
+  $("steps").innerHTML = STEPS.map((s, i) => `<button type="button" data-k="${s.k}" class="${done(s.k) ? "done" : ""}" aria-current="${P.step === s.k}"><b>${i + 1}</b>${s.n}</button>`).join("");
+  $("steps").querySelectorAll("button").forEach(b => b.onclick = () => go(b.dataset.k));
+  $("projName").textContent = P.name || "Untitled project";
+  $("iter").textContent = P.iter ? `Iteration ${P.iter}` : "";
+}
+function go(k) { P.step = k; save(); drawSteps(); PANES[k](); $("work").scrollTop = 0; drawHints(); }
+
+/* ---------- small form helpers ---------- */
+function statusBtns(f) {
+  const v = stOf(f);
+  return `<span class="st" data-f="${f}">${["confirmed", "estimate", "unknown"].map(s => `<button type="button" data-v="${s}" aria-pressed="${v === s}" title="${s === "unknown" ? "I don't know: carry on with a marked assumption" : s}">${s === "unknown" ? "Don't know" : s}</button>`).join("")}</span>`;
+}
+function wireStatus(root) {
+  root.querySelectorAll(".st").forEach(g => g.querySelectorAll("button").forEach(b => b.onclick = () => {
+    P.st[g.dataset.f] = b.dataset.v; save();
+    g.querySelectorAll("button").forEach(x => x.setAttribute("aria-pressed", x === b));
+  }));
+}
+function field(label, path, kind = "input", opts) {
+  const [a, b] = path.split("."), val = P[a][b] ?? "";
+  let ctl;
+  if (kind === "select") ctl = `<select data-p="${path}"><option value="">Choose…</option>${opts.map(o => `<option${o === val ? " selected" : ""}>${esc(o)}</option>`).join("")}</select>`;
+  else if (kind === "textarea") ctl = `<textarea data-p="${path}" placeholder="${esc(opts || "")}">${esc(val)}</textarea>`;
+  else ctl = `<input data-p="${path}" value="${esc(val)}" placeholder="${esc(opts || "")}">`;
+  return `<div class="field${kind === "textarea" ? " full" : ""}"><div class="frow"><span class="lab">${label}</span>${statusBtns(path)}</div>${ctl}</div>`;
+}
+function wireFields(root) {
+  root.querySelectorAll("[data-p]").forEach(el => el.addEventListener("input", () => {
+    const [a, b] = el.dataset.p.split("."); P[a][b] = el.value;
+    if (el.value && !P.st[el.dataset.p]) { P.st[el.dataset.p] = "estimate"; const g = root.querySelector(`.st[data-f="${el.dataset.p}"]`); if (g) g.querySelectorAll("button").forEach(x => x.setAttribute("aria-pressed", x.dataset.v === "estimate")); }
+    save(); drawSteps();
+  }));
+  wireStatus(root);
+}
+function uploads(path, label) {
+  const [a, b] = path.split("."), list = P[a][b];
+  return `<div class="field full"><span class="lab">${label}</span><label class="drop">${list.map(src => `<img src="${src}" alt="">`).join("")}<span>${list.length ? "Add more" : "Add images (they stay in this browser)"}</span><input type="file" accept="image/*" multiple hidden data-up="${path}"></label></div>`;
+}
+function wireUploads(root, redraw) {
+  root.querySelectorAll("[data-up]").forEach(inp => inp.onchange = () => {
+    const [a, b] = inp.dataset.up.split(".");
+    [...inp.files].slice(0, 6).forEach(f => {
+      const r = new FileReader();
+      r.onload = () => {
+        /* shrink before storing so the project fits in local storage */
+        const img = new Image();
+        img.onload = () => { const c = document.createElement("canvas"), s = Math.min(1, 480 / Math.max(img.width, img.height)); c.width = img.width * s; c.height = img.height * s; c.getContext("2d").drawImage(img, 0, 0, c.width, c.height); P[a][b].push(c.toDataURL("image/jpeg", .7)); save(); redraw(); };
+        img.src = r.result;
+      };
+      r.readAsDataURL(f);
+    });
+  });
+}
+const nextBtn = (label, to) => `<div class="next"><button class="btn" type="button" data-go="${to}">${label}</button></div>`;
+function wireNext(root, before) { root.querySelectorAll("[data-go]").forEach(b => b.onclick = () => { if (before) before(); go(b.dataset.go); }); }
+
+/* ---------- panes ---------- */
+const W = () => $("work");
+const PANES = {};
+PANES.brief = () => {
+  W().innerHTML = `<div class="pane"><h2>Project brief</h2><p class="intro">What are you designing, for whom, and what matters most? Mark each answer as confirmed, an estimate, or “don't know”; unknowns are carried forward as assumptions you can see.</p>
+  <div class="grid2">
+    <div class="field full"><span class="lab">Project name</span><input id="pName" value="${esc(P.name)}" placeholder="e.g. Family house, Karimabad"></div>
+    ${field("Building type", "brief.type", "select", BUILDING)}
+    ${field("Approximate area", "cons.area", "input", "e.g. 140 m²")}
+    ${field("Intended use", "brief.use", "textarea", "Who lives or works here, and how?")}
+    ${field("Client priorities", "brief.priorities", "textarea", "What the client keeps coming back to")}
+    <div class="field full"><span class="lab">Qualities you want the building to have</span><div class="picks" id="quals">${QUALITIES.map(q => `<button type="button" data-q="${q.k}" aria-pressed="${P.brief.qualities.includes(q.k)}">${q.n}</button>`).join("")}</div></div>
+    ${field("First ideas", "brief.ideas", "textarea", "Anything you already imagine, or want to avoid")}
+    ${uploads("brief.sketches", "Sketches")}
+  </div>${nextBtn("Next: the site", "site")}</div>`;
+  $("pName").oninput = e => { P.name = e.target.value; save(); drawSteps(); };
+  $("quals").querySelectorAll("button").forEach(b => b.onclick = () => {
+    const q = b.dataset.q, on = !P.brief.qualities.includes(q);
+    P.brief.qualities = on ? P.brief.qualities.concat(q) : P.brief.qualities.filter(x => x !== q);
+    b.setAttribute("aria-pressed", on); save();
+  });
+  wireFields(W()); wireUploads(W(), PANES.brief);
+  wireNext(W(), () => review("brief"));
+};
+PANES.site = () => {
+  W().innerHTML = `<div class="pane"><h2>Site</h2><p class="intro">Where is it, and what have you observed? Start with the climate: practices working in Hunza begin projects with it, and it decides much of what follows. Note anything else you think matters, even if it seems minor.</p>
+  <div class="grid2">
+    ${field("Valley or district", "site.place", "select", PLACES)}
+    ${field("Sun and orientation", "site.sun", "input", "e.g. south-facing slope, shaded after 3 pm in winter")}
+    ${field("Wind", "site.wind", "input", "e.g. cold down-valley wind in the evening")}
+    ${field("Winter", "site.winter", "input", "e.g. snow on the roof for weeks, frost from November")}
+    ${field("Elevation", "site.elevation", "input", "e.g. about 2,400 m")}
+    ${field("Slope and ground", "site.slope", "input", "e.g. terraced field, rocky")}
+    ${field("Water nearby", "site.water", "input", "e.g. irrigation channel, river 200 m below")}
+    ${field("Other observations", "site.notes", "textarea", "Sun, wind, views, hazards, neighbours, what is lying around")}
+    ${uploads("site.photos", "Site photographs")}
+  </div>${nextBtn("Next: constraints", "cons")}</div>`;
+  wireFields(W()); wireUploads(W(), PANES.site); wireNext(W(), () => review("site"));
+};
+PANES.cons = () => {
+  W().innerHTML = `<div class="pane"><h2>Constraints</h2><p class="intro">Budget, time and the client's requirements shape the ideas from the start, not as warnings at the end.</p>
+  <div class="grid2">
+    ${field("Budget range", "cons.budget", "input", "e.g. 5 to 6 million PKR")}
+    ${field("Timeline", "cons.timeline", "input", "e.g. 8 months")}
+    ${field("Is the timeline fixed?", "cons.fixed", "select", ["Fixed", "Some flexibility", "Flexible"])}
+    ${field("Approximate area", "cons.area", "input", "e.g. 140 m²")}
+    ${field("Client requirements and limits", "cons.reqs", "textarea", "Rooms, separate entrances, things to avoid")}
+  </div>
+  <div class="field full" style="margin-top:22px"><span class="lab">How tight are they? (used to weigh the ideas)</span>
+    <div class="grid2" style="margin-top:6px">
+      <label class="field"><span class="muted">Budget: <b id="tbv"></b></span><input type="range" min="0" max="1" step=".05" id="tb" value="${P.tight.budget}"></label>
+      <label class="field"><span class="muted">Schedule: <b id="ttv"></b></span><input type="range" min="0" max="1" step=".05" id="tt" value="${P.tight.time}"></label>
+    </div></div>
+  ${nextBtn("Next: materials", "mats")}</div>`;
+  const lab = v => v < .25 ? "comfortable" : v < .6 ? "tight" : "very tight";
+  const upd = () => { $("tbv").textContent = lab(P.tight.budget); $("ttv").textContent = lab(P.tight.time); };
+  $("tb").oninput = e => { P.tight.budget = +e.target.value; upd(); save(); };
+  $("tt").oninput = e => { P.tight.time = +e.target.value; upd(); save(); };
+  upd(); wireFields(W()); wireNext(W(), () => review("cons"));
+};
+PANES.mats = () => {
+  const row = (m, def, un) => `<tr data-k="${m.k}" data-u="${un ? 1 : ""}">
+    <td>${esc(def.n)}${un ? `<span class="unconv">unconventional · stands in for ${esc(MATS.find(x => x.k === def.for).n.toLowerCase())}</span>` : ""}<div class="muted" style="font:12px var(--sans)">${esc(def.note || "")}</div></td>
+    <td><select data-f="avail">${["plenty", "some", "scarce", "none", "unknown"].map(v => `<option${m.avail === v ? " selected" : ""} value="${v}">${v === "unknown" ? "don't know" : v}</option>`).join("")}</select></td>
+    <td>${un ? `<span class="muted">—</span>` : `<select data-f="cost">${["low", "med", "high", "unknown"].map(v => `<option${m.cost === v ? " selected" : ""} value="${v}">${v === "unknown" ? "don't know" : v === "med" ? "medium" : v}</option>`).join("")}</select>`}</td>
+    <td><input data-f="qty" value="${esc(m.qty)}" placeholder="quantity, source, notes"></td>
+    <td><span class="st" data-m="${m.k}">${["confirmed", "estimate", "unknown"].map(s => `<button type="button" data-v="${s}" aria-pressed="${m.st === s}">${s === "unknown" ? "Don't know" : s}</button>`).join("")}</span></td></tr>`;
+  W().innerHTML = `<div class="pane"><h2>Materials</h2><p class="intro">What is at hand, roughly how much, and what is scarce or costly? Include unusual things that are lying around: they can open up ideas, and they are always flagged as needing testing.</p>
+  <table class="mats"><thead><tr><th class="lab">Material</th><th class="lab">Available</th><th class="lab">Cost</th><th class="lab">Notes</th><th class="lab">Status</th></tr></thead>
+  <tbody>${P.mats.map(m => row(m, MATS.find(x => x.k === m.k))).join("")}${P.unconv.map(u => row(u, u, true)).join("")}</tbody></table>
+  <div class="addrow"><select id="addU"><option value="">Add an unconventional material…</option>${UNCONV.filter(u => !P.unconv.some(x => x.k === u.k)).map(u => `<option value="${u.k}">${esc(u.n)}</option>`).join("")}</select></div>
+  <p class="muted" style="font-size:12.5px;margin-top:18px">Where cost is “don't know”, the studio starts from its own rough guess (stone and earth low, timber and cement high, sheet and glass medium). Those guesses are shown in the reasoning of each direction, and your entries always win.</p>
+  ${nextBtn("Next: practices and references", "refs")}</div>`;
+  W().querySelectorAll("tbody tr").forEach(tr => {
+    const list = tr.dataset.u ? P.unconv : P.mats, m = list.find(x => x.k === tr.dataset.k);
+    tr.querySelectorAll("[data-f]").forEach(el => el.addEventListener("input", () => { m[el.dataset.f] = el.value; if (m.st === "unknown" && el.dataset.f !== "qty") { m.st = "estimate"; tr.querySelectorAll(".st button").forEach(b => b.setAttribute("aria-pressed", b.dataset.v === "estimate")); } save(); drawSteps(); }));
+    tr.querySelectorAll(".st button").forEach(b => b.onclick = () => { m.st = b.dataset.v; tr.querySelectorAll(".st button").forEach(x => x.setAttribute("aria-pressed", x === b)); save(); });
+  });
+  $("addU").onchange = e => { const u = UNCONV.find(x => x.k === e.target.value); if (!u) return; P.unconv.push({...u, avail: "some", qty: "", st: "estimate"}); save(); PANES.mats(); };
+  wireNext(W(), () => review("mats"));
+};
+PANES.refs = () => {
+  const ranked = rankTypes();
+  const top = ranked.slice(0, 18);
+  W().innerHTML = `<div class="pane"><h2>Practices and references</h2><p class="intro">Documented practices from the Library that fit your site and materials, best matches first. Untick any you don't want drawn on. Each card says why it was suggested; open its sources to see what is actually recorded.</p>
+  <div class="refs">${top.map(r => refCard(r)).join("")}</div>
+  <h3 style="font-size:22px;margin:34px 0 6px">Contemporary work in the region</h3>
+  <p class="muted" style="margin:0 0 14px;font-size:13px">Recent projects that carry these practices forward, as described in the practices' own profiles. Directions that use the same practice point to them.</p>
+  <div class="refs">${PREC.map(x => { const off = P.refsOff.includes("prec:" + x.id); return `<div class="ref${off ? " off" : ""}"><div class="b"><span class="lab">${esc(x.by)} · ${esc(x.status)}</span><h3>${esc(x.n)}</h3><span class="muted" style="font-size:12.5px">${esc(x.where)}</span><span style="font-size:13px">${esc(x.t)}</span><span class="why">Relates to ${x.types.map(id => esc(lc(T[id].name))).join(", ")}</span><div class="row"><label><input type="checkbox" data-id="prec:${x.id}"${off ? "" : " checked"}> Draw on this</label><span class="cite">${esc(D.sources[x.s].t)}</span></div></div></div>`; }).join("")}</div>
+  <div class="field full" style="margin-top:26px"><span class="lab">Add your own reference (a building, a practitioner's knowledge, a book)</span>
+    <div class="addrow"><input id="ownRef" placeholder="e.g. Mason in Ganish who still builds cribbage corners"><button class="btn ghost" type="button" id="addRef">Add</button></div>
+    <ul id="ownList">${P.refsOwn.map(r => `<li>${esc(r)} <span class="muted">· architect-supplied, not yet documented</span></li>`).join("")}</ul></div>
+  <h3 style="font-size:22px;margin:34px 0 10px">How far should the ideas go?</h3>
+  <div class="modes">${MODES.map(m => `<button type="button" class="mode" data-m="${m.k}" aria-pressed="${P.mode === m.k}"><h3>${m.n}</h3><p>${m.d}</p></button>`).join("")}</div>
+  <div class="next"><button class="btn" type="button" id="gen">Propose directions</button><span class="muted">Three different directions, each with its reasoning and sources.</span></div></div>`;
+  W().querySelectorAll(".ref input[type=checkbox]").forEach(cb => cb.onchange = () => {
+    const id = cb.dataset.id; P.refsOff = cb.checked ? P.refsOff.filter(x => x !== id) : P.refsOff.concat(id);
+    cb.closest(".ref").classList.toggle("off", !cb.checked); save();
+  });
+  W().querySelectorAll(".ref .src").forEach(b => b.onclick = () => openType(b.dataset.id));
+  $("addRef").onclick = () => { const v = $("ownRef").value.trim(); if (!v) return; P.refsOwn.push(v); save(); PANES.refs(); };
+  W().querySelectorAll(".mode").forEach(b => b.onclick = () => { P.mode = b.dataset.m; save(); W().querySelectorAll(".mode").forEach(x => x.setAttribute("aria-pressed", x === b)); });
+  $("gen").onclick = () => generate("first");
+};
+function refCard(r) {
+  const t = r.t, off = P.refsOff.includes(t.id), img = t.cover || t.imgs[0];
+  return `<div class="ref${off ? " off" : ""}">${img ? `<img src="${D.thumbRoot}${img}.jpg" alt="" loading="lazy">` : ""}<div class="b">
+    <span class="lab">${esc(CATN[t.cat])} · ${esc(t.period)}</span><h3>${esc(t.name)}</h3>
+    <span class="muted" style="font-size:12.5px">${esc(t.local ? t.local + " · " : "")}${esc(t.region)}</span>
+    <span class="why">${esc(r.why.slice(0, 2).join(" · "))}</span>
+    <div class="row"><label><input type="checkbox" data-id="${t.id}"${off ? "" : " checked"}> Draw on this</label><button class="src" type="button" data-id="${t.id}">${t.facts.length} sources</button></div></div></div>`;
+}
+const MODES = [
+  {k: "grounded", n: "Grounded", d: "Stay close to the documented practices and the materials you have."},
+  {k: "hybrid", n: "Hybrid", d: "Combine practices, or pair a traditional one with a current technique."},
+  {k: "speculative", n: "Speculative", d: "Push further, with unusual materials and transformed practices. Needs the most testing."},
+];
+
+/* ---------- the rules: how well each documented practice fits this project ---------- */
+function matsOf(t) { return MATS.filter(m => m.rx.test(t.mat)).map(m => m.k); }
+function avail(k, mode) {
+  const m = P.mats.find(x => x.k === k);
+  let a = m ? LEVEL[m.avail] : .45;
+  /* speculative directions try an unconventional stand-in wherever there is some; hybrid ones only where it beats what's scarce */
+  const sub = P.unconv.find(u => u.for === k && (mode === "speculative" ? LEVEL[u.avail] >= .6 : LEVEL[u.avail] > a));
+  return {a, sub, m};
+}
+function costOf(k) { const m = P.mats.find(x => x.k === k); const c = m && m.cost !== "unknown" ? m.cost : (MATS.find(x => x.k === k) || {}).cost || "med"; return {v: COSTV[c], c, guessed: !m || m.cost === "unknown"}; }
+function regionFit(t) {
+  const pl = (P.site.place || "").replace(/ \(.*/, "").toLowerCase(), r = t.region.toLowerCase();
+  if (!pl) return 0;
+  if (r.includes(pl) || (/skardu|shigar|khaplu/.test(pl) && r.includes("baltistan"))) return 1;
+  if (/gilgit-baltistan|\bgb\b/.test(r)) return .55;
+  if (/northern pakistan/.test(r)) return .3;
+  return .15;
+}
+const isModern = t => /modern|guideline|current|1970s|colonial/i.test(t.period) && !/traditional/i.test(t.period);
+const isTrad = t => /traditional|historic|oldest|19th/i.test(t.period);
+function speedOf(t) {
+  /* rough: hand-laid traditional work with timber lacing or earth is slow; block, sheet and frame are quicker */
+  let s = isModern(t) ? .75 : .4;
+  if (/cribbage|cator|khatamband|carved|voluted|panjira|jaroka|jharoq/.test(t.id)) s -= .15;
+  if (/earth/.test(t.id)) s -= .1;
+  if (/block|cgi|confined|rc-|glazed|banded/.test(t.id)) s += .1;
+  return clamp(s, .1, .95);
+}
+function scoreType(t, opt = {}) {
+  const why = [], mats = matsOf(t), mode = opt.mode || P.mode, less = opt.less || [];
+  let sa = 0, sc = 0, subs = [];
+  mats.forEach(k => {
+    const {a, sub} = avail(k, mode), c = costOf(k);
+    let aa = a;
+    if (less.includes(k)) aa *= .25;
+    if (sub && (mode !== "grounded")) { aa = Math.max(aa, LEVEL[sub.avail] * (mode === "speculative" ? 1 : .8)); subs.push(sub); }
+    sa += aa; sc += c.v;
+  });
+  const n = Math.max(1, mats.length);
+  sa /= n; sc /= n;
+  const rf = regionFit(t), sp = speedOf(t);
+  const tb = clamp(P.tight.budget + (opt.budget || 0), 0, 1.2), tt = clamp(P.tight.time + (opt.time || 0), 0, 1.2);
+  let s = sa * 2.2 - sc * tb * 1.2 + rf * .9 + (sp - .5) * tt * 1.4;
+  if (sa > .7) why.push("materials at hand");
+  if (rf >= 1) why.push("documented in " + (P.site.place || "").replace(/ \(.*/, ""));
+  else if (rf > .5) why.push("found across GB");
+  if (sc * tb < .2 && tb > .3) why.push("light on budget");
+  if (sp > .6 && tt > .3) why.push("quicker to build");
+  P.brief.qualities.forEach(q => { const Q = QUALITIES.find(x => x.k === q); if (Q && Q.boost.test(t.id)) { s += .45; why.push(Q.n.toLowerCase()); } });
+  if (P.brief.qualities.includes("warmth") && t.id === "block-masonry-wall") { s -= .45; why.push("insulates poorly (WHE 174)"); }
+  if (PREC.some(x => x.types.includes(t.id) && !P.refsOff.includes("prec:" + x.id))) { s += .15; why.push("in use in the region today"); }
+  if (mode === "grounded") s += isTrad(t) ? .5 : -.7;
+  if (mode === "speculative") s += (/rare|historic|oldest/i.test(t.period) ? .2 : 0) + (subs.length ? .4 : 0);
+  if (P.refsOff.includes(t.id)) s -= 5;
+  if (!t.facts.length) s -= .6;
+  return {t, s, why, mats, subs, sp, sc};
+}
+function rankTypes(opt) { return D.types.map(t => scoreType(t, opt)).sort((a, b) => b.s - a.s); }
+
+/* ---------- directions: assemble parts into a few meaningfully different concepts ---------- */
+function assemble(opt = {}) {
+  const mode = opt.mode || P.mode, ranked = rankTypes(opt);
+  const pool = k => ranked.filter(r => PARTS.find(p => p.k === k).cats.includes(r.t.cat) && r.s > -3).slice(0, k === "wall" || k === "roof" ? 7 : 5);
+  const W_ = pool("wall"), R_ = pool("roof"), F_ = pool("foundation"), O_ = pool("opening"), X_ = pool("outdoor"), I_ = pool("inside");
+  const cands = [];
+  W_.forEach(w => R_.forEach(r => F_.forEach(f => {
+    const shared = w.mats.filter(m => r.mats.includes(m)).length;
+    const kinds = [w, r, f].map(x => isModern(x.t) ? "m" : "t");
+    let s = w.s * 1.3 + r.s + f.s * .6 + shared * .25;
+    /* mode rules */
+    if (mode === "hybrid") s += kinds.includes("m") && kinds.includes("t") ? 1.2 : -.6;
+    if (mode === "grounded") s += kinds.every(k => k === "t") ? .6 : -1;
+    if (mode === "speculative") s += (w.subs.length + r.subs.length + f.subs.length) * .5;
+    cands.push({w, r, f, s});
+  })));
+  cands.sort((a, b) => b.s - a.s);
+  /* pick three that differ: penalise repeats of the same wall or roof, and the same main material */
+  const out = [], lock = opt.lock || {};
+  /* first pass: every direction gets its own walls and its own roof; second pass relaxes the roof */
+  for (const strict of [true, false]) for (const c of cands) {
+    if (out.length >= (opt.count || 3)) break;
+    if (lock.wall && c.w.t.id !== lock.wall) continue;
+    if (lock.roof && c.r.t.id !== lock.roof) continue;
+    if (lock.foundation && c.f.t.id !== lock.foundation) continue;
+    if (out.includes(c)) continue;
+    const clash = out.some(o => o.w.t.id === c.w.t.id || (strict ? o.r.t.id === c.r.t.id : o.r.t.id === c.r.t.id && o.w.mats[0] === c.w.mats[0]));
+    if (clash && !(lock.wall || lock.roof)) continue;
+    if (out.some(o => o.w.t.id === c.w.t.id && o.r.t.id === c.r.t.id)) continue;
+    out.push(c);
+  }
+  /* fill the remaining parts with the best fits that share materials with the walls */
+  const fit = (list, c, k) => (lock[k] ? list.filter(x => x.t.id === lock[k]) : list).map(x => ({x, v: x.s + x.mats.filter(m => c.w.mats.includes(m)).length * .3 - (out.filter(o => o[k] && o[k].t.id === x.t.id).length * .8)})).sort((a, b) => b.v - a.v)[0];
+  out.forEach(c => {
+    const o = fit(O_, c, "opening"), x = fit(X_, c, "outdoor"), i = fit(I_, c, "inside");
+    c.opening = o && o.x; c.outdoor = x && x.x; c.inside = i && i.x;
+  });
+  return out.map((c, i) => describe(c, mode, opt, i + (opt.vary || 0)));
+}
+const lc = s => s.charAt(0).toLowerCase() + s.slice(1);
+function bestFact(t, rx) {
+  const fs = t.facts.map(id => D.facts[id]).filter(Boolean);
+  return fs.find(f => rx && rx.test(f.t)) || fs.find(f => f.ev === "published") || fs[0];
+}
+function describe(c, mode, opt, vi = 0) {
+  const parts = {wall: c.w, roof: c.r, foundation: c.f, opening: c.opening, outdoor: c.outdoor, inside: c.inside};
+  const all = Object.values(parts).filter(Boolean);
+  const trad = all.filter(x => isTrad(x.t)), mod = all.filter(x => isModern(x.t));
+  const subs = [...new Map(all.flatMap(x => x.subs).map(s => [s.k, s])).values()];
+  const kind = mode === "grounded" ? "Adapts one practice" : mode === "speculative" && subs.length ? "Transforms a practice" : mod.length && trad.length ? "Hybrid" : subs.length ? "Transforms a practice" : "Adapts one practice";
+  const W_ = c.w.t, R_ = c.r.t;
+  const qual = P.brief.qualities.map(q => QUALITIES.find(x => x.k === q)).filter(Q => all.some(x => Q.boost.test(x.t.id)));
+  /* title */
+  const sub0 = subs[0];
+  const short = n => n.split(":")[0].replace(/ with (?:central|lantern).*/, "");
+  const roofS = lc(short(R_.name)).replace(/ with cgi sheets$/i, "");
+  const title = mode === "speculative" && sub0
+    ? `${short(W_.name)} in ${lc(sub0.n)}, under a ${roofS}`
+    : `${short(W_.name)}, under a ${roofS}`;
+  /* central idea: built only from the project's own inputs and what the records say */
+  const wf = bestFact(W_), rf = bestFact(R_);
+  let idea = "";
+  if (mode === "grounded") idea = `Stay close to how ${P.site.place ? P.site.place.replace(/ \(.*/, "") : "the region"} has built: ${lc(W_.name)} carries the house and a ${lc(R_.name)} closes it. The design work is in proportion, light and the rooms the brief asks for, not in new technique.`;
+  const lead = [c.w, c.r].find(x => isTrad(x.t)) || trad[0], partner = [c.w, c.r, c.f].find(x => isModern(x.t) && x !== lead) || mod[0];
+  if (mode === "grounded") {}
+  else if (kind === "Hybrid") {
+    const L1 = lead ? lc(short(lead.t.name)) : lc(short(W_.name)), P1 = partner ? lc(short(partner.t.name)) : "a current technique";
+    const aim = P.tight.budget > .4 ? "the budget" : P.tight.time > .4 ? "the schedule" : "the brief";
+    idea = [
+      `Keep the logic of ${L1} and pair it with ${P1}, so the house keeps what the older practice does well while answering ${aim} in a present-day way.`,
+      `Let ${L1} set the character of the house, and use ${P1} where it makes the work simpler or answers ${aim} more directly.`,
+      `Join two ways of building: ${L1} where the house is seen and lived in, ${P1} where speed, cost or strength matter most.`
+    ][vi % 3];
+  }
+  else idea = `Treat ${lc(W_.name)} as a starting point rather than a recipe${sub0 ? `, and test ${lc(sub0.n)} where ${sub0.for === "stone" ? "stone" : sub0.for === "timber" ? "timber" : "earth"} would normally go` : ""}. This is the most open direction and needs the most testing.`;
+  if (qual.length) idea += ` It leans toward ${qual.slice(0, 3).map(q => lc(q.n)).join(", ")}.`;
+  /* inputs that shaped it */
+  const inputs = [];
+  const addIn = (label, st) => inputs.push({label, st});
+  all.forEach(x => x.mats.forEach(k => { const m = P.mats.find(z => z.k === k); if (m && !inputs.some(i => i.k === k)) inputs.push({k, label: `${MATS.find(z => z.k === k).n}: ${m.avail === "unknown" ? "availability unknown" : m.avail}`, st: m.st}); }));
+  subs.forEach(s => addIn(`${s.n}: ${s.avail}`, s.st));
+  if (P.site.place) addIn(`Site: ${P.site.place}`, stOf("site.place"));
+  if (P.cons.budget) addIn(`Budget: ${P.cons.budget}`, stOf("cons.budget"));
+  if (P.cons.timeline) addIn(`Timeline: ${P.cons.timeline}${P.cons.fixed ? " (" + P.cons.fixed.toLowerCase() + ")" : ""}`, stOf("cons.timeline"));
+  qual.forEach(q => addIn(`Wanted: ${lc(q.n)}`, "confirmed"));
+  /* practices drawn on, with one recorded line each */
+  const draws = all.map(x => ({id: x.t.id, f: bestFact(x.t)}));
+  const ids = all.map(x => x.t.id);
+  const prec = PREC.filter(x => !P.refsOff.includes("prec:" + x.id) && x.types.some(id => ids.includes(id))).map(x => x.id);
+  /* explore next */
+  const loc = t => t.local ? t.local.split(" · ")[0] : lc(t.name);
+  const next = [
+    ...prec.slice(0, 1).map(id => { const x = PREC.find(y => y.id === id); return `Look at how ${x.n} (${x.by}, ${x.where}) uses ${lc(T[x.types.find(t => ids.includes(t))].name)} today, and ask what they learned.`; }),
+    `Sketch where ${lc(W_.name)} meets the ${lc(R_.name.replace(/ with .*/, ""))} at the eaves and corners.`,
+    c.outdoor ? `Try the ${lc(c.outdoor.t.name)} on the ${P.brief.qualities.includes("light") ? "sunny" : "sheltered"} side and see how it changes the main room.` : `Find where an outdoor room could sit on the slope.`,
+    subs.length ? `Make a small trial panel with ${lc(subs[0].n)} before drawing more.` : `Visit a ${loc(W_)} built recently and one built long ago, and compare.`,
+    P.brief.qualities.includes("grow") ? `Draw how a later floor or room would attach.` : `Test the plan against the client's requirements: ${P.cons.reqs ? lc(P.cons.reqs.split(".")[0]) : "rooms and entrances"}.`
+  ];
+  /* unknowns and local technical review: always present */
+  const unk = [];
+  all.forEach(x => x.mats.forEach(k => { const m = P.mats.find(z => z.k === k); if (m && m.st !== "confirmed" && !unk.some(u => u.includes(MATS.find(z => z.k === k).n))) unk.push(`${MATS.find(z => z.k === k).n}: availability or cost is ${m.st === "estimate" ? "an estimate" : "not known"}.`); }));
+  all.forEach(x => x.mats.forEach(k => { const cc = costOf(k); if (cc.guessed && !unk.some(u => u.startsWith("Cost of " + MATS.find(z => z.k === k).n))) unk.push(`Cost of ${MATS.find(z => z.k === k).n.toLowerCase()} uses the studio's rough guess (${cc.c}).`); }));
+  subs.forEach(s => unk.push(`${s.n} has not been tested in this kind of work here: size, strength and durability are unknown.`));
+  if (stOf("cons.timeline") !== "confirmed" && P.cons.timeline) unk.push("Whether the timeline is fixed.");
+  if (ids.includes("block-masonry-wall")) unk.unshift("Unreinforced block walls are rated highly vulnerable in earthquakes (WHE Report 174). Bands or confinement, and an engineer's design, are essential.");
+  if (ids.includes("block-masonry-wall") && P.brief.qualities.includes("warmth")) unk.push("Blocks insulate poorly (WHE Report 174): winter warmth needs its own strategy.");
+  if (ids.includes("cgi-truss-roof") && P.brief.qualities.includes("warmth")) unk.push("A light sheet roof loses heat; how much insulation it needs here is unknown.");
+  unk.push(`Structure and earthquake behaviour of this combination: needs a local structural engineer.`);
+  if (kind !== "Adapts one practice") unk.push(`How the joined practices connect at their junctions is not documented in the Library.`);
+  unk.push(`Codes, permits and site safety are outside what the studio checks.`);
+  const questions = all.filter(x => x.t.local).slice(0, 3).map(x => `Ask a ${(P.site.place || "local").replace(/ \(.*/, "")} craftsperson how ${x.t.local.split(" · ")[0]} is built today, and who still builds it.`);
+  questions.push(`Ask an engineer what the ${lc(W_.name)} needs on this slope and in this seismic setting.`);
+  if (subs.length) questions.push(`Ask builders whether ${lc(subs[0].n)} has been used, and how it behaved.`);
+  /* images */
+  const imgs = [];
+  all.forEach(x => { const id = x.t.cover || x.t.imgs[0]; if (id && !imgs.includes(id)) imgs.push(id); });
+  return {
+    id: "d" + Math.random().toString(36).slice(2, 8), mode, kind, title, idea, parts: Object.fromEntries(Object.entries(parts).filter(([, v]) => v).map(([k, v]) => [k, v.t.id])),
+    subs: subs.map(s => s.k), inputs, draws, prec, next: next.slice(0, 5), unk, questions, imgs: imgs.slice(0, 3), opt: {budget: opt.budget || 0, time: opt.time || 0, less: opt.less || [], mode},
+    score: {cost: avgOf(all, x => x.sc), speed: avgOf(all, x => x.sp), trad: trad.length / all.length, sources: all.reduce((a, x) => a + x.t.facts.length, 0), unknown: unk.length}
+  };
+}
+const avgOf = (l, f) => l.reduce((a, x) => a + f(x), 0) / Math.max(1, l.length);
+
+/* ---------- generate, refine, explain ---------- */
+function generate(why) {
+  const before = P.dirs;
+  const dirs = assemble({});
+  if (!dirs.length) { say("I couldn't put together a direction from what's entered. Try marking a few materials as available, or untick fewer practices."); return; }
+  P.iter++; P.dirs = dirs; P.focus = null; save();
+  go("dirs");
+  const modeN = MODES.find(m => m.k === P.mode).n.toLowerCase();
+  say(`Here are three ${modeN} directions. Each lists the inputs that shaped it, the practices it draws on and what's still unknown.\n\nNone of them is a recommendation; they're starting points. Pick one to work on (“Refine this”), or ask me for changes across all of them.`,
+    [{l: "Make them more experimental", a: "more"}, {l: "Show a tighter-budget version", a: "budget"}, {l: "Compare them", a: "goto", p: ["cmp"]}]);
+}
+function current() { return P.dirs.find(d => d.id === P.focus) || null; }
+function refine(change, label) {
+  const targets = current() ? [current()] : P.dirs;
+  if (!targets.length) { say("There are no directions yet. Fill in the brief and materials, then choose “Propose directions”."); return; }
+  const notes = [];
+  targets.forEach(d => {
+    const opt = {...d.opt, less: [...d.opt.less]};
+    change(opt, d);
+    const lock = {...(P.locks[d.id] || {})};
+    const nd = assemble({...opt, lock, count: 1})[0];
+    if (!nd) { notes.push(`“${d.title}”: no change found that keeps what you locked.`); return; }
+    nd.id = d.id; nd.prev = {title: d.title, parts: d.parts};
+    nd.changed = diff(d, nd, label);
+    Object.assign(d, nd);
+    notes.push(nd.changed);
+  });
+  P.iter++; save(); go("dirs");
+  say(`${label}. What changed:\n\n${notes.map(n => "· " + n).join("\n")}`);
+}
+function diff(a, b, label) {
+  const ch = [];
+  PARTS.forEach(p => { const x = a.parts[p.k], y = b.parts[p.k]; if (x !== y) ch.push(`${p.n.toLowerCase()}: ${x ? lc(T[x].name) : "none"} → ${y ? lc(T[y].name) : "none"}`); });
+  return ch.length ? `${label}: ${ch.join("; ")}.` : `${label}: the parts stay the same; the reasoning and unknowns are updated.`;
+}
+const ACT = {
+  more: () => refine(o => { o.mode = o.mode === "grounded" ? "hybrid" : "speculative"; }, "Pushed further"),
+  less: () => refine(o => { o.mode = o.mode === "speculative" ? "hybrid" : "grounded"; }, "Brought closer to the records"),
+  budget: () => refine(o => { o.budget = (o.budget || 0) + .45; }, "Tighter budget"),
+  time: () => refine(o => { o.time = (o.time || 0) + .45; }, "Shorter schedule"),
+  lessMat: k => refine(o => { if (!o.less.includes(k)) o.less.push(k); }, `Less ${MATS.find(m => m.k === k).n.toLowerCase()}`),
+  goto: k => go(k),
+  gen: () => generate(),
+  setMat: (k, v) => { const m = P.mats.find(x => x.k === k) || P.unconv.find(x => x.k === k); if (m) { if (v === "inspiration") { m.avail = "none"; m.st = "confirmed"; } else if (v === "unknown") { m.st = "unknown"; } else { m.avail = v; m.st = "confirmed"; } } save(); nextQuestion(); },
+  setFixed: v => { if (v === "unknown") P.st["cons.fixed"] = "unknown"; else { P.cons.fixed = v; P.st["cons.fixed"] = "confirmed"; P.tight.time = v === "Fixed" ? Math.max(P.tight.time, .6) : P.tight.time; } save(); nextQuestion(); },
+  setBudgetTight: v => { P.tight.budget = v; save(); nextQuestion(); },
+  skip: () => nextQuestion(),
+  explain: id => explain(id),
+};
+function lockPart(d, k) {
+  const L_ = P.locks[d.id] = P.locks[d.id] || {};
+  if (L_[k]) { delete L_[k]; save(); say(`Unlocked the ${PARTS.find(p => p.k === k).n.toLowerCase()} of “${d.title}”.`); }
+  else { L_[k] = d.parts[k]; save(); say(`Keeping the ${lc(T[d.parts[k]].name)} in “${d.title}” through the next changes.`); }
+  PANES.dirs();
+}
+function explain(id) {
+  const t = T[id]; if (!t) return;
+  openType(id);
+  const fs = t.facts.map(f => D.facts[f]).filter(Boolean);
+  const pub = fs.filter(f => f.ev === "published").length, gl = fs.filter(f => f.ev === "guideline").length, ob = fs.filter(f => f.ev === "visual_observation").length;
+  const eng = fs.filter(f => f.ev === "engineering_report").length, sv = fs.filter(f => f.ev === "survey").length, away = fs.filter(f => f.w).length;
+  const srcs = [...new Set(fs.map(f => D.sources[f.s] && D.sources[f.s].t).filter(Boolean))];
+  let gap = "";
+  if (fs.length <= 2) gap = "\n\nThe Library holds very little on this practice, so treat any reading of it as thin. A practitioner's account would add a lot.";
+  else if (!pub) gap = "\n\nWhat's recorded comes from construction guidelines rather than documentation of buildings in GB, so it shows a recommended method more than local tradition.";
+  const pr = PREC.filter(x => x.types.includes(id));
+  if (pr.length) gap += `\n\nIt is also in use today: ${pr.map(x => `${x.n} in ${x.where} (${x.by}, ${x.status})`).join("; ")}.`;
+  say(`${t.name}${t.local ? " (" + t.local + ")" : ""}, ${t.region}, ${lc(t.period)}.\n\nThe Library has ${fs.length} recorded ${fs.length === 1 ? "fact" : "facts"} on it: ${pub} from published documentation, ${gl} from guidelines${ob ? ", " + ob + " from observation" : ""}${eng ? ", " + eng + " from an engineering housing report" : ""}${sv ? ", " + sv + " from a field survey" : ""}.${away ? ` ${away} of them ${away === 1 ? "was" : "were"} recorded outside Gilgit-Baltistan, and I say so where I use ${away === 1 ? "it" : "them"}.` : ""} Sources: ${srcs.slice(0, 3).join("; ")}${srcs.length > 3 ? "…" : ""}.\n\nI've opened them on the right. I only repeat what those sources say; I don't fill in a history they don't give.${gap}`);
+}
+
+/* ---------- follow-up questions after each step ---------- */
+function gaps() {
+  const q = [];
+  const timberM = P.mats.find(m => m.k === "timber");
+  if (timberM && timberM.avail !== "none" && timberM.st !== "confirmed") q.push({id: "timber", text: `You've put timber as “${timberM.avail === "unknown" ? "don't know" : timberM.avail}”. Is it readily available to buy for this project, or are you considering it more as an inspiration?`, chips: [{l: "Readily available", a: "setMat", p: ["timber", "some"]}, {l: "Scarce but obtainable", a: "setMat", p: ["timber", "scarce"]}, {l: "Inspiration only", a: "setMat", p: ["timber", "inspiration"]}, {l: "I don't know", a: "setMat", p: ["timber", "unknown"]}]});
+  if (P.cons.timeline && !P.cons.fixed && stOf("cons.fixed") !== "unknown") q.push({id: "fixed", text: `Is the ${P.cons.timeline} schedule fixed?`, chips: [{l: "Fixed", a: "setFixed", p: ["Fixed"]}, {l: "Some flexibility", a: "setFixed", p: ["Some flexibility"]}, {l: "I don't know", a: "setFixed", p: ["unknown"]}]});
+  if (P.cons.budget && P.tight.budget === 0 && !P.asked.includes("btight")) q.push({id: "btight", text: `For ${P.cons.budget}, how tight does the budget feel for ${P.cons.area || "this size"}?`, chips: [{l: "Comfortable", a: "setBudgetTight", p: [.1]}, {l: "Tight", a: "setBudgetTight", p: [.45]}, {l: "Very tight", a: "setBudgetTight", p: [.8]}, {l: "I don't know", a: "setBudgetTight", p: [.35]}]});
+  P.unconv.forEach(u => { if (u.st !== "confirmed" && !P.asked.includes("u-" + u.k)) q.push({id: "u-" + u.k, text: `${u.n}: is there enough of it, and are you free to use it?`, chips: [{l: "Plenty, and free to use", a: "setMat", p: [u.k, "plenty"]}, {l: "Some", a: "setMat", p: [u.k, "some"]}, {l: "I don't know", a: "setMat", p: [u.k, "unknown"]}]}); });
+  if (!P.site.place && !P.asked.includes("place")) q.push({id: "place", text: "Which valley or district is the site in? It decides which local practices I look at first.", chips: [{l: "I'll set it in Site", a: "goto", p: ["site"]}, {l: "Skip for now", a: "skip"}]});
+  return q.filter(x => !P.asked.includes(x.id));
+}
+function nextQuestion() {
+  const q = gaps()[0];
+  if (q) { P.asked.push(q.id); save(); say(q.text, q.chips); return true; }
+  return false;
+}
+function review(step) {
+  const unknown = Object.entries(P.st).filter(([k, v]) => v === "unknown" && k.startsWith(step)).length;
+  if (step === "brief") say(`Noted: ${P.brief.type ? lc(P.brief.type) : "a building"}${P.cons.area ? ", about " + P.cons.area : ""}${P.brief.qualities.length ? ", leaning toward " + P.brief.qualities.map(q => lc(QUALITIES.find(x => x.k === q).n)).join(", ") : ""}.${unknown ? ` ${unknown} answer${unknown > 1 ? "s are" : " is"} marked “don't know”; I'll carry ${unknown > 1 ? "them" : "it"} as assumptions.` : ""}`);
+  if (step === "site") say(P.site.place ? `I'll look first at practices documented in ${P.site.place.replace(/ \(.*/, "")}, then across Gilgit-Baltistan.${P.site.slope ? " The slope matters for the base: I'll include plinths and retaining practices." : ""}` : "No site location yet; I'll look across Gilgit-Baltistan.");
+  if (step === "cons") { if (!nextQuestion()) say("Got it. Next, tell me what materials are at hand."); }
+  if (step === "mats") { const scarce = P.mats.filter(m => m.avail === "scarce").map(m => lc(MATS.find(x => x.k === m.k).n)); if (scarce.length) say(`${scarce.join(", ")} ${scarce.length > 1 ? "are" : "is"} scarce, so I'll favour practices that use ${scarce.length > 1 ? "them" : "it"} sparingly, and show alternatives.`); nextQuestion(); }
+  if (step === "refs") {}
+}
+
+/* ---------- directions pane ---------- */
+PANES.dirs = () => {
+  if (!P.dirs.length) { W().innerHTML = `<div class="pane"><h2>Directions</h2><div class="empty">No directions yet. Work through the brief, site, constraints and materials, then choose “Propose directions” in Practices.<div class="next" style="justify-content:center"><button class="btn" type="button" data-go="refs">Go to practices</button></div></div></div>`; wireNext(W()); return; }
+  W().innerHTML = `<div class="pane" style="max-width:none"><h2>Directions</h2><p class="intro">Three ways the project could go. Click a part to see its sources, lock a part to keep it, or pick one direction to refine in the conversation.</p>
+    <div class="banner"><b>Concept, not a plan.</b><span>These directions haven't been checked for structure, earthquake behaviour, material performance, codes or cost. Before any of it goes further, it needs review by local engineers and craftspeople.</span></div>
+    <div class="dirs">${P.dirs.map(dirCard).join("")}</div></div>`;
+  W().querySelectorAll("[data-type]").forEach(b => b.onclick = () => explain(b.dataset.type));
+  W().querySelectorAll("[data-img]").forEach(b => b.onclick = () => openImage(b.dataset.img));
+  W().querySelectorAll("[data-focus]").forEach(b => b.onclick = () => {
+    P.focus = P.focus === b.dataset.focus ? null : b.dataset.focus; save(); PANES.dirs(); drawHints();
+    const d = current();
+    if (d) say(`Working on “${d.title}”. Ask for changes, e.g. “make this more experimental”, “use less timber”, “keep the roof”, or “explain the wall”.`);
+  });
+  W().querySelectorAll("[data-lock]").forEach(b => b.onclick = () => { const [id, k] = b.dataset.lock.split(":"); lockPart(P.dirs.find(d => d.id === id), k); });
+  W().querySelectorAll("[data-hand]").forEach(b => b.onclick = () => { P.focus = b.dataset.hand; save(); go("hand"); });
+};
+function dirCard(d) {
+  const L_ = P.locks[d.id] || {};
+  const kindCls = d.kind === "Hybrid" ? "h" : d.kind === "Transforms a practice" ? "s" : "g";
+  return `<article class="dir${P.focus === d.id ? " focus" : ""}">
+    <div class="strip">${d.imgs.map(i => `<img src="${D.thumbRoot}${i}.jpg" alt="" data-img="${i}" loading="lazy">`).join("")}</div>
+    <div class="b">
+      <div class="kind"><span class="pill ${kindCls}">${esc(d.kind)}</span><span class="pill">${esc(MODES.find(m => m.k === d.mode).n)} mode</span><span class="pill v">Concept</span></div>
+      ${d.changed ? `<div class="changed"><b>Changed</b> · ${esc(d.changed)}</div>` : ""}
+      <h3>${esc(d.title)}</h3>
+      <p class="idea">${esc(d.idea)}</p>
+      <dl class="comp">${PARTS.filter(p => d.parts[p.k]).map(p => { const t = T[d.parts[p.k]], sub = d.subs.map(k => P.unconv.find(u => u.k === k)).filter(u => u && matsOf(t).includes(u.for)); return `<dt>${p.n}</dt><dd><button type="button" data-type="${t.id}">${esc(t.name)}</button>${["wall", "roof", "foundation"].includes(p.k) ? ` <button type="button" data-lock="${d.id}:${p.k}" title="Keep this part when refining" style="text-decoration:none;color:${L_[p.k] ? "var(--ink)" : "#bbb"}">${L_[p.k] ? "● kept" : "○ keep"}</button>` : ""}${sub.map(u => `<span class="sub">with ${esc(lc(u.n))} in place of ${esc(MATS.find(m => m.k === u.for).n.toLowerCase())}</span>`).join("")}</dd>`; }).join("")}</dl>
+      <details><summary>Shaped by</summary><div style="margin-top:8px">${d.inputs.map(i => `<span class="inp"><i class="${i.st}"></i>${esc(i.label)}</span>`).join("")}</div><p class="cite" style="margin:6px 0 0">● confirmed ● estimate ● don't know</p></details>
+      <details><summary>Draws on</summary><ul>${d.draws.map(x => { const t = T[x.id], f = x.f, s = f && D.sources[f.s]; return `<li><button type="button" data-type="${t.id}" style="border:0;background:none;padding:0;text-decoration:underline;cursor:pointer">${esc(t.name)}</button>${t.local ? ` <span class="muted">(${esc(t.local)})</span>` : ""}${f ? `<div class="cite">“${esc(f.t)}” <br>${esc(s ? s.t : f.s)}${f.p ? ", p. " + esc(f.p) : ""}${f.w ? ` · <span style="color:var(--amber)">recorded in ${esc(f.w)}</span>` : ""}</div>` : `<div class="cite">No recorded fact yet.</div>`}</li>`; }).join("")}${(d.prec || []).map(id => { const x = PREC.find(y => y.id === id); return `<li><b>Contemporary use:</b> ${esc(x.n)}, ${esc(x.where)} <span class="muted">(${esc(x.status)})</span><div class="cite">${esc(x.t)}<br>${esc(D.sources[x.s].t)}</div></li>`; }).join("")}</ul></details>
+      <details><summary>Explore next</summary><ul>${d.next.map(n => `<li>${esc(n)}</li>`).join("")}</ul></details>
+      <details open><summary>Unknown · needs local review</summary><ul>${d.unk.map(n => `<li>${esc(n)}</li>`).join("")}</ul></details>
+      <div class="acts"><button type="button" data-focus="${d.id}" class="${P.focus === d.id ? "on" : ""}">${P.focus === d.id ? "Refining this" : "Refine this"}</button><button type="button" data-hand="${d.id}">Prepare handoff</button></div>
+    </div></article>`;
+}
+
+/* ---------- compare ---------- */
+PANES.cmp = () => {
+  if (!P.dirs.length) return PANES.dirs();
+  const bar = v => `<div class="bar"><i style="width:${Math.round(clamp(v, 0, 1) * 100)}%"></i></div>`;
+  const rows = [
+    ["Kind", d => `${esc(d.kind)} · ${esc(MODES.find(m => m.k === d.mode).n)}`],
+    ["Materials used", d => { const ks = [...new Set(Object.values(d.parts).flatMap(id => matsOf(T[id])))]; return ks.map(k => { const n = Object.values(d.parts).filter(id => matsOf(T[id]).includes(k)).length; return `<div class="mrow"><span>${esc(MATS.find(m => m.k === k).n)}</span>${bar(n / Object.keys(d.parts).length)}</div>`; }).join("") + d.subs.map(k => { const u = P.unconv.find(x => x.k === k); return u ? `<div class="mrow"><span style="color:var(--blue)">${esc(u.n)}</span><span class="muted">stands in</span></div>` : ""; }).join(""); }],
+    ["Response to budget", d => `${bar(1 - d.score.cost)}<span class="muted">${d.score.cost < .35 ? "Mostly low-cost materials" : d.score.cost < .6 ? "Mixed" : "Leans on costly materials"}${d.opt.budget ? " · tightened" : ""}</span>`],
+    ["Response to timeline", d => `${bar(d.score.speed)}<span class="muted">${d.score.speed > .6 ? "Quicker techniques" : d.score.speed > .42 ? "Mixed" : "Slow, hand-laid work"}${d.opt.time ? " · tightened" : ""}</span>`],
+    ["Design intent", d => { const all = Object.values(d.parts); const q = P.brief.qualities.map(k => QUALITIES.find(x => x.k === k)).filter(Q => all.some(id => Q.boost.test(id))); return q.length ? q.map(Q => esc(Q.n)).join("<br>") : `<span class="muted">No wanted qualities matched</span>`; }],
+    ["Closeness to documented practice", d => `${bar(d.score.trad)}<span class="muted">${Math.round(d.score.trad * 100)}% of parts are traditional or historic</span>`],
+    ["Recorded sources", d => `${d.score.sources} facts across ${Object.keys(d.parts).length} practices`],
+    ["Open questions", d => `${d.score.unknown} unknowns to check`],
+  ];
+  W().innerHTML = `<div class="pane" style="max-width:none"><h2>Compare</h2><p class="intro">How the directions respond differently to materials, budget, time and what the brief asks for. The bars are the studio's rough reading of its own rules, not measurements.</p>
+  <table class="cmp"><thead><tr><th></th>${P.dirs.map(d => `<th>${esc(d.title)}</th>`).join("")}</tr></thead><tbody>${rows.map(([n, f]) => `<tr><th scope="row">${n}</th>${P.dirs.map(d => `<td>${f(d)}</td>`).join("")}</tr>`).join("")}</tbody></table></div>`;
+};
+
+/* ---------- handoff ---------- */
+PANES.hand = () => {
+  if (!P.dirs.length) return PANES.dirs();
+  const d = current() || P.dirs[0];
+  const assumptions = [];
+  Object.entries(P.st).forEach(([k, v]) => { if (v !== "confirmed") { const [a, b] = k.split("."); const val = P[a] && P[a][b]; assumptions.push(`${LABELS[k] || k}: ${val ? `“${val}”` : "not given"} (${v === "estimate" ? "estimate" : "don't know"})`); } });
+  P.mats.forEach(m => { if (m.st !== "confirmed") assumptions.push(`${MATS.find(x => x.k === m.k).n}: ${m.avail === "unknown" ? "availability not known" : m.avail}${m.cost === "unknown" ? ", cost guessed by the studio" : ""} (${m.st === "estimate" ? "estimate" : "don't know"})`); });
+  P.unconv.forEach(u => { if (u.st !== "confirmed") assumptions.push(`${u.n}: ${u.avail} (${u.st === "estimate" ? "estimate" : "don't know"})`); });
+  const srcs = [];
+  Object.values(d.parts).forEach(id => T[id].facts.forEach(f => { const F = D.facts[f]; if (!F) return; const s = D.sources[F.s]; const line = s ? `${s.a ? s.a + ", " : ""}${s.t}${s.y ? " (" + s.y + ")" : ""}` : F.s; if (!srcs.includes(line)) srcs.push(line); }));
+  W().innerHTML = `<div class="pane"><h2>Handoff</h2><p class="intro">Save a direction with everything someone else needs to take it further: its assumptions, sources and open questions.</p>
+  <div class="picks noprint" style="margin-bottom:18px">${P.dirs.map(x => `<button type="button" data-pick="${x.id}" aria-pressed="${x.id === d.id}">${esc(x.title)}</button>`).join("")}</div>
+  <div class="doc" id="doc">
+    <span class="lab">${esc(P.name || "Untitled project")} · Maqaami Library design studio · ${new Date().toLocaleDateString("en-GB", {day: "numeric", month: "long", year: "numeric"})}</span>
+    <h3>${esc(d.title)}</h3>
+    <div class="stamp">Design concept · not a verified technical plan</div>
+    <p>${esc(d.idea)}</p>
+    <h4>Parts</h4><ul>${PARTS.filter(p => d.parts[p.k]).map(p => `<li><b>${p.n}:</b> ${esc(T[d.parts[p.k]].name)}${T[d.parts[p.k]].local ? " (" + esc(T[d.parts[p.k]].local) + ")" : ""}</li>`).join("")}${d.subs.map(k => { const u = P.unconv.find(x => x.k === k); return u ? `<li><b>Substitution:</b> ${esc(u.n)} in place of ${esc(MATS.find(m => m.k === u.for).n.toLowerCase())}, untested</li>` : ""; }).join("")}</ul>
+    <h4>Brief</h4><p>${esc([P.brief.type, P.cons.area, P.site.place, P.cons.budget, P.cons.timeline].filter(Boolean).join(" · "))}${P.brief.use ? "<br>" + esc(P.brief.use) : ""}</p>
+    <h4>Assumptions</h4><ul>${assumptions.length ? assumptions.map(a => `<li>${esc(a)}</li>`).join("") : "<li>None recorded.</li>"}</ul>
+    <h4>Still unknown</h4><ul>${d.unk.map(u => `<li>${esc(u)}</li>`).join("")}</ul>
+    <h4>Cost and time notes</h4><ul><li>Budget reading: ${d.score.cost < .35 ? "mostly low-cost materials" : d.score.cost < .6 ? "a mix of low- and high-cost materials" : "leans on costly materials"}${P.cons.budget ? ` against ${esc(P.cons.budget)}` : ""}. This is the studio's rough reading, not an estimate.</li><li>Time reading: ${d.score.speed > .6 ? "quicker techniques" : d.score.speed > .42 ? "a mix of quick and slow work" : "slow, hand-laid work"}${P.cons.timeline ? ` against ${esc(P.cons.timeline)}${P.cons.fixed ? " (" + esc(P.cons.fixed.toLowerCase()) + ")" : ""}` : ""}.</li>${Object.values(d.parts).includes("block-masonry-wall") ? "<li>For reference, WHE Report 174 gave Rs 7,500–10,000 per m² and 4–6 months for a block house in 2012.</li>" : ""}</ul>
+    <h4>For review by consultants</h4><ul><li>Structural and earthquake design of the whole system, and of each junction between practices.</li><li>Material testing${d.subs.length ? ", especially of the substituted materials" : ""}.</li><li>Codes, permits and site safety.</li><li>A cost check by someone who prices local work.</li></ul>
+    <h4>Questions for practitioners and engineers</h4><ul>${d.questions.map(q => `<li>${esc(q)}</li>`).join("")}</ul>
+    <h4>Explore next</h4><ul>${d.next.map(q => `<li>${esc(q)}</li>`).join("")}</ul>
+    <h4>Sources behind the practices</h4><ul>${srcs.map(s => `<li>${esc(s)}</li>`).join("")}${(d.prec || []).map(id => { const x = PREC.find(y => y.id === id); return `<li>${esc(x.n)}, ${esc(x.where)}: ${esc(D.sources[x.s].t)}</li>`; }).join("")}${P.refsOwn.map(r => `<li>${esc(r)} (architect-supplied, not yet documented)</li>`).join("")}</ul>
+  </div>
+  <div class="next noprint"><button class="btn" type="button" id="copy">Copy as text</button><button class="btn ghost" type="button" onclick="print()">Print or save as PDF</button><span class="muted" id="copied"></span></div></div>`;
+  W().querySelectorAll("[data-pick]").forEach(b => b.onclick = () => { P.focus = b.dataset.pick; save(); PANES.hand(); });
+  $("copy").onclick = () => { navigator.clipboard.writeText($("doc").innerText).then(() => { $("copied").textContent = "Copied."; }, () => { $("copied").textContent = "Couldn't copy; select the text instead."; }); };
+};
+const LABELS = {"site.sun": "Sun and orientation", "site.wind": "Wind", "site.winter": "Winter", "brief.type": "Building type", "brief.use": "Intended use", "brief.priorities": "Client priorities", "brief.ideas": "First ideas", "cons.area": "Area", "cons.budget": "Budget", "cons.timeline": "Timeline", "cons.fixed": "Timeline fixed", "cons.reqs": "Client requirements", "site.place": "Site", "site.slope": "Slope", "site.water": "Water", "site.elevation": "Elevation", "site.notes": "Site notes"};
+
+/* ---------- sources drawer ---------- */
+function openDrawer(title, html) { $("dTitle").textContent = title; $("dBody").innerHTML = html; $("drawer").classList.add("on"); $("veil").classList.add("on"); $("drawer").setAttribute("aria-hidden", "false"); }
+function closeDrawer() { $("drawer").classList.remove("on"); $("veil").classList.remove("on"); $("drawer").setAttribute("aria-hidden", "true"); }
+$("dClose").onclick = closeDrawer; $("veil").onclick = closeDrawer;
+addEventListener("keydown", e => { if (e.key === "Escape") closeDrawer(); });
+function openType(id) {
+  const t = T[id], fs = t.facts.map(f => D.facts[f]).filter(Boolean);
+  const EV = {published: "Published documentation", guideline: "Construction guideline", visual_observation: "Visual observation", review: "Review", engineering_report: "Engineering housing report", survey: "Field survey"};
+  openDrawer(CATN[t.cat] + " · sources", `${t.cover || t.imgs[0] ? `<img src="${D.thumbRoot}${t.cover || t.imgs[0]}.jpg" alt="">` : ""}
+    <div class="thumbs">${t.imgs.slice(0, 8).map(i => `<img src="${D.thumbRoot}${i}.jpg" alt="" data-i="${i}">`).join("")}</div>
+    <h3 style="font-size:24px">${esc(t.name)}</h3>
+    <p class="muted" style="margin:4px 0 0">${esc([t.local, t.region, t.period, t.mat].filter(Boolean).join(" · "))}</p>
+    <div class="note">The studio only repeats what these sources record. ${fs.length <= 2 ? "Very little is recorded on this practice so far." : ""} A craftsperson's account may differ from, or add to, what's written here.</div>
+    ${fs.map(f => { const s = D.sources[f.s]; return `<div class="fact">${esc(f.t)}${f.lt ? `<div class="cite">Local terms: ${esc(f.lt)}</div>` : ""}${f.w ? `<div class="cite" style="color:var(--amber)">Recorded in ${esc(f.w)}</div>` : ""}<span class="cite">${esc(EV[f.ev] || f.ev)} · ${esc(s ? `${s.a ? s.a + ", " : ""}${s.t}${s.y ? " (" + s.y + ")" : ""}` : f.s)}${f.p ? ", p. " + esc(f.p) : ""}</span></div>`; }).join("") || `<p class="muted">No facts recorded yet.</p>`}
+    ${PREC.filter(x => x.types.includes(t.id)).map(x => `<div class="fact"><b>Contemporary use:</b> ${esc(x.n)}, ${esc(x.where)} (${esc(x.status)}). ${esc(x.t)}<span class="cite">${esc(D.sources[x.s].t)}</span></div>`).join("")}
+    <p style="margin-top:16px"><a href="index.html#t=${encodeURIComponent(t.id)}" target="_blank" rel="noopener">Open this structure in the Library →</a></p>`);
+  $("dBody").querySelectorAll("[data-i]").forEach(im => im.onclick = () => openImage(im.dataset.i));
+}
+function openImage(id) {
+  const im = D.imgs[id]; if (!im) return;
+  const s = D.sources[im.s];
+  openDrawer("Archive image", `<img src="${D.imgRoot}${im.f}" alt="" onerror="this.src='${D.thumbRoot}${id}.jpg'"><h3 style="font-size:22px">${esc(im.ti)}</h3><p class="muted">${esc(im.pl || "")}</p><p>${esc(im.d || "")}</p>${im.c ? `<p class="cite"><q>${esc(im.c)}</q></p>` : ""}<p class="cite">${esc(s ? s.t : im.s)}${im.p ? ", p. " + esc(im.p) : ""}<br>${esc(im.r || "")}</p>`);
+}
+
+/* ---------- typed requests ---------- */
+function drawHints() {
+  const h = P.dirs.length ? (current() ? ["make this more experimental", "use less timber", "keep the roof", "explain the wall", "tighter budget"] : ["make them more experimental", "tighter budget", "shorter schedule", "closer to the records"]) : ["what should I enter?", "use the example project"];
+  $("hints").innerHTML = h.map(x => `<button type="button" class="chip">${x}</button>`).join("");
+  $("hints").querySelectorAll(".chip").forEach(b => b.onclick = () => { $("sayIn").value = b.textContent; $("say").requestSubmit(); });
+}
+$("sayIn").addEventListener("keydown", e => { if (e.key === "Enter" && !e.shiftKey) { e.preventDefault(); $("say").requestSubmit(); } });
+$("say").onsubmit = e => {
+  e.preventDefault();
+  const v = $("sayIn").value.trim(); if (!v) return;
+  $("sayIn").value = ""; say(v, null, "me"); respond(v);
+};
+function respond(v) {
+  const s = v.toLowerCase();
+  const matKey = () => { for (const m of MATS) if (new RegExp(m.k + "|" + m.n.split(" ")[0].toLowerCase()).test(s)) return m.k; if (/wood/.test(s)) return "timber"; if (/cement/.test(s)) return "concrete"; return null; };
+  const partKey = () => /roof/.test(s) ? "roof" : /wall/.test(s) ? "wall" : /base|foundation|plinth/.test(s) ? "foundation" : /window|door|opening/.test(s) ? "opening" : /veranda|balcony|outdoor|porch/.test(s) ? "outdoor" : /ceiling|column|inside|interior/.test(s) ? "inside" : null;
+  /* facts typed into the chat */
+  let m;
+  if ((m = s.match(/budget[^0-9]*([\d.,]+\s*(?:to|-|–)?\s*[\d.,]*\s*(?:million|lakh|crore|m\b|pkr|rs)?[^.]*)/))) { P.cons.budget = v.match(/[\d.,][^.]*/)[0].trim(); P.st["cons.budget"] = "confirmed"; save(); say(`Budget noted as ${P.cons.budget}.`); if (!nextQuestion() && P.dirs.length) say("Want me to rework the directions for it? Say “tighter budget”."); return; }
+  if ((m = s.match(/(\d+)\s*(months?|weeks?)/)) && /time|schedule|month|week|deadline/.test(s)) { P.cons.timeline = m[1] + " " + m[2]; P.st["cons.timeline"] = "confirmed"; save(); say(`Timeline noted as ${P.cons.timeline}.`); nextQuestion(); return; }
+  if ((m = s.match(/(\d+)\s*(m2|m²|sqm|square met|sq ?ft|square f)/))) { P.cons.area = m[1] + " " + (/f/.test(m[2]) ? "sq ft" : "m²"); P.st["cons.area"] = "confirmed"; save(); say(`Area noted as ${P.cons.area}.`); return; }
+  if (/^(i don'?t know|not sure|no idea|unsure)/.test(s)) { say("That's fine. I'll carry it as an assumption and mark it in the handoff, so it's easy to come back to."); nextQuestion(); return; }
+  if (/example/.test(s)) { startProject(example()); return; }
+  if (/what should i|help|how does|what can you/.test(s)) { say("Work through the steps above: brief, site, constraints, materials. Mark anything you're unsure of as “don't know”. Then pick practices and an exploration mode, and I'll propose three directions.\n\nAfter that you can ask: “make this more experimental”, “tighter budget”, “shorter schedule”, “use less timber”, “keep the roof”, “explain the wall”, or “compare”."); return; }
+  if (!P.dirs.length) { say("Once the brief and materials are in, choose “Propose directions” in Practices and I'll respond with concepts. Until then I can note facts, e.g. “budget is 5 million PKR” or “8 months”."); return; }
+  if (/explain|why|where.*from|source|reference|history|traditional/.test(s)) {
+    const d = current() || P.dirs[0], k = partKey() || "wall";
+    if (d.parts[k]) explain(d.parts[k]); else say("That direction doesn't have that part.");
+    return;
+  }
+  if (/keep|lock/.test(s)) { const d = current(), k = partKey(); if (!d) { say("Pick a direction first (“Refine this”), then tell me what to keep."); return; } if (k && d.parts[k] && ["wall", "roof", "foundation"].includes(k)) { if (!(P.locks[d.id] || {})[k]) lockPart(d, k); else say("That's already kept."); } else say("I can keep the walls, roof or base."); return; }
+  if (/experimental|further|wilder|bolder|speculative|push/.test(s)) return ACT.more();
+  if (/closer|grounded|safer|traditional|conservative|less experimental/.test(s)) return ACT.less();
+  if (/budget|cheaper|cost|afford|less money/.test(s)) return ACT.budget();
+  if (/faster|quicker|schedule|time|sooner/.test(s)) return ACT.time();
+  if (/less|without|no |avoid|reduce/.test(s)) { const k = matKey(); if (k) return ACT.lessMat(k); }
+  if (/compare/.test(s)) return go("cmp");
+  if (/handoff|save|export|print/.test(s)) return go("hand");
+  if (/again|new|regenerate|other|different|more options/.test(s)) return generate();
+  say("I didn't catch that as a change I can make. Try: “more experimental”, “closer to the records”, “tighter budget”, “shorter schedule”, “use less timber”, “keep the roof”, “explain the wall”, or “compare”.");
+}
+
+/* ---------- start ---------- */
+function startProject(p) {
+  P = p; save(); $("start").hidden = true; redrawLog(); go("brief");
+  if (!P.log.length || p.log.length === 0) {
+    if (P.name) {
+      say(`I've opened an example: ${P.name}. Everything is filled in, with some answers marked as estimates or “don't know” so you can see how assumptions carry through.\n\nLook through the steps, change anything, then go to Practices and choose “Propose directions”.`, [{l: "Go to practices", a: "goto", p: ["refs"]}, {l: "Ask me the follow-up questions", a: "skip"}]);
+    } else say("Let's start with the project. What are you designing, and for whom? Fill in the brief on the right; I'll ask follow-up questions as we go, and you can always answer “I don't know”.");
+  }
+}
+$("aboutBtn").onclick = () => {
+  const src = k => { const s = D.sources[k]; return `${esc(s.a)}, <i>${esc(s.t)}</i>${s.y ? " (" + esc(s.y) + ")" : ""}${s.v ? ", " + esc(s.v) : ""}`; };
+  openDrawer("About this prototype", `<h3 style="font-size:24px;margin-bottom:8px">A collaborator, not an oracle</h3>
+    <p>The studio helps an architect explore what local building practices could become under a real project's conditions. It proposes directions, shows where each idea comes from, and keeps track of what is assumed and what still needs checking. It does not check structure, earthquake behaviour, material performance, codes or cost, and nothing it produces is a construction document.</p>
+    <p>This version works from written rules over attributed records. It is not an AI model, and your project stays in this browser.</p>
+    <h4 class="lab" style="margin:22px 0 8px">Ideas it is built on</h4>
+    <div class="fact">Carry practices forward rather than freeze them. Even traditional builders “are expected to adapt their practice to the vagaries of context and the materials available.”<span class="cite">${src("moffat20")}, p. 537</span></div>
+    <div class="fact">Leave room for the craftsperson. Working from models “is never, in practice, simply a mechanical process of reproduction”; in the words of master mason Ustad Haji Abdul Aziz, “there always comes a point when the craftsman has to exercise his imagination.”<span class="cite">${src("moffat20")}, p. 541</span></div>
+    <div class="fact">Traditional forms used without understanding become superficial: Mumtaz found that modern Pakistani architecture was “produced by professionals who are often ignorant of traditional concepts, particularly rural concepts of building.”<span class="cite">${src("mumtaz76")}, p. 42</span></div>
+    <div class="fact">Look for a middle way “between cultural identity, historical continuity and the needs of the present generation.”<span class="cite">${src("dssr25")}, p. 554</span></div>
+    <div class="fact">Begin with what is close at hand. One Hunza practice starts every project with a climatic analysis and builds from the resources immediately available.<span class="cite">${src("studio9")}</span></div>
+    <h4 class="lab" style="margin:22px 0 8px">Where the records come from</h4>
+    <p style="font-size:13px">The Maqaami Library's structures and recorded facts (${Object.keys(D.facts).length - EXTRA_FACTS.length} facts from ${Object.keys(D.sources).length - Object.keys(EXTRA_SRC).length} sources), plus:</p>
+    <ul style="font-size:13px;padding-left:18px">${["whe174", "mumtaz76", "studio9"].map(k => `<li>${src(k)}</li>`).join("")}</ul>
+    <div class="note">The 1976 UNESCO survey did not cover the far north, so its facts are marked “recorded in Swat (KP), not GB” wherever they appear. WHE Report 174 describes block masonry across Pakistan, mostly urban.</div>
+    <h4 class="lab" style="margin:22px 0 8px">Still to learn from architects and builders</h4>
+    <ul style="font-size:13px;padding-left:18px">
+      <li>The actual sequence from client brief to sketch, model, technical review and construction, and who handles structural and civil engineering.</li>
+      <li>Where architects experiment with materials, and how they judge whether an experiment is feasible, for example mixed cribbage and modern work.</li>
+      <li>How a practice's cost-and-time report is reviewed with clients and consultants, and what the tool should hand to that review.</li>
+      <li>Which references they trust, and what documentation is missing.</li>
+      <li>What they would be comfortable entering into a tool, and which outputs would help versus create false confidence.</li>
+    </ul>`);
+};
+$("goExample").onclick = () => startProject(example());
+$("goBlank").onclick = () => startProject(blank());
+$("newBtn").onclick = () => { if (confirm("Start a new project? The current one in this browser will be replaced.")) { localStorage.removeItem("maqaami-studio"); $("start").hidden = false; } };
+const saved = load();
+if (saved && saved.v === 1) { P = saved; $("start").hidden = true; redrawLog(); go(P.step || "brief"); }
+else if (/#example/.test(location.hash)) startProject(example());
+</script>
+</body>
+</html>
